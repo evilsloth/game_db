@@ -96,7 +96,7 @@
     "steamId": "2600",
     "gogId": "1207659240",
     "rating": 72.33333333333333,
-    "userRating": 85.6758094171188
+    "userRating": 85.68058652049362
   },
   {
     "id": 12,
@@ -139,7 +139,7 @@
     "epicSlug": "fallout-3-game-of-the-year-edition",
     "epicId": "00c12caef508413d992b3b5e0764aaef",
     "rating": 89.1,
-    "userRating": 83.32599770570665
+    "userRating": 83.32923816778212
   },
   {
     "id": 16,
@@ -150,7 +150,7 @@
     "epicSlug": "fallout-new-vegas",
     "epicId": "ed80f363e6074857afbd5171d4c5a50e",
     "rating": 81.9,
-    "userRating": 87.13843084764535
+    "userRating": 87.13825090292286
   },
   {
     "id": 17,
@@ -170,7 +170,7 @@
     "imageId": "co3wb2",
     "steamId": "12140",
     "rating": 73.8,
-    "userRating": 85.60832678730594
+    "userRating": 85.60818240514976
   },
   {
     "id": 19,
@@ -189,7 +189,7 @@
     "steamId": "7670",
     "gogId": "2022341186",
     "rating": 92.625,
-    "userRating": 86.70917046424941
+    "userRating": 86.70935863802353
   },
   {
     "id": 21,
@@ -361,7 +361,7 @@
     "steamId": "40990",
     "gogId": "1595659240",
     "rating": 62.66666666666666,
-    "userRating": 86.23290997491631
+    "userRating": 86.230833679628
   },
   {
     "id": 40,
@@ -532,7 +532,7 @@
     "imageId": "co8fpz",
     "steamId": "22330",
     "rating": 80.57142857142857,
-    "userRating": 85.10194803092372
+    "userRating": 85.10231195591365
   },
   {
     "id": 60,
@@ -644,7 +644,7 @@
     "imageId": "co1x7d",
     "steamId": "52003",
     "rating": 80,
-    "userRating": 86.40691557528923
+    "userRating": 86.40600772212022
   },
   {
     "id": 72,
@@ -653,7 +653,7 @@
     "imageId": "co1rs4",
     "steamId": "620",
     "rating": 92.44444444444444,
-    "userRating": 91.32940325194659
+    "userRating": 91.32943938472195
   },
   {
     "id": 73,
@@ -674,7 +674,7 @@
     "epicSlug": "mass-effect-2-digital-deluxe-edition-1427fe",
     "epicId": "d63910571c9e4ea0aae84da15511bf89",
     "rating": 95.6,
-    "userRating": 91.19215840158967
+    "userRating": 91.19231357051588
   },
   {
     "id": 75,
@@ -683,7 +683,7 @@
     "imageId": "co1x7q",
     "steamId": "1238020",
     "rating": 90.8125,
-    "userRating": 85.22346770385161
+    "userRating": 85.2277140009363
   },
   {
     "id": 76,
@@ -846,7 +846,7 @@
     "name": "Need for Speed: Hot Pursuit 2",
     "imageId": "co2098",
     "rating": 80,
-    "userRating": 75.1878384131109
+    "userRating": 75.00043931125832
   },
   {
     "id": 96,
@@ -854,7 +854,7 @@
     "name": "Need for Speed: Underground",
     "imageId": "co209g",
     "rating": 76.5,
-    "userRating": 82.95141088734403
+    "userRating": 82.95149472390072
   },
   {
     "id": 97,
@@ -999,7 +999,7 @@
     "imageId": "co6t4d",
     "steamId": "48190",
     "rating": 83.33333333333333,
-    "userRating": 82.82632404864597
+    "userRating": 82.82638361331573
   },
   {
     "id": 114,
@@ -1046,7 +1046,7 @@
     "steamId": "208580",
     "gogId": "1421404581",
     "rating": 85.83333333333333,
-    "userRating": 86.56426082814134
+    "userRating": 86.56175928939933
   },
   {
     "id": 119,
@@ -1054,7 +1054,7 @@
     "name": "Mortal Kombat",
     "imageId": "co20mc",
     "rating": 84.83333333333333,
-    "userRating": 81.86969407853076
+    "userRating": 81.8699084791925
   },
   {
     "id": 120,
@@ -1122,7 +1122,7 @@
     "epicSlug": "assassins-creed-2",
     "epicId": "d903b22e9bcb47279f5533c304dd68d0",
     "rating": 90.25,
-    "userRating": 86.71344346201545
+    "userRating": 86.71313087962127
   },
   {
     "id": 128,
@@ -1130,7 +1130,7 @@
     "name": "Assassin's Creed",
     "imageId": "co1rrw",
     "rating": 80.75,
-    "userRating": 73.35377250662756
+    "userRating": 73.13172875117213
   },
   {
     "id": 129,
@@ -1161,7 +1161,7 @@
     "name": "Warcraft III: Reign of Chaos",
     "imageId": "co1xuq",
     "rating": 93,
-    "userRating": 88.32471898237367
+    "userRating": 88.32597763268933
   },
   {
     "id": 133,
@@ -1333,7 +1333,7 @@
     "steamId": "6030",
     "gogId": "1428935917",
     "rating": 73.33333333333333,
-    "userRating": 84.08302082728804
+    "userRating": 84.035980418306
   },
   {
     "id": 153,
@@ -1343,7 +1343,7 @@
     "steamId": "6020",
     "gogId": "1428935726",
     "rating": 69.4,
-    "userRating": 83.81721419908536
+    "userRating": 83.8121321351883
   },
   {
     "id": 154,
@@ -1353,7 +1353,7 @@
     "steamId": "808910",
     "gogId": "1288119483",
     "rating": 70,
-    "userRating": 74.5330014742157
+    "userRating": 74.53422026864106
   },
   {
     "id": 155,
@@ -1426,7 +1426,7 @@
     "imageId": "co7k18",
     "steamId": "455910",
     "gogId": "1421404950",
-    "userRating": 76.25976390065327
+    "userRating": 76.26039418364232
   },
   {
     "id": 164,
@@ -1887,7 +1887,7 @@
     "imageId": "co86fo",
     "steamId": "501970",
     "gogId": "1207658841",
-    "userRating": 84.87603494143075
+    "userRating": 84.87325885059474
   },
   {
     "id": 223,
@@ -1977,7 +1977,7 @@
     "imageId": "co1nmw",
     "steamId": "220",
     "rating": 79.125,
-    "userRating": 90.33203772307965
+    "userRating": 90.33214301479235
   },
   {
     "id": 234,
@@ -2104,7 +2104,7 @@
     "steamId": "2203860",
     "gogId": "1207658963",
     "epicSlug": "populous-845452",
-    "userRating": 73.94010846999169
+    "userRating": 74.12836482769922
   },
   {
     "id": 249,
@@ -2286,7 +2286,7 @@
     "steamId": "33520",
     "gogId": "1207663953",
     "rating": 82,
-    "userRating": 81.38667360198141
+    "userRating": 81.89739841340727
   },
   {
     "id": 275,
@@ -2349,7 +2349,7 @@
     "steamId": "9010",
     "gogId": "1443699418",
     "rating": 68.2,
-    "userRating": 78.5095748173539
+    "userRating": 78.50937641527581
   },
   {
     "id": 282,
@@ -2411,7 +2411,7 @@
     "name": "Operation Flashpoint: Cold War Crisis",
     "imageId": "co2qw5",
     "rating": 90,
-    "userRating": 88.09442049472918
+    "userRating": 88.09605308371161
   },
   {
     "id": 289,
@@ -2473,7 +2473,7 @@
     "steamId": "17300",
     "gogId": "1809223221",
     "rating": 84.66666666666667,
-    "userRating": 80.58281058627861
+    "userRating": 80.58299923150655
   },
   {
     "id": 297,
@@ -2560,7 +2560,7 @@
     "epicSlug": "far-cry",
     "epicId": "bcfd4c5f761142459de031c4eec8715c",
     "rating": 87.5,
-    "userRating": 77.82072617949522
+    "userRating": 77.8208719044033
   },
   {
     "id": 307,
@@ -2576,7 +2576,7 @@
     "slug": "black-white",
     "name": "Black & White",
     "imageId": "co1u2x",
-    "userRating": 74.7603507352164
+    "userRating": 74.8543580618537
   },
   {
     "id": 309,
@@ -2666,7 +2666,7 @@
     "steamId": "4500",
     "gogId": "1207660573",
     "rating": 80,
-    "userRating": 81.25595561990549
+    "userRating": 81.25433766567534
   },
   {
     "id": 321,
@@ -2725,7 +2725,7 @@
     "name": "Age of Empires II: The Age of Kings",
     "imageId": "co55xo",
     "rating": 80,
-    "userRating": 86.09969900191162
+    "userRating": 86.05590911407647
   },
   {
     "id": 328,
@@ -2856,7 +2856,7 @@
     "imageId": "co1xbu",
     "steamId": "1238820",
     "rating": 85,
-    "userRating": 79.9184191071097
+    "userRating": 79.91830731943483
   },
   {
     "id": 344,
@@ -3004,7 +3004,7 @@
     "epicSlug": "far-cry-2",
     "epicId": "012faa7b34ed4fc5872d45f35e07d979",
     "rating": 57.66666666666666,
-    "userRating": 72.2348353639203
+    "userRating": 72.07904562794498
   },
   {
     "id": 362,
@@ -3169,7 +3169,7 @@
     "name": "Metal Gear Solid: Portable Ops",
     "imageId": "co2qok",
     "rating": 90,
-    "userRating": 67.77467492903644
+    "userRating": 67.87853434030492
   },
   {
     "id": 382,
@@ -3612,7 +3612,7 @@
     "name": "Spartan: Total Warrior",
     "imageId": "co1pej",
     "rating": 77.5,
-    "userRating": 70.44980735318114
+    "userRating": 70.44366039995097
   },
   {
     "id": 440,
@@ -3755,7 +3755,7 @@
     "name": "StarCraft II: Heart of the Swarm",
     "imageId": "co52n5",
     "rating": 89.11111111111111,
-    "userRating": 85.308091281723
+    "userRating": 85.3075822695864
   },
   {
     "id": 458,
@@ -3885,7 +3885,7 @@
     "imageId": "co1tnw",
     "steamId": "72850",
     "rating": 79.91666666666667,
-    "userRating": 87.66505587775677
+    "userRating": 87.66536378132473
   },
   {
     "id": 473,
@@ -3952,7 +3952,7 @@
     "name": "Silent Hill",
     "imageId": "co2vye",
     "rating": 82,
-    "userRating": 83.73533661403602
+    "userRating": 83.73571068691491
   },
   {
     "id": 481,
@@ -4002,7 +4002,7 @@
     "name": "Silent Hill: Shattered Memories",
     "imageId": "co2vyp",
     "rating": 75,
-    "userRating": 70.25980603780744
+    "userRating": 70.27303802391968
   },
   {
     "id": 487,
@@ -4065,7 +4065,7 @@
     "epicSlug": "heavy-rain",
     "epicId": "prod-aster",
     "rating": 80.25,
-    "userRating": 81.45596321172047
+    "userRating": 81.45523750749075
   },
   {
     "id": 494,
@@ -4127,7 +4127,7 @@
     "epicSlug": "batman-arkham-asylum",
     "epicId": "40e32b4dc5034362a156cec0edd0f30a",
     "rating": 89.4,
-    "userRating": 85.57697379986729
+    "userRating": 85.57642849007786
   },
   {
     "id": 501,
@@ -4138,7 +4138,7 @@
     "epicSlug": "batman-arkham-city",
     "epicId": "f7caa001841e43418e0dcac647eed1b0",
     "rating": 91.2,
-    "userRating": 87.57842877439057
+    "userRating": 87.57881219028945
   },
   {
     "id": 502,
@@ -4163,7 +4163,7 @@
     "name": "Fable III",
     "imageId": "co231s",
     "rating": 78,
-    "userRating": 68.6219087378606
+    "userRating": 68.51494040488808
   },
   {
     "id": 505,
@@ -4379,7 +4379,7 @@
     "epicSlug": "far-cry-3",
     "epicId": "prod-hellebore",
     "rating": 89.53333333333333,
-    "userRating": 83.42703739438636
+    "userRating": 83.427160354157
   },
   {
     "id": 530,
@@ -4415,7 +4415,7 @@
     "imageId": "co5pcs",
     "steamId": "205100",
     "rating": 84.8125,
-    "userRating": 84.85022184919734
+    "userRating": 84.85088336694776
   },
   {
     "id": 534,
@@ -4460,7 +4460,7 @@
     "epicSlug": "bioshock-infinite-complete-edition",
     "epicId": "55e96fd93d05476990b04ddd90431b62",
     "rating": 93.21428571428571,
-    "userRating": 85.64372068776287
+    "userRating": 85.64424745796393
   },
   {
     "id": 539,
@@ -4506,7 +4506,7 @@
     "imageId": "co1uuf",
     "steamId": "33420",
     "rating": 50.83333333333334,
-    "userRating": 54.07495784141282
+    "userRating": 54.07402559357698
   },
   {
     "id": 544,
@@ -4524,7 +4524,7 @@
     "imageId": "co1wkl",
     "steamId": "42700",
     "rating": 81.41666666666667,
-    "userRating": 79.26601643895017
+    "userRating": 79.26641224422619
   },
   {
     "id": 546,
@@ -4615,7 +4615,7 @@
     "imageId": "co3jhe",
     "steamId": "47790",
     "rating": 74.44444444444444,
-    "userRating": 69.02478946631557
+    "userRating": 69.02648008624739
   },
   {
     "id": 557,
@@ -4641,7 +4641,7 @@
     "imageId": "co3cwt",
     "steamId": "10180",
     "rating": 85.27272727272727,
-    "userRating": 81.24444007519546
+    "userRating": 81.234526095322
   },
   {
     "id": 560,
@@ -4692,7 +4692,7 @@
     "name": "Uncharted 2: Among Thieves",
     "imageId": "co1tnb",
     "rating": 95.375,
-    "userRating": 88.641091788689
+    "userRating": 88.64079967818125
   },
   {
     "id": 566,
@@ -5130,7 +5130,7 @@
     "imageId": "co3acf",
     "steamId": "2630",
     "rating": 84.4,
-    "userRating": 82.88301771866038
+    "userRating": 82.88107957470858
   },
   {
     "id": 623,
@@ -5716,7 +5716,7 @@
     "name": "FIFA Soccer 06",
     "imageId": "co2079",
     "rating": 70,
-    "userRating": 72.5510265871588
+    "userRating": 72.54804805480586
   },
   {
     "id": 701,
@@ -5961,7 +5961,7 @@
     "imageId": "co2lb9",
     "steamId": "12250",
     "rating": 93.14285714285714,
-    "userRating": 90.08599529337778
+    "userRating": 90.08591612529649
   },
   {
     "id": 733,
@@ -5970,7 +5970,7 @@
     "imageId": "co2lbb",
     "steamId": "12110",
     "rating": 93.8,
-    "userRating": 87.30775925787444
+    "userRating": 87.30765210320433
   },
   {
     "id": 734,
@@ -6602,7 +6602,7 @@
     "slug": "nhl-2004",
     "name": "NHL 2004",
     "imageId": "co2gv0",
-    "userRating": 79.61620790406
+    "userRating": 71.97732134646257
   },
   {
     "id": 817,
@@ -6625,7 +6625,7 @@
     "imageId": "co2lb2",
     "steamId": "12180",
     "rating": 70,
-    "userRating": 78.47456006018793
+    "userRating": 78.4646360908688
   },
   {
     "id": 820,
@@ -7250,7 +7250,7 @@
     "name": "The Operative: No One Lives Forever",
     "imageId": "co8yzl",
     "rating": 68,
-    "userRating": 83.4473077193308
+    "userRating": 83.5651390610856
   },
   {
     "id": 898,
@@ -7356,7 +7356,7 @@
     "epicSlug": "splinter-cell",
     "epicId": "f4a7236136ae48feadc7b6dc7d047cfa",
     "rating": 84.55555555555556,
-    "userRating": 82.95623695649101
+    "userRating": 82.95637381450811
   },
   {
     "id": 911,
@@ -7385,7 +7385,7 @@
     "name": "Tony Hawk's Pro Skater 2",
     "imageId": "co1y77",
     "rating": 86.66666666666667,
-    "userRating": 85.87710553586658
+    "userRating": 85.89172435693038
   },
   {
     "id": 914,
@@ -7656,7 +7656,7 @@
     "name": "Worms 2",
     "imageId": "co1xjb",
     "gogId": "1207659104",
-    "userRating": 81.36395619624739
+    "userRating": 81.34731395356583
   },
   {
     "id": 948,
@@ -7665,7 +7665,7 @@
     "imageId": "co1rkc",
     "steamId": "217200",
     "gogId": "1462173886",
-    "userRating": 82.62470378916619
+    "userRating": 82.60969436916963
   },
   {
     "id": 949,
@@ -7803,7 +7803,7 @@
     "name": "Stronghold",
     "imageId": "co7nln",
     "steamId": "40960",
-    "userRating": 82.20774922698524
+    "userRating": 82.20524710865162
   },
   {
     "id": 966,
@@ -7914,7 +7914,7 @@
     "imageId": "co1wkn",
     "steamId": "115300",
     "rating": 81.07692307692308,
-    "userRating": 73.53829782327219
+    "userRating": 73.5436332250703
   },
   {
     "id": 980,
@@ -8176,7 +8176,7 @@
     "name": "The Last of Us",
     "imageId": "co1r7f",
     "rating": 91.53846153846153,
-    "userRating": 92.752391245816
+    "userRating": 92.75248197094719
   },
   {
     "id": 1010,
@@ -8276,7 +8276,7 @@
     "epicSlug": "grand-theft-auto-v",
     "epicId": "68d2cc08f9a94b8fb51af4f5cfa6d41b",
     "rating": 88.13793103448276,
-    "userRating": 89.5443328441645
+    "userRating": 89.54355755605522
   },
   {
     "id": 1021,
@@ -8697,7 +8697,7 @@
     "slug": "wario-land-super-mario-land-3",
     "name": "Wario Land: Super Mario Land 3",
     "imageId": "co216h",
-    "userRating": 80.0762907072258
+    "userRating": 80.10621808320508
   },
   {
     "id": 1073,
@@ -8713,7 +8713,7 @@
     "name": "Super Mario 64",
     "imageId": "co721v",
     "rating": 89,
-    "userRating": 88.54799582947798
+    "userRating": 88.5481546955169
   },
   {
     "id": 1075,
@@ -8737,7 +8737,7 @@
     "name": "Super Mario Galaxy",
     "imageId": "co21ro",
     "rating": 98.75,
-    "userRating": 88.76159318016242
+    "userRating": 88.76178734038766
   },
   {
     "id": 1078,
@@ -8870,7 +8870,7 @@
     "slug": "donkey-kong-64",
     "name": "Donkey Kong 64",
     "imageId": "co289i",
-    "userRating": 74.02389361177356
+    "userRating": 74.1712582335227
   },
   {
     "id": 1097,
@@ -9380,7 +9380,7 @@
     "imageId": "co1rbu",
     "steamId": "203160",
     "rating": 84.64285714285714,
-    "userRating": 81.54458746031638
+    "userRating": 81.54444528681131
   },
   {
     "id": 1165,
@@ -9534,7 +9534,7 @@
     "imageId": "co4eiu",
     "steamId": "1407200",
     "rating": 72.9090909090909,
-    "userRating": 76.30958627822005
+    "userRating": 76.31119543528244
   },
   {
     "id": 1185,
@@ -9847,7 +9847,7 @@
     "name": "Kingdom Hearts Birth by Sleep",
     "imageId": "co2ych",
     "rating": 82.66666666666667,
-    "userRating": 84.95632804134547
+    "userRating": 84.9609063969347
   },
   {
     "id": 1225,
@@ -10146,7 +10146,7 @@
     "epicSlug": "south-park-the-stick-of-truth",
     "epicId": "3297088828eb457fb2e09f7906bb59a1",
     "rating": 80.35714285714286,
-    "userRating": 83.68025134589253
+    "userRating": 83.68423872839786
   },
   {
     "id": 1263,
@@ -10178,7 +10178,7 @@
     "imageId": "co1xii",
     "steamId": "208480",
     "rating": 81.17647058823529,
-    "userRating": 73.57650725686543
+    "userRating": 73.57645279493886
   },
   {
     "id": 1267,
@@ -10501,7 +10501,7 @@
     "imageId": "co1ygp",
     "steamId": "235600",
     "rating": 78.38461538461539,
-    "userRating": 81.44281295082914
+    "userRating": 81.44246259916692
   },
   {
     "id": 1306,
@@ -10532,7 +10532,7 @@
     "name": "Medal of Honor: Frontline",
     "imageId": "co30sk",
     "rating": 93.33333333333333,
-    "userRating": 76.71578616670573
+    "userRating": 76.72307067594593
   },
   {
     "id": 1310,
@@ -10631,7 +10631,7 @@
     "name": "Turok: Dinosaur Hunter",
     "imageId": "co8yzh",
     "rating": 78.5,
-    "userRating": 69.50369321044585
+    "userRating": 69.53608227027145
   },
   {
     "id": 1322,
@@ -10714,7 +10714,7 @@
     "epicSlug": "limbo",
     "epicId": "483e8369f22e4c46884b0b8406a33bde",
     "rating": 84,
-    "userRating": 80.94203866846264
+    "userRating": 80.93862994670869
   },
   {
     "id": 1332,
@@ -10792,7 +10792,7 @@
     "steamId": "3830",
     "gogId": "1207658807",
     "rating": 84.83333333333333,
-    "userRating": 83.26225267180314
+    "userRating": 83.26269921616185
   },
   {
     "id": 1340,
@@ -11118,7 +11118,7 @@
     "steamId": "50300",
     "gogId": "1710761915",
     "rating": 76.66666666666667,
-    "userRating": 82.0567481825595
+    "userRating": 82.05651833176233
   },
   {
     "id": 1378,
@@ -11163,7 +11163,7 @@
     "steamId": "219150",
     "gogId": "1207659118",
     "rating": 86.2,
-    "userRating": 82.98234178715099
+    "userRating": 82.96798033499931
   },
   {
     "id": 1385,
@@ -11605,7 +11605,7 @@
     "name": "Fire Emblem Awakening",
     "imageId": "co668y",
     "rating": 90.3,
-    "userRating": 85.1755157761081
+    "userRating": 85.17578307664724
   },
   {
     "id": 1444,
@@ -11729,7 +11729,7 @@
     "name": "LocoRoco 2",
     "imageId": "co7ja3",
     "rating": 92.5,
-    "userRating": 84.67667124028166
+    "userRating": 83.69235712281096
   },
   {
     "id": 1462,
@@ -12060,7 +12060,7 @@
     "slug": "pokemon-blue-version",
     "name": "Pokémon Blue Version",
     "imageId": "co5pi7",
-    "userRating": 85.97368971315774
+    "userRating": 85.97355494092467
   },
   {
     "id": 1512,
@@ -12138,7 +12138,7 @@
     "name": "Pokémon Black Version",
     "imageId": "co1z1x",
     "rating": 88,
-    "userRating": 81.12383937760947
+    "userRating": 81.1259201435994
   },
   {
     "id": 1522,
@@ -12442,7 +12442,7 @@
     "name": "Pokémon Red Version",
     "imageId": "co5pi4",
     "rating": 75,
-    "userRating": 84.64799365259492
+    "userRating": 84.64725237609665
   },
   {
     "id": 1563,
@@ -12995,7 +12995,7 @@
     "name": "GoldenEye 007",
     "imageId": "co62k0",
     "rating": 88,
-    "userRating": 85.69319571864443
+    "userRating": 85.77243586940864
   },
   {
     "id": 1639,
@@ -13478,7 +13478,7 @@
     "name": "WarioWare: Touched!",
     "imageId": "co4b7s",
     "rating": 70,
-    "userRating": 79.87778764810587
+    "userRating": 79.95923575830355
   },
   {
     "id": 1706,
@@ -14663,7 +14663,7 @@
     "epicSlug": "walking-dead-season-one",
     "epicId": "prod-bloodroot",
     "rating": 84.3529411764706,
-    "userRating": 85.8787971625743
+    "userRating": 85.8879116006994
   },
   {
     "id": 1872,
@@ -14752,7 +14752,7 @@
     "epicSlug": "baldurs-gate-enhanced-edition",
     "epicId": "c58741825ec24c65ad4b3820abe46eee",
     "rating": 78.4,
-    "userRating": 84.31884287714567
+    "userRating": 84.32179658470216
   },
   {
     "id": 1881,
@@ -14955,7 +14955,7 @@
     "epicSlug": "fortnite",
     "epicId": "prod-fn",
     "rating": 82.6,
-    "userRating": 70.92110993445489
+    "userRating": 70.92108157887151
   },
   {
     "id": 1906,
@@ -15083,7 +15083,7 @@
     "name": "Black & White 2",
     "imageId": "co1vgu",
     "rating": 73.33333333333333,
-    "userRating": 75.36340285762782
+    "userRating": 75.36567387041669
   },
   {
     "id": 1922,
@@ -15243,7 +15243,7 @@
     "gogId": "1207664663",
     "epicSlug": "home",
     "rating": 91.73076923076923,
-    "userRating": 93.76786995679625
+    "userRating": 93.76797016338026
   },
   {
     "id": 1943,
@@ -15393,7 +15393,7 @@
     "steamId": "6300",
     "gogId": "1207659045",
     "rating": 62,
-    "userRating": 81.07451179554212
+    "userRating": 81.07697604780077
   },
   {
     "id": 1962,
@@ -15460,7 +15460,7 @@
     "imageId": "co4qfn",
     "steamId": "242050",
     "rating": 84.57142857142857,
-    "userRating": 83.25631567601475
+    "userRating": 83.25655266674144
   },
   {
     "id": 1971,
@@ -15512,7 +15512,7 @@
     "steamId": "204450",
     "gogId": "2015389384",
     "rating": 74.6,
-    "userRating": 77.5629845029861
+    "userRating": 77.56405488100333
   },
   {
     "id": 1977,
@@ -15543,7 +15543,7 @@
     "name": "Q*bert",
     "imageId": "co2pp4",
     "rating": 64,
-    "userRating": 69.45466960286562
+    "userRating": 69.43480403419153
   },
   {
     "id": 1981,
@@ -15937,7 +15937,7 @@
     "steamId": "233470",
     "gogId": "1207659200",
     "rating": 80,
-    "userRating": 67.08378309517941
+    "userRating": 67.08587052534475
   },
   {
     "id": 2030,
@@ -15959,7 +15959,7 @@
     "epicSlug": "wolfenstein-the-new-order",
     "epicId": "e52138d15d944e8ca8791c4090cc09cd",
     "rating": 77.3125,
-    "userRating": 81.57892494537339
+    "userRating": 81.57852757980206
   },
   {
     "id": 2032,
@@ -16414,7 +16414,7 @@
     "steamId": "274170",
     "gogId": "1424773427",
     "rating": 71.3076923076923,
-    "userRating": 78.27378355867096
+    "userRating": 78.29542143812756
   },
   {
     "id": 2129,
@@ -16521,7 +16521,7 @@
     "name": "LittleBigPlanet 2",
     "imageId": "co2ijw",
     "rating": 93.75,
-    "userRating": 82.3273680573846
+    "userRating": 82.35222314941396
   },
   {
     "id": 2141,
@@ -16834,7 +16834,7 @@
     "name": "Wii Sports",
     "imageId": "co3vge",
     "rating": 75,
-    "userRating": 75.00518580463104
+    "userRating": 74.98193571121179
   },
   {
     "id": 2182,
@@ -17371,7 +17371,7 @@
     "name": "Dragon Ball Z: Budokai Tenkaichi 3",
     "imageId": "co3r52",
     "rating": 68.66666666666667,
-    "userRating": 79.21616233730985
+    "userRating": 79.21687117214184
   },
   {
     "id": 2255,
@@ -17477,7 +17477,7 @@
     "name": "Sonic Colors",
     "imageId": "co4wdr",
     "rating": 75.2,
-    "userRating": 69.1184653641504
+    "userRating": 69.1326086176562
   },
   {
     "id": 2268,
@@ -17652,7 +17652,7 @@
     "name": "Pokémon Stadium 2",
     "imageId": "co4w07",
     "rating": 60,
-    "userRating": 75.9841871069384
+    "userRating": 75.98842602181995
   },
   {
     "id": 2291,
@@ -17908,21 +17908,21 @@
     "name": "Mario Party",
     "imageId": "co22qr",
     "rating": 72,
-    "userRating": 79.83193491814602
+    "userRating": 79.42813607680756
   },
   {
     "id": 2328,
     "slug": "mario-party-2",
     "name": "Mario Party 2",
     "imageId": "co21yt",
-    "userRating": 78.13669902289219
+    "userRating": 77.91244178365196
   },
   {
     "id": 2329,
     "slug": "mario-party-3",
     "name": "Mario Party 3",
     "imageId": "co21yu",
-    "userRating": 74.70134685143807
+    "userRating": 74.48333374331062
   },
   {
     "id": 2330,
@@ -17930,7 +17930,7 @@
     "name": "Mario Party 4",
     "imageId": "co2jxh",
     "rating": 50,
-    "userRating": 73.86681426546347
+    "userRating": 73.30466312256044
   },
   {
     "id": 2331,
@@ -18157,7 +18157,7 @@
     "name": "Total War: Rome II",
     "imageId": "co1qs5",
     "rating": 71.9090909090909,
-    "userRating": 78.35218319325031
+    "userRating": 78.3555322638387
   },
   {
     "id": 2360,
@@ -18919,7 +18919,7 @@
     "epicSlug": "prince-of-persia-the-forgotten-sands",
     "epicId": "0fb79da53f3e4000b14cbdc1d0380aea",
     "rating": 80.8,
-    "userRating": 68.02361108680387
+    "userRating": 68.02048939353755
   },
   {
     "id": 2469,
@@ -19674,7 +19674,7 @@
     "slug": "dragon-ball-z-tenkaichi-tag-team",
     "name": "Dragon Ball Z: Tenkaichi Tag Team",
     "imageId": "co53mc",
-    "userRating": 69.92461556777513
+    "userRating": 69.9390945208933
   },
   {
     "id": 2573,
@@ -19704,7 +19704,7 @@
     "name": "Dragon Ball Z: Supersonic Warriors",
     "imageId": "co3y03",
     "rating": 77,
-    "userRating": 62.64829981579155
+    "userRating": 62.66593097298249
   },
   {
     "id": 2577,
@@ -20665,7 +20665,7 @@
     "name": "Tony Hawk's Underground",
     "imageId": "co2g2b",
     "rating": 80,
-    "userRating": 80.00657922498021
+    "userRating": 80.00639007207369
   },
   {
     "id": 2699,
@@ -20859,7 +20859,7 @@
     "name": "Diddy Kong Racing",
     "imageId": "co1wgj",
     "rating": 50,
-    "userRating": 79.15822199721634
+    "userRating": 79.15504925458632
   },
   {
     "id": 2724,
@@ -20965,7 +20965,7 @@
     "epicSlug": "lego-batman",
     "epicId": "a57e4867ffd64aae839ed3a31764bf93",
     "rating": 75.75,
-    "userRating": 73.38859018558301
+    "userRating": 73.36628192634977
   },
   {
     "id": 2739,
@@ -21299,7 +21299,7 @@
     "slug": "nicktoons-battle-for-volcano-island",
     "name": "Nicktoons: Battle for Volcano Island",
     "imageId": "co2qug",
-    "userRating": 59.53121256814874
+    "userRating": 69.39347185236304
   },
   {
     "id": 2785,
@@ -22098,7 +22098,7 @@
     "name": "EarthBound",
     "imageId": "co6v07",
     "rating": 93.33333333333333,
-    "userRating": 89.06163531720019
+    "userRating": 89.06204452662593
   },
   {
     "id": 2900,
@@ -22866,7 +22866,7 @@
     "epicSlug": "the-wolf-among-us",
     "epicId": "80d9dee364f64e83ace0a57139fb45a1",
     "rating": 79.52272727272727,
-    "userRating": 83.30054478940397
+    "userRating": 83.3026246278218
   },
   {
     "id": 2994,
@@ -22930,7 +22930,7 @@
     "name": "Dragon's Crown",
     "imageId": "co3wc6",
     "rating": 80.9090909090909,
-    "userRating": 78.52955046214936
+    "userRating": 78.53034973010212
   },
   {
     "id": 3003,
@@ -22953,7 +22953,7 @@
     "slug": "superman-the-new-superman-adventures",
     "name": "Superman: The New Superman Adventures",
     "imageId": "co2b3i",
-    "userRating": 19.05796007181497
+    "userRating": 19.05546083992141
   },
   {
     "id": 3006,
@@ -23114,7 +23114,7 @@
     "imageId": "co20pd",
     "steamId": "241930",
     "rating": 83.88888888888889,
-    "userRating": 79.49471944298429
+    "userRating": 79.49558350834951
   },
   {
     "id": 3026,
@@ -23247,7 +23247,7 @@
     "imageId": "co65yq",
     "steamId": "239140",
     "rating": 72.05882352941177,
-    "userRating": 79.52027187389376
+    "userRating": 79.52041556199303
   },
   {
     "id": 3043,
@@ -23354,7 +23354,7 @@
     "slug": "rampage-world-tour",
     "name": "Rampage World Tour",
     "imageId": "co25gh",
-    "userRating": 71.89730201168955
+    "userRating": 71.89624221421319
   },
   {
     "id": 3057,
@@ -23458,7 +23458,7 @@
     "imageId": "co7et5",
     "steamId": "227300",
     "rating": 87.5,
-    "userRating": 78.16152431827794
+    "userRating": 78.1611887694483
   },
   {
     "id": 3071,
@@ -23695,7 +23695,7 @@
     "epicSlug": "walking-dead-season-two",
     "epicId": "prod-buttercup",
     "rating": 81.13888888888889,
-    "userRating": 79.67189332730199
+    "userRating": 79.68701192743394
   },
   {
     "id": 3098,
@@ -23707,7 +23707,7 @@
     "epicSlug": "giana-sisters-twisted-dreams-9124c7",
     "epicId": "b93b26322cc54b33b28356b4e03afedc",
     "rating": 78.5,
-    "userRating": 77.6360497340552
+    "userRating": 77.95842492928269
   },
   {
     "id": 3099,
@@ -23737,7 +23737,7 @@
     "steamId": "240760",
     "gogId": "1207665783",
     "rating": 77.5,
-    "userRating": 73.75729006681706
+    "userRating": 73.77445854625432
   },
   {
     "id": 3102,
@@ -24089,7 +24089,7 @@
     "name": "Plants vs. Zombies: Garden Warfare",
     "imageId": "co2qyz",
     "rating": 79.6842105263158,
-    "userRating": 67.74042021403405
+    "userRating": 67.7421109295227
   },
   {
     "id": 3147,
@@ -24439,7 +24439,7 @@
     "imageId": "co6yzr",
     "steamId": "71113",
     "rating": 85,
-    "userRating": 81.85179929793657
+    "userRating": 81.85169537712622
   },
   {
     "id": 3193,
@@ -24593,7 +24593,7 @@
     "epicSlug": "tropico-5",
     "epicId": "971e600da97c45a4aa98b2f8dc856b1d",
     "rating": 72.35714285714286,
-    "userRating": 73.46740263125714
+    "userRating": 73.2529618351322
   },
   {
     "id": 3212,
@@ -24611,7 +24611,7 @@
     "slug": "yoshi-s-story",
     "name": "Yoshi's Story",
     "imageId": "co260t",
-    "userRating": 72.55348480654999
+    "userRating": 72.55159544171734
   },
   {
     "id": 3214,
@@ -25062,7 +25062,7 @@
     "name": "Grand Theft Auto: Chinatown Wars",
     "imageId": "co2lba",
     "rating": 89,
-    "userRating": 77.34647974365049
+    "userRating": 77.34804306055145
   },
   {
     "id": 3271,
@@ -25436,7 +25436,7 @@
     "slug": "mighty-morphin-power-rangers-fa4e8d30-d1cf-46cb-8c9c-e8dd087abaa8",
     "name": "Mighty Morphin Power Rangers",
     "imageId": "co63o4",
-    "userRating": 55.97131382284181
+    "userRating": 55.97373026291904
   },
   {
     "id": 3325,
@@ -25544,7 +25544,7 @@
     "name": "Snowboard Kids",
     "imageId": "co28cg",
     "rating": 40,
-    "userRating": 70.68908601883777
+    "userRating": 70.66856836381851
   },
   {
     "id": 3343,
@@ -25604,7 +25604,7 @@
     "name": "Paper Mario: Sticker Star",
     "imageId": "co1tfp",
     "rating": 78.81818181818181,
-    "userRating": 68.85758510895838
+    "userRating": 68.84136672416332
   },
   {
     "id": 3351,
@@ -25612,7 +25612,7 @@
     "name": "Mario & Luigi: Superstar Saga",
     "imageId": "co21rg",
     "rating": 86,
-    "userRating": 85.39215593361901
+    "userRating": 85.3918792303618
   },
   {
     "id": 3352,
@@ -25685,7 +25685,7 @@
     "name": "Mario & Luigi: Bowser's Inside Story",
     "imageId": "co21vr",
     "rating": 96,
-    "userRating": 89.44412612755636
+    "userRating": 89.44419350073566
   },
   {
     "id": 3364,
@@ -25693,7 +25693,7 @@
     "name": "Mario & Luigi: Partners in Time",
     "imageId": "co21rk",
     "rating": 90.66666666666667,
-    "userRating": 79.51476973487934
+    "userRating": 79.51562906697504
   },
   {
     "id": 3365,
@@ -25958,7 +25958,7 @@
     "name": "Mario Golf",
     "imageId": "co2uk5",
     "rating": 93,
-    "userRating": 69.35171145952181
+    "userRating": 69.39040060361775
   },
   {
     "id": 3402,
@@ -26533,7 +26533,7 @@
     "slug": "f-zero-x",
     "name": "F-Zero X",
     "imageId": "co53i2",
-    "userRating": 78.89913785493985
+    "userRating": 79.0194358406142
   },
   {
     "id": 3490,
@@ -26711,7 +26711,7 @@
     "slug": "international-superstar-soccer-64",
     "name": "International Superstar Soccer 64",
     "imageId": "co7rup",
-    "userRating": 75.88920185753726
+    "userRating": 75.82655828474321
   },
   {
     "id": 3517,
@@ -26878,7 +26878,7 @@
     "slug": "nagano-winter-olympics-98",
     "name": "Nagano Winter Olympics '98",
     "imageId": "co39vf",
-    "userRating": 51.37926550964607
+    "userRating": 55.21287478840824
   },
   {
     "id": 3547,
@@ -27304,7 +27304,7 @@
     "slug": "tonic-trouble",
     "name": "Tonic Trouble",
     "imageId": "co28st",
-    "userRating": 56.23094145988893
+    "userRating": 58.41059446711984
   },
   {
     "id": 3615,
@@ -27401,7 +27401,7 @@
     "slug": "wave-race-64",
     "name": "Wave Race 64",
     "imageId": "co2602",
-    "userRating": 73.84206673206191
+    "userRating": 73.86105712474378
   },
   {
     "id": 3630,
@@ -27467,7 +27467,7 @@
     "slug": "world-cup-98",
     "name": "World Cup 98",
     "imageId": "co207z",
-    "userRating": 78.85684972633736
+    "userRating": 78.87062890538016
   },
   {
     "id": 3642,
@@ -27835,7 +27835,7 @@
     "slug": "the-settlers-fourth-edition",
     "name": "The Settlers IV",
     "imageId": "co94wz",
-    "userRating": 80.69795810818164
+    "userRating": 80.65402040069613
   },
   {
     "id": 3698,
@@ -28027,7 +28027,7 @@
     "name": "Kirby's Return to Dream Land",
     "imageId": "co1w9v",
     "rating": 86.5,
-    "userRating": 86.27140489687304
+    "userRating": 85.18067005225757
   },
   {
     "id": 3726,
@@ -28333,7 +28333,7 @@
     "name": "Madagascar",
     "imageId": "co2d1g",
     "rating": 66,
-    "userRating": 70.30644266506596
+    "userRating": 70.30799255569421
   },
   {
     "id": 3765,
@@ -29758,7 +29758,7 @@
     "name": "The Incredible Hulk: Ultimate Destruction",
     "imageId": "co2dzh",
     "rating": 86.33333333333333,
-    "userRating": 75.72371898302191
+    "userRating": 74.54922553038264
   },
   {
     "id": 3955,
@@ -30355,7 +30355,7 @@
     "name": "NBA Street",
     "imageId": "co2eki",
     "rating": 88,
-    "userRating": 86.16707121987213
+    "userRating": 86.15630742836225
   },
   {
     "id": 4036,
@@ -30537,7 +30537,7 @@
     "name": "Over the Hedge",
     "imageId": "co5p6q",
     "rating": 57.6,
-    "userRating": 53.4418422836465
+    "userRating": 53.47008877778858
   },
   {
     "id": 4060,
@@ -31355,7 +31355,7 @@
     "slug": "shadow-hearts",
     "name": "Shadow Hearts",
     "imageId": "co7nmo",
-    "userRating": 80.46655773398192
+    "userRating": 80.47179541901157
   },
   {
     "id": 4171,
@@ -32956,7 +32956,7 @@
     "slug": "teenage-mutant-ninja-turtles-the-hyperstone-heist",
     "name": "Teenage Mutant Ninja Turtles: The HyperStone Heist",
     "imageId": "co3zbs",
-    "userRating": 77.39697072629187
+    "userRating": 77.63305012404096
   },
   {
     "id": 4405,
@@ -33176,7 +33176,7 @@
     "imageId": "co5kkj",
     "steamId": "71163",
     "rating": 90,
-    "userRating": 86.7000880012496
+    "userRating": 86.70034431729007
   },
   {
     "id": 4439,
@@ -35061,7 +35061,7 @@
     "name": "Batman: The Brave and the Bold - The Videogame",
     "imageId": "co2hfo",
     "rating": 77.66666666666667,
-    "userRating": 68.59063809778297
+    "userRating": 68.97689870756598
   },
   {
     "id": 4708,
@@ -37784,7 +37784,7 @@
     "steamId": "230230",
     "gogId": "1207664923",
     "rating": 86.55555555555556,
-    "userRating": 84.5575683152196
+    "userRating": 84.54294133914973
   },
   {
     "id": 5083,
@@ -40130,7 +40130,7 @@
     "slug": "pitfall",
     "name": "Pitfall!",
     "imageId": "co9ck4",
-    "userRating": 71.85698003268455
+    "userRating": 71.8433966539108
   },
   {
     "id": 5412,
@@ -41619,7 +41619,7 @@
     "gogId": "1207666373",
     "epicSlug": "baldurs-gate-2-enhanced-edition",
     "epicId": "912112caae164d4abc853cda08dafe0f",
-    "userRating": 83.77659080855554
+    "userRating": 83.78405812435601
   },
   {
     "id": 5614,
@@ -42183,7 +42183,7 @@
     "name": "Pole Position",
     "imageId": "co2xew",
     "rating": 60,
-    "userRating": 70.31767387508764
+    "userRating": 70.30973102496637
   },
   {
     "id": 5692,
@@ -42740,7 +42740,7 @@
     "epicSlug": "steamworld-dig-05e1e1",
     "epicId": "b74e9ab5f05549ecb4f7a01ceaf70eb9",
     "rating": 81.125,
-    "userRating": 73.52776808446193
+    "userRating": 73.52209814525904
   },
   {
     "id": 5773,
@@ -46399,7 +46399,7 @@
     "name": "Virtua Tennis",
     "imageId": "co2f1k",
     "rating": 50,
-    "userRating": 86.27977481434473
+    "userRating": 86.54508673947952
   },
   {
     "id": 6292,
@@ -47069,7 +47069,7 @@
     "slug": "dragon-ball-advanced-adventure",
     "name": "Dragon Ball: Advanced Adventure",
     "imageId": "co3zef",
-    "userRating": 79.19209614155156
+    "userRating": 79.19546034452334
   },
   {
     "id": 6387,
@@ -48355,7 +48355,7 @@
     "imageId": "co2gvl",
     "steamId": "12200",
     "rating": 80,
-    "userRating": 80.86793056551798
+    "userRating": 80.86830325272555
   },
   {
     "id": 6575,
@@ -48775,7 +48775,7 @@
     "imageId": "co1wky",
     "steamId": "209650",
     "rating": 80.2,
-    "userRating": 71.66089255723938
+    "userRating": 71.67017046065793
   },
   {
     "id": 6633,
@@ -49241,7 +49241,7 @@
     "steamId": "253230",
     "gogId": "1686426343",
     "rating": 79.6,
-    "userRating": 82.49983804347593
+    "userRating": 82.49936162762654
   },
   {
     "id": 6706,
@@ -49260,7 +49260,7 @@
     "epicSlug": "tales-from-the-borderlands",
     "epicId": "b88edafefdc44788b1cc12e195685b01",
     "rating": 87.82142857142857,
-    "userRating": 85.11352968514976
+    "userRating": 85.10254347249673
   },
   {
     "id": 6708,
@@ -49756,7 +49756,7 @@
     "imageId": "co2628",
     "steamId": "94590",
     "gogId": "1441715815",
-    "userRating": 79.00306790053399
+    "userRating": 78.99832269419265
   },
   {
     "id": 6779,
@@ -52901,7 +52901,7 @@
     "imageId": "co5ff7",
     "steamId": "412830",
     "rating": 80,
-    "userRating": 91.38396945978624
+    "userRating": 91.3810227426137
   },
   {
     "id": 7195,
@@ -53010,7 +53010,7 @@
     "name": "Spaceteam",
     "imageId": "ngiojhhzbkd8jojw42id",
     "rating": 80,
-    "userRating": 70.07091557534952
+    "userRating": 70.04505573007535
   },
   {
     "id": 7208,
@@ -53116,7 +53116,7 @@
     "imageId": "co2z2m",
     "steamId": "315440",
     "rating": 59,
-    "userRating": 60.5093211243416
+    "userRating": 60.51887913006585
   },
   {
     "id": 7221,
@@ -53428,7 +53428,7 @@
     "imageId": "co22xz",
     "steamId": "260730",
     "gogId": "1207658926",
-    "userRating": 80.67776984201542
+    "userRating": 80.67912818026586
   },
   {
     "id": 7261,
@@ -53895,7 +53895,7 @@
     "steamId": "391220",
     "epicSlug": "rise-of-the-tomb-raider",
     "rating": 87.04,
-    "userRating": 81.2202403722877
+    "userRating": 81.22021598616573
   },
   {
     "id": 7324,
@@ -53966,7 +53966,7 @@
     "name": "Uncharted 4: A Thief's End",
     "imageId": "co1r7h",
     "rating": 93.24,
-    "userRating": 90.42304794210114
+    "userRating": 90.42290363975073
   },
   {
     "id": 7332,
@@ -54002,7 +54002,7 @@
     "name": "Splatoon",
     "imageId": "co2hwo",
     "rating": 81,
-    "userRating": 81.13817593159393
+    "userRating": 81.13853510120002
   },
   {
     "id": 7336,
@@ -54093,7 +54093,7 @@
     "name": "The Legend of Zelda: Breath of the Wild",
     "imageId": "co3p2d",
     "rating": 97.5925925925926,
-    "userRating": 92.48962931502592
+    "userRating": 92.48939990810331
   },
   {
     "id": 7347,
@@ -55975,7 +55975,7 @@
     "steamId": "319630",
     "gogId": "1931614212",
     "rating": 78.83783783783784,
-    "userRating": 82.98219587298112
+    "userRating": 82.98227335743238
   },
   {
     "id": 7600,
@@ -56058,7 +56058,7 @@
     "steamId": "330840",
     "gogId": "1432208050",
     "rating": 74.92307692307692,
-    "userRating": 70.57281329482437
+    "userRating": 70.5701096255803
   },
   {
     "id": 7611,
@@ -56791,7 +56791,7 @@
     "epicSlug": "this-war-of-mine",
     "epicId": "ad5b87d7aaff49e6a2e3ade1237ab2e1",
     "rating": 82,
-    "userRating": 80.30829641474291
+    "userRating": 80.30804355931316
   },
   {
     "id": 7707,
@@ -60695,7 +60695,7 @@
     "epicSlug": "assassins-creed-syndicate",
     "epicId": "3a7c73c4b6ed4f4682af15c2d6e38669",
     "rating": 72.15789473684211,
-    "userRating": 74.44747780120261
+    "userRating": 74.44340006740421
   },
   {
     "id": 8264,
@@ -62483,7 +62483,7 @@
     "slug": "micro-machines-64-turbo",
     "name": "Micro Machines 64 Turbo",
     "imageId": "co39vb",
-    "userRating": 67.1489725782962
+    "userRating": 69.89814165466471
   },
   {
     "id": 8498,
@@ -64775,7 +64775,7 @@
     "name": "Super Scribblenauts",
     "imageId": "co543g",
     "rating": 85.25,
-    "userRating": 75.8230018253196
+    "userRating": 75.60456625384862
   },
   {
     "id": 8809,
@@ -65469,7 +65469,7 @@
     "imageId": "co22l6",
     "epicSlug": "monument-valley-1d99d3",
     "rating": 89.66666666666667,
-    "userRating": 76.25823629039998
+    "userRating": 76.26456375693625
   },
   {
     "id": 8901,
@@ -66040,7 +66040,7 @@
     "name": "Football Manager 2012",
     "imageId": "co2k6y",
     "rating": 84,
-    "userRating": 90.09155311665374
+    "userRating": 90.06843524647495
   },
   {
     "id": 8974,
@@ -66048,7 +66048,7 @@
     "name": "Football Manager 2013",
     "imageId": "co2k78",
     "rating": 89.5,
-    "userRating": 89.11915480980872
+    "userRating": 89.09753112960745
   },
   {
     "id": 8975,
@@ -66056,7 +66056,7 @@
     "name": "Football Manager 2014",
     "imageId": "co2k7a",
     "rating": 83.85714285714286,
-    "userRating": 88.06359573950878
+    "userRating": 85.20136729403477
   },
   {
     "id": 8976,
@@ -67306,7 +67306,8 @@
     "id": 9137,
     "slug": "elemental-gearbolt",
     "name": "Elemental Gearbolt",
-    "imageId": "co48uw"
+    "imageId": "co48uw",
+    "userRating": 62.435456334428
   },
   {
     "id": 9138,
@@ -68219,7 +68220,7 @@
     "epicSlug": "subnautica",
     "epicId": "prod-jaguar",
     "rating": 83.9090909090909,
-    "userRating": 83.00248916332727
+    "userRating": 83.00157908089653
   },
   {
     "id": 9255,
@@ -70115,7 +70116,7 @@
     "epicSlug": "deus-ex-mankind-divided-4c6370",
     "epicId": "c47ffdc5b1cb42fc83bd9ea42861b800",
     "rating": 82.86206896551724,
-    "userRating": 77.59785170781166
+    "userRating": 77.64448081219156
   },
   {
     "id": 9499,
@@ -70201,7 +70202,7 @@
     "imageId": "co20yw",
     "steamId": "388520",
     "rating": 76.77777777777777,
-    "userRating": 67.6581606307477
+    "userRating": 67.66770950536403
   },
   {
     "id": 9510,
@@ -71102,7 +71103,7 @@
     "epicSlug": "fallout-4",
     "epicId": "7111fc0b374942c2b76bdc8749144960",
     "rating": 84.66666666666667,
-    "userRating": 79.50262768412544
+    "userRating": 79.5022185683864
   },
   {
     "id": 9631,
@@ -78546,7 +78547,7 @@
     "name": "Shrek SuperSlam",
     "imageId": "co2d2u",
     "rating": 57.66666666666666,
-    "userRating": 64.18290063246357
+    "userRating": 64.18915154295462
   },
   {
     "id": 10629,
@@ -78955,7 +78956,7 @@
     "slug": "knockout-kings-2000",
     "name": "Knockout Kings 2000",
     "imageId": "co39v9",
-    "userRating": 69.90672447899124
+    "userRating": 69.88350174189071
   },
   {
     "id": 10689,
@@ -80540,7 +80541,7 @@
     "epicSlug": "xcom-2",
     "epicId": "a21301cfa01c490abe497a0a8b21dced",
     "rating": 85.20689655172414,
-    "userRating": 82.47973183804994
+    "userRating": 82.47959805187509
   },
   {
     "id": 10920,
@@ -82018,7 +82019,7 @@
     "epicSlug": "dishonored-2",
     "epicId": "cd3d6c2050604128a068b52d2151fe84",
     "rating": 85.85,
-    "userRating": 84.81204427812057
+    "userRating": 84.81194393452897
   },
   {
     "id": 11119,
@@ -82288,7 +82289,7 @@
     "name": "Horizon Zero Dawn",
     "imageId": "co2una",
     "rating": 88.84615384615384,
-    "userRating": 87.27427781392608
+    "userRating": 87.266515325079
   },
   {
     "id": 11157,
@@ -82331,7 +82332,7 @@
     "epicSlug": "south-park-the-fractured-but-whole",
     "epicId": "0b2a1e010ad541b4a3ae875f4b5d7498",
     "rating": 84.66666666666667,
-    "userRating": 79.8520546891491
+    "userRating": 79.85206276663146
   },
   {
     "id": 11162,
@@ -82460,7 +82461,7 @@
     "imageId": "co24is",
     "steamId": "285900",
     "rating": 64.6,
-    "userRating": 73.75301304343911
+    "userRating": 73.75134428879937
   },
   {
     "id": 11178,
@@ -82689,7 +82690,7 @@
     "epicSlug": "walking-dead-michonne",
     "epicId": "prod-fennel",
     "rating": 68.33333333333333,
-    "userRating": 67.34042740140686
+    "userRating": 67.31267606211351
   },
   {
     "id": 11205,
@@ -82724,7 +82725,7 @@
     "imageId": "co5pcj",
     "steamId": "524220",
     "rating": 85.72,
-    "userRating": 89.77730639501723
+    "userRating": 89.77771558588782
   },
   {
     "id": 11209,
@@ -82898,7 +82899,7 @@
     "slug": "forsaken-world",
     "name": "Forsaken World",
     "imageId": "cn2ywdklutkntndsald0",
-    "userRating": 71.92824482123963
+    "userRating": 71.45647362828703
   },
   {
     "id": 11232,
@@ -82919,7 +82920,7 @@
     "epicSlug": "what-remains-of-edith-finch",
     "epicId": "prod-badger",
     "rating": 86.95238095238095,
-    "userRating": 83.60214435609619
+    "userRating": 83.60198503627237
   },
   {
     "id": 11234,
@@ -84822,7 +84823,7 @@
     "steamId": "360430",
     "gogId": "1354640203",
     "rating": 67.82608695652173,
-    "userRating": 67.07364244478686
+    "userRating": 67.07420780838771
   },
   {
     "id": 11493,
@@ -85304,7 +85305,7 @@
     "epicSlug": "aer-memories-of-old",
     "epicId": "69e8feefa62141dfac4370865eddaa0d",
     "rating": 68,
-    "userRating": 64.73236123586722
+    "userRating": 64.73681694457134
   },
   {
     "id": 11562,
@@ -86636,7 +86637,7 @@
     "epicSlug": "outerwilds",
     "epicId": "prod-starfish",
     "rating": 84.71428571428571,
-    "userRating": 89.28342617929337
+    "userRating": 89.26777164805367
   },
   {
     "id": 11738,
@@ -87091,7 +87092,7 @@
     "steamId": "435150",
     "gogId": "1584823040",
     "rating": 91.3076923076923,
-    "userRating": 87.35483076881943
+    "userRating": 87.36601901461326
   },
   {
     "id": 11801,
@@ -91749,7 +91750,7 @@
     "steamId": "391540",
     "gogId": "1456487183",
     "rating": 96.38461538461539,
-    "userRating": 85.90633843800462
+    "userRating": 85.90584443783308
   },
   {
     "id": 12518,
@@ -103473,7 +103474,7 @@
     "epicSlug": "detroit-become-human",
     "epicId": "prod-columbine",
     "rating": 77.61538461538461,
-    "userRating": 82.3901521283654
+    "userRating": 82.38965811772533
   },
   {
     "id": 14363,
@@ -105081,7 +105082,7 @@
     "steamId": "367520",
     "gogId": "1308320804",
     "rating": 91.25,
-    "userRating": 91.7946254829414
+    "userRating": 91.79482853771285
   },
   {
     "id": 14594,
@@ -111503,7 +111504,7 @@
     "name": "Metroid Dread",
     "imageId": "co39zx",
     "rating": 83.54545454545455,
-    "userRating": 84.72908449871537
+    "userRating": 84.72981887668536
   },
   {
     "id": 15699,
@@ -112864,7 +112865,7 @@
     "epicSlug": "puzzle-agent-b7556e",
     "epicId": "cd6053c1c974413ea2b772900492fd23",
     "rating": 86,
-    "userRating": 73.02852000004876
+    "userRating": 73.02456157854401
   },
   {
     "id": 15996,
@@ -113907,7 +113908,7 @@
     "name": "Golden Axe II",
     "imageId": "co2qgu",
     "steamId": "71112",
-    "userRating": 75.5649865771671
+    "userRating": 75.5630178164873
   },
   {
     "id": 16218,
@@ -114237,7 +114238,7 @@
     "epicSlug": "slime-rancher",
     "epicId": "34f98a406ed74c7f906eacead1570f3c",
     "rating": 77.66666666666667,
-    "userRating": 74.89965333956003
+    "userRating": 74.96431603478888
   },
   {
     "id": 16288,
@@ -128905,7 +128906,7 @@
     "name": "Metal Gear Solid: VR Missions",
     "imageId": "co2s8n",
     "rating": 70,
-    "userRating": 70.242553719066
+    "userRating": 70.24022120384747
   },
   {
     "id": 18684,
@@ -131059,7 +131060,7 @@
     "epicSlug": "walking-dead-a-new-frontier",
     "epicId": "prod-begonia",
     "rating": 74.85964912280701,
-    "userRating": 70.02762448071867
+    "userRating": 70.02751973816478
   },
   {
     "id": 19001,
@@ -132261,7 +132262,7 @@
     "epicSlug": "borderlands-3",
     "epicId": "prod-catnip",
     "rating": 81,
-    "userRating": 76.21397430571977
+    "userRating": 76.23625627159997
   },
   {
     "id": 19165,
@@ -134099,7 +134100,7 @@
     "epicSlug": "watch-dogs-2",
     "epicId": "prod-angelonia",
     "rating": 81.33333333333333,
-    "userRating": 76.3879175573669
+    "userRating": 76.38778928960272
   },
   {
     "id": 19442,
@@ -134998,7 +134999,7 @@
     "epicSlug": "days-gone",
     "epicId": "0dba9d4171f04f2680b572776eeec311",
     "rating": 74.6875,
-    "userRating": 79.46529961678418
+    "userRating": 79.37554771826196
   },
   {
     "id": 19562,
@@ -135841,7 +135842,7 @@
     "imageId": "co1ir3",
     "steamId": "883710",
     "rating": 92.83333333333333,
-    "userRating": 87.30632942518683
+    "userRating": 87.2817906470897
   },
   {
     "id": 19687,
@@ -137872,7 +137873,7 @@
     "name": "Tomb Raider: Definitive Edition",
     "imageId": "co268v",
     "rating": 88.07692307692308,
-    "userRating": 83.65469687870703
+    "userRating": 83.65320672191955
   },
   {
     "id": 19966,
@@ -141650,7 +141651,7 @@
     "name": "Battles of Prince of Persia",
     "imageId": "co3237",
     "rating": 65,
-    "userRating": 40.03908459591795
+    "userRating": 40.03873852062083
   },
   {
     "id": 20486,
@@ -142336,7 +142337,7 @@
     "name": "Touch Detective",
     "imageId": "co94qr",
     "rating": 50,
-    "userRating": 76.38444653496394
+    "userRating": 78.33243912212293
   },
   {
     "id": 20579,
@@ -146187,7 +146188,7 @@
     "name": "One Piece: Unlimited Cruise 1 - The Treasure Beneath the Waves",
     "imageId": "co2mcd",
     "rating": 40,
-    "userRating": 69.6466970809779
+    "userRating": 72.28129690119187
   },
   {
     "id": 21124,
@@ -147167,7 +147168,7 @@
     "name": "Prince of Persia: The Fallen King",
     "imageId": "co2ouc",
     "rating": 50,
-    "userRating": 51
+    "userRating": 59.90733540000079
   },
   {
     "id": 21269,
@@ -151136,7 +151137,7 @@
     "name": "Shin Megami Tensei: Persona",
     "imageId": "co4ejn",
     "rating": 90,
-    "userRating": 76.7041971934334
+    "userRating": 76.68927889107681
   },
   {
     "id": 21843,
@@ -158152,7 +158153,7 @@
     "steamId": "683320",
     "gogId": "2078272297",
     "rating": 81.25,
-    "userRating": 80.93699081643477
+    "userRating": 80.93732367539874
   },
   {
     "id": 22918,
@@ -162039,7 +162040,7 @@
     "name": "Wii Sports Club",
     "imageId": "co3wrj",
     "rating": 70,
-    "userRating": 50.25909122167818
+    "userRating": 50.23922293358362
   },
   {
     "id": 23519,
@@ -163390,7 +163391,7 @@
     "epicSlug": "tunic",
     "epicId": "ea92e4e3c1024afeb8c9ae360e37d541",
     "rating": 89.2,
-    "userRating": 85.10751143590865
+    "userRating": 85.10554510119503
   },
   {
     "id": 23734,
@@ -172032,7 +172033,7 @@
     "epicSlug": "red-dead-redemption-2",
     "epicId": "1893447b7ea5459b96191a7458075768",
     "rating": 94.05882352941177,
-    "userRating": 93.32209887742705
+    "userRating": 93.3220321939846
   },
   {
     "id": 25078,
@@ -177368,7 +177369,7 @@
     "steamId": "557340",
     "gogId": "1102856701",
     "rating": 73.44444444444444,
-    "userRating": 74.31038632448852
+    "userRating": 74.11534840485211
   },
   {
     "id": 25902,
@@ -177442,7 +177443,7 @@
     "slug": "disneys-lilo-and-stitch",
     "name": "Disney's Lilo & Stitch",
     "imageId": "co6scw",
-    "userRating": 65.13919197979229
+    "userRating": 65.1353016000973
   },
   {
     "id": 25913,
@@ -180858,7 +180859,7 @@
     "epicSlug": "disco-elysium",
     "epicId": "9003e1ade0b14e8688b08030e7a335fd",
     "rating": 89.125,
-    "userRating": 92.60322425561424
+    "userRating": 92.6034241000138
   },
   {
     "id": 26473,
@@ -181780,7 +181781,7 @@
     "imageId": "co8d9t",
     "steamId": "2679460",
     "rating": 92.4,
-    "userRating": 85.95791199813851
+    "userRating": 85.95950597485123
   },
   {
     "id": 26603,
@@ -182842,7 +182843,7 @@
     "name": "Super Mario Odyssey",
     "imageId": "co1mxf",
     "rating": 96.70588235294117,
-    "userRating": 88.82985534515447
+    "userRating": 88.82997001192129
   },
   {
     "id": 26759,
@@ -182867,7 +182868,7 @@
     "name": "Splatoon 2",
     "imageId": "co6dn3",
     "rating": 82.47058823529412,
-    "userRating": 81.78981110118904
+    "userRating": 81.78806486349258
   },
   {
     "id": 26762,
@@ -183545,7 +183546,7 @@
     "epicSlug": "dead-cells",
     "epicId": "0654508725ca490a812544f795164cf6",
     "rating": 90.08333333333333,
-    "userRating": 82.88885166020476
+    "userRating": 82.86823248119752
   },
   {
     "id": 26856,
@@ -184544,7 +184545,7 @@
     "steamId": "257420",
     "gogId": "1407036516",
     "rating": 72.44444444444444,
-    "userRating": 64.99957770378639
+    "userRating": 65.00233053766442
   },
   {
     "id": 27012,
@@ -187402,7 +187403,7 @@
     "epicSlug": "steamworld-dig-2-148dfc",
     "epicId": "999db291bf11433681e69681c58128f3",
     "rating": 89.0909090909091,
-    "userRating": 82.47665024453244
+    "userRating": 82.47741416621679
   },
   {
     "id": 27434,
@@ -188004,7 +188005,7 @@
     "steamId": "529490",
     "gogId": "2076502816",
     "rating": 59.75,
-    "userRating": 65.6817910020114
+    "userRating": 65.92104495572822
   },
   {
     "id": 27520,
@@ -191813,7 +191814,7 @@
     "name": "Marvel Contest of Champions",
     "imageId": "co99aa",
     "steamId": "3127280",
-    "userRating": 70.06974588901696
+    "userRating": 70.0647998959766
   },
   {
     "id": 28109,
@@ -194724,7 +194725,7 @@
     "epicSlug": "assassins-creed-origins",
     "epicId": "prod-camellia",
     "rating": 85.93333333333334,
-    "userRating": 81.3562572403363
+    "userRating": 81.35623525798746
   },
   {
     "id": 28541,
@@ -253459,7 +253460,7 @@
     "epicSlug": "sakuna-of-rice-and-ruin",
     "epicId": "3959dca5693841bcad6cf49453583c6e",
     "rating": 77.42857142857143,
-    "userRating": 89.7179882752237
+    "userRating": 89.72813020159053
   },
   {
     "id": 36596,
@@ -256360,7 +256361,7 @@
     "epicSlug": "skull-and-bones",
     "epicId": "465ceec1709f4e63bf4ff0b07f25fcb8",
     "rating": 55.8,
-    "userRating": 50.11309083802775
+    "userRating": 50.14020397938127
   },
   {
     "id": 37063,
@@ -256775,7 +256776,7 @@
     "name": "Kirby Star Allies",
     "imageId": "co8ezz",
     "rating": 74.08333333333333,
-    "userRating": 70.88812669268088
+    "userRating": 70.89825469278723
   },
   {
     "id": 37138,
@@ -258079,7 +258080,7 @@
     "name": "Pokémon Sword",
     "imageId": "co1zk2",
     "rating": 82.36363636363636,
-    "userRating": 72.27744798492498
+    "userRating": 72.27765468918945
   },
   {
     "id": 37383,
@@ -260252,7 +260253,7 @@
     "imageId": "co1vcn",
     "steamId": "750920",
     "rating": 80,
-    "userRating": 77.51896105143655
+    "userRating": 77.5197487059464
   },
   {
     "id": 37778,
@@ -261740,7 +261741,7 @@
     "slug": "zombie-tsunami",
     "name": "Zombie Tsunami",
     "imageId": "co4k5i",
-    "userRating": 69.83541129448395
+    "userRating": 69.86677972295921
   },
   {
     "id": 38032,
@@ -266568,7 +266569,7 @@
     "slug": "little-alchemy",
     "name": "Little Alchemy",
     "imageId": "co1v2z",
-    "userRating": 58.53711790393013
+    "userRating": 69.53539912330855
   },
   {
     "id": 38912,
@@ -275546,7 +275547,7 @@
     "steamId": "646570",
     "gogId": "1950754973",
     "rating": 92.66666666666667,
-    "userRating": 84.16224777326448
+    "userRating": 84.18144423145775
   },
   {
     "id": 40478,
@@ -283381,21 +283382,21 @@
     "slug": "uncharted-3-drakes-deception-remastered",
     "name": "Uncharted 3: Drake's Deception Remastered",
     "imageId": "co1tpr",
-    "userRating": 83.01273030966343
+    "userRating": 82.9484677351206
   },
   {
     "id": 41877,
     "slug": "uncharted-2-among-thieves-remastered",
     "name": "Uncharted 2: Among Thieves Remastered",
     "imageId": "co1un4",
-    "userRating": 86.10648353198043
+    "userRating": 85.96859956661645
   },
   {
     "id": 41878,
     "slug": "uncharted-drakes-fortune-remastered",
     "name": "Uncharted: Drake's Fortune Remastered",
     "imageId": "co1un2",
-    "userRating": 73.88863432417949
+    "userRating": 73.88870794293764
   },
   {
     "id": 41879,
@@ -299394,7 +299395,8 @@
     "id": 44687,
     "slug": "metal-slug--1",
     "name": "Metal Slug",
-    "imageId": "co2tmi"
+    "imageId": "co2tmi",
+    "userRating": 65.52230881645472
   },
   {
     "id": 44688,
@@ -302105,7 +302107,7 @@
     "slug": "mass-effect-trilogy",
     "name": "Mass Effect Trilogy",
     "imageId": "co4a7a",
-    "userRating": 92.35618864145667
+    "userRating": 92.35647114077622
   },
   {
     "id": 45182,
@@ -337147,7 +337149,7 @@
     "epicSlug": "walking-dead-final-season",
     "epicId": "prod-ocelot",
     "rating": 71.25,
-    "userRating": 78.90778459125532
+    "userRating": 78.91547364983853
   },
   {
     "id": 51525,
@@ -341451,7 +341453,7 @@
     "name": "Grand Theft Auto VI",
     "imageId": "co7gdk",
     "rating": 96.66666666666667,
-    "userRating": 96.32637347093164
+    "userRating": 96.33716169012318
   },
   {
     "id": 52190,
@@ -357247,7 +357249,7 @@
     "imageId": "co1n24",
     "steamId": "813780",
     "rating": 77.66666666666667,
-    "userRating": 88.75054347945088
+    "userRating": 88.27885040191994
   },
   {
     "id": 55057,
@@ -357924,7 +357926,7 @@
     "imageId": "co2zpu",
     "steamId": "1196590",
     "rating": 86.8,
-    "userRating": 83.864971856068
+    "userRating": 83.82073627326068
   },
   {
     "id": 55164,
@@ -385819,7 +385821,7 @@
     "name": "Pikmin 4",
     "imageId": "co657e",
     "rating": 87.5,
-    "userRating": 85.22846252431195
+    "userRating": 85.31371382549483
   },
   {
     "id": 59844,
@@ -408990,7 +408992,8 @@
   {
     "id": 63887,
     "slug": "christmasdius",
-    "name": "Christmasdius"
+    "name": "Christmasdius",
+    "imageId": "cody0t"
   },
   {
     "id": 63888,
@@ -431777,7 +431780,8 @@
     "id": 68111,
     "slug": "little-alchemy-2",
     "name": "Little Alchemy 2",
-    "imageId": "co4rus"
+    "imageId": "co4rus",
+    "userRating": 79.61609996313724
   },
   {
     "id": 68112,
@@ -433214,7 +433218,7 @@
     "name": "Unicorn Overlord",
     "imageId": "co7310",
     "rating": 86.25,
-    "userRating": 83.67916905690112
+    "userRating": 83.68366004150865
   },
   {
     "id": 68354,
@@ -473492,7 +473496,7 @@
     "name": "Ghost of Tsushima",
     "imageId": "co2crj",
     "rating": 91.91666666666667,
-    "userRating": 88.24984100089587
+    "userRating": 88.24505114694989
   },
   {
     "id": 75236,
@@ -479989,7 +479993,7 @@
     "slug": "the-great-ace-attorney-adventures--1",
     "name": "The Great Ace Attorney: Adventures",
     "imageId": "co2ym2",
-    "userRating": 89.67181190900008
+    "userRating": 89.66101437083941
   },
   {
     "id": 76245,
@@ -481147,7 +481151,7 @@
     "name": "Dragon Cliff",
     "imageId": "co295e",
     "steamId": "758190",
-    "userRating": 70
+    "userRating": 58.42490270529568
   },
   {
     "id": 76409,
@@ -483307,7 +483311,7 @@
     "imageId": "co68ag",
     "steamId": "2026960",
     "rating": 71.5,
-    "userRating": 69.12251595499191
+    "userRating": 69.3014984771241
   },
   {
     "id": 76748,
@@ -526383,7 +526387,7 @@
     "name": "New Play Control! Pikmin",
     "imageId": "co5y6o",
     "rating": 80,
-    "userRating": 80.0292575796673
+    "userRating": 80.04119212005521
   },
   {
     "id": 84697,
@@ -526391,7 +526395,7 @@
     "name": "New Play Control! Pikmin 2",
     "imageId": "co5y6r",
     "rating": 80,
-    "userRating": 83.39394791887676
+    "userRating": 83.04222078005502
   },
   {
     "id": 84698,
@@ -536299,7 +536303,7 @@
     "slug": "tetris--1",
     "name": "Tetris",
     "imageId": "co2ufl",
-    "userRating": 83.76481567972134
+    "userRating": 83.74482666798056
   },
   {
     "id": 86491,
@@ -557924,7 +557928,7 @@
     "name": "Super Smash Bros. Ultimate",
     "imageId": "co2255",
     "rating": 86.6,
-    "userRating": 86.64257840758984
+    "userRating": 86.63893767366213
   },
   {
     "id": 90102,
@@ -561147,7 +561151,7 @@
     "name": "Diablo III: Eternal Collection",
     "imageId": "co2dha",
     "rating": 85.75,
-    "userRating": 83.9867002133643
+    "userRating": 83.98862338118622
   },
   {
     "id": 90629,
@@ -584081,7 +584085,7 @@
     "name": "MicroMachines",
     "imageId": "co2bx2",
     "rating": 60,
-    "userRating": 60.06982156710628
+    "userRating": 66.10823958650046
   },
   {
     "id": 94847,
@@ -585596,7 +585600,7 @@
     "imageId": "co7p46",
     "steamId": "899770",
     "rating": 76.66666666666667,
-    "userRating": 69.67086123728846
+    "userRating": 69.73742802323068
   },
   {
     "id": 95120,
@@ -593249,7 +593253,7 @@
     "imageId": "co39vv",
     "steamId": "1716740",
     "rating": 85.4,
-    "userRating": 71.37272939742648
+    "userRating": 71.3259690470072
   },
   {
     "id": 96438,
@@ -615513,7 +615517,7 @@
     "epicSlug": "watch-dogs-legion",
     "epicId": "a4947fc05974459288f9ed38b8f3cdb9",
     "rating": 81.38461538461539,
-    "userRating": 67.16655269091686
+    "userRating": 67.17176706342885
   },
   {
     "id": 100414,
@@ -630591,7 +630595,7 @@
     "imageId": "co1yc4",
     "steamId": "1836200",
     "rating": 51.35714285714285,
-    "userRating": 61.23234481806331
+    "userRating": 61.23084469521842
   },
   {
     "id": 103021,
@@ -632277,7 +632281,7 @@
     "steamId": "1117850",
     "gogId": "2048763853",
     "rating": 86.6,
-    "userRating": 87.0909275151046
+    "userRating": 88.04669673208329
   },
   {
     "id": 103288,
@@ -632600,7 +632604,7 @@
     "epicSlug": "control",
     "epicId": "prod-calluna",
     "rating": 83.4,
-    "userRating": 83.18705436999188
+    "userRating": 83.1870049469346
   },
   {
     "id": 103330,
@@ -632840,7 +632844,7 @@
     "name": "Splatoon 2: Octo Expansion",
     "imageId": "co21ji",
     "rating": 81,
-    "userRating": 90.22477315738506
+    "userRating": 90.23466551940294
   },
   {
     "id": 103365,
@@ -653265,7 +653269,7 @@
     "epicSlug": "gloomhaven-92f741",
     "epicId": "ef2777467a3c49059a076e42fd9b41f0",
     "rating": 73.5,
-    "userRating": 46.49473946631579
+    "userRating": 56.78213350855245
   },
   {
     "id": 106804,
@@ -654267,7 +654271,7 @@
     "imageId": "co2t2f",
     "steamId": "1030210",
     "rating": 66.11111111111111,
-    "userRating": 49.68508301972322
+    "userRating": 50.61060749980507
   },
   {
     "id": 106988,
@@ -655591,7 +655595,7 @@
     "epicSlug": "desperados-3",
     "epicId": "0babb723a0c44df8962fc5923988f142",
     "rating": 85.88888888888889,
-    "userRating": 84.98094494160284
+    "userRating": 85.17606554881988
   },
   {
     "id": 107219,
@@ -662304,7 +662308,7 @@
     "name": "Epic Battle Fantasy 5",
     "imageId": "co3pxo",
     "steamId": "432350",
-    "userRating": 72.99683804027072
+    "userRating": 72.8683107019441
   },
   {
     "id": 108298,
@@ -669055,7 +669059,7 @@
     "name": "Animal Crossing: New Horizons",
     "imageId": "co3wls",
     "rating": 90.18181818181819,
-    "userRating": 82.11528037472746
+    "userRating": 82.11254322890841
   },
   {
     "id": 109463,
@@ -669086,7 +669090,7 @@
     "imageId": "co4v7j",
     "steamId": "787340",
     "gogId": "1345088935",
-    "userRating": 69.16206333151793
+    "userRating": 69.43185761491966
   },
   {
     "id": 109468,
@@ -690705,7 +690709,7 @@
     "name": "Horizon Forbidden West",
     "imageId": "co2gvu",
     "rating": 91.8,
-    "userRating": 85.41400302134241
+    "userRating": 85.40210480759558
   },
   {
     "id": 112875,
@@ -696337,7 +696341,7 @@
     "steamId": "955050",
     "gogId": "1787213019",
     "rating": 67,
-    "userRating": 62.16165048912168
+    "userRating": 62.16651232485311
   },
   {
     "id": 113740,
@@ -703887,7 +703891,7 @@
     "epicSlug": "evoland-legendary-edition-5753ec",
     "epicId": "aafde465b31e4bd5a169ff1c8a164a17",
     "rating": 92,
-    "userRating": 71.90620376861604
+    "userRating": 71.92601432823368
   },
   {
     "id": 114911,
@@ -710082,7 +710086,7 @@
     "epicSlug": "ai-limit-01fa40",
     "epicId": "f6a8e39b059645a79c9457d9286f4dfc",
     "rating": 72,
-    "userRating": 85.65403828543786
+    "userRating": 85.65104492423627
   },
   {
     "id": 115847,
@@ -718755,7 +718759,7 @@
     "epicSlug": "stellar-blade-fa21c3",
     "epicId": "5013c0fbf0aa4a5e84d948ab5bfe99c6",
     "rating": 86.375,
-    "userRating": 81.62749459516999
+    "userRating": 81.62720968837101
   },
   {
     "id": 117171,
@@ -722545,7 +722549,7 @@
     "imageId": "co2yj8",
     "steamId": "940220",
     "gogId": "2083785135",
-    "userRating": 83.0189047972548
+    "userRating": 71.27425190848142
   },
   {
     "id": 117748,
@@ -732277,7 +732281,7 @@
     "imageId": "co5ls2",
     "steamId": "740130",
     "rating": 87.33333333333333,
-    "userRating": 81.87852736785716
+    "userRating": 81.87047078515627
   },
   {
     "id": 119271,
@@ -732509,7 +732513,7 @@
     "epicSlug": "ghostwire-tokyo",
     "epicId": "e5d12f6d14514964a97cb98002f0eeea",
     "rating": 76.71428571428571,
-    "userRating": 76.34652743992754
+    "userRating": 76.35113622328019
   },
   {
     "id": 119309,
@@ -733056,7 +733060,7 @@
     "imageId": "co1lzz",
     "steamId": "1020540",
     "rating": 47,
-    "userRating": 37.69839030202159
+    "userRating": 37.57164862990327
   },
   {
     "id": 119386,
@@ -745218,7 +745222,7 @@
     "epicSlug": "eastern-exorcist-d49923",
     "epicId": "aa3726b6b8a14b148b58992e8d2700b1",
     "rating": 75,
-    "userRating": 70.0882629658475
+    "userRating": 67.26222398892364
   },
   {
     "id": 121236,
@@ -751973,7 +751977,7 @@
     "imageId": "co6olz",
     "steamId": "1233260",
     "rating": 63,
-    "userRating": 69.85665679216184
+    "userRating": 61.47285007377657
   },
   {
     "id": 122249,
@@ -775172,7 +775176,7 @@
     "imageId": "co87vg",
     "steamId": "546560",
     "rating": 92.77777777777777,
-    "userRating": 93.31212269748961
+    "userRating": 93.31070708716992
   },
   {
     "id": 126100,
@@ -775874,7 +775878,7 @@
     "epicSlug": "trepang2-5c229f",
     "epicId": "e628a49a4128425094bb07d63b65c8ab",
     "rating": 83.5,
-    "userRating": 77.93246919720815
+    "userRating": 77.9271407401899
   },
   {
     "id": 126213,
@@ -781549,7 +781553,7 @@
     "epicSlug": "marvels-spider-man-2",
     "epicId": "88a16a3422424c0db5a2166ea692b291",
     "rating": 82.33333333333333,
-    "userRating": 84.47486870728741
+    "userRating": 84.47448662076877
   },
   {
     "id": 127045,
@@ -786636,7 +786640,7 @@
     "epicSlug": "skul-the-hero-slayer",
     "epicId": "bd1ab4ab1082459c8bec1f68348ec0a3",
     "rating": 81,
-    "userRating": 67.29999049676447
+    "userRating": 67.60276844430226
   },
   {
     "id": 127844,
@@ -788214,7 +788218,7 @@
     "epicSlug": "turnip-boy-commits-tax-evasion-fb2084",
     "epicId": "9456221af5d04968ba41426fdb2c4557",
     "rating": 76.66666666666667,
-    "userRating": 68.6943934921277
+    "userRating": 68.77793319023309
   },
   {
     "id": 128098,
@@ -811203,7 +811207,7 @@
     "imageId": "co5h0n",
     "steamId": "1113560",
     "rating": 82.16666666666667,
-    "userRating": 84.2964495169604
+    "userRating": 84.0929537443854
   },
   {
     "id": 132000,
@@ -811887,7 +811891,7 @@
     "slug": "mario-and-sonic-at-the-olympic-winter-games--1",
     "name": "Mario & Sonic at the Olympic Winter Games",
     "imageId": "co22wg",
-    "userRating": 79.78507734791462
+    "userRating": 76.95775846149333
   },
   {
     "id": 132110,
@@ -814615,7 +814619,7 @@
     "name": "There Is No Game: Jam Edition 2015",
     "imageId": "co2op7",
     "steamId": "1241700",
-    "userRating": 70.00123227847568
+    "userRating": 69.98153402704159
   },
   {
     "id": 132523,
@@ -815940,7 +815944,7 @@
     "slug": "alter-ego--2",
     "name": "Alter Ego",
     "imageId": "co38zw",
-    "userRating": 71.45118337785229
+    "userRating": 71.52371395911084
   },
   {
     "id": 132718,
@@ -817816,7 +817820,7 @@
     "epicSlug": "assassins-creed-valhalla",
     "epicId": "cd49bcbb2fe443ea886addbea2b6cb03",
     "rating": 85.08333333333333,
-    "userRating": 74.35418715495292
+    "userRating": 74.3545614391284
   },
   {
     "id": 133005,
@@ -819682,7 +819686,7 @@
     "imageId": "co3b6l",
     "steamId": "775500",
     "rating": 80.8,
-    "userRating": 77.45342298126593
+    "userRating": 77.44992370560755
   },
   {
     "id": 133303,
@@ -824194,7 +824198,7 @@
     "epicSlug": "mafia-definitive-edition",
     "epicId": "ea2cd48c5d234f7f8231f3c6661e7c99",
     "rating": 74.72727272727273,
-    "userRating": 79.20138859189768
+    "userRating": 79.20164075301274
   },
   {
     "id": 134071,
@@ -826592,7 +826596,7 @@
     "name": "Gunfire Reborn",
     "imageId": "co2c0p",
     "steamId": "1217060",
-    "userRating": 73.98172566688734
+    "userRating": 73.95117665180913
   },
   {
     "id": 134484,
@@ -827160,7 +827164,7 @@
     "epicSlug": "ratchet-clank-rift-apart",
     "epicId": "dd160e5c8d1b42dc93a3129d29c79c06",
     "rating": 90.66666666666667,
-    "userRating": 85.76128741037206
+    "userRating": 85.76109058906297
   },
   {
     "id": 134583,
@@ -827193,7 +827197,7 @@
     "epicSlug": "sackboy-a-big-adventure",
     "epicId": "61646a0f6dfb484f8fe2db94bf3daf29",
     "rating": 85.3,
-    "userRating": 77.84836876152845
+    "userRating": 77.86191800678927
   },
   {
     "id": 134586,
@@ -827219,7 +827223,7 @@
     "epicSlug": "kena-bridge-of-spirits",
     "epicId": "f8505fa036454afab7a778c54d748e32",
     "rating": 83.81818181818181,
-    "userRating": 78.83789132624293
+    "userRating": 78.83725555574604
   },
   {
     "id": 134589,
@@ -827260,7 +827264,7 @@
     "epicSlug": "hitman-3",
     "epicId": "ea809c29128841688fb20f6bf85f9c11",
     "rating": 85.25,
-    "userRating": 84.43514159767514
+    "userRating": 84.12432381103568
   },
   {
     "id": 134597,
@@ -830720,7 +830724,7 @@
     "name": "Pokémon Sword: The Isle of Armor",
     "imageId": "co2c53",
     "rating": 72.5,
-    "userRating": 65.69529711581455
+    "userRating": 65.63938378777495
   },
   {
     "id": 135165,
@@ -830983,7 +830987,7 @@
     "epicSlug": "it-takes-two",
     "epicId": "d787291f8e5241fcb5f1657360800d73",
     "rating": 90.26666666666667,
-    "userRating": 88.39953281891749
+    "userRating": 88.39956424292886
   },
   {
     "id": 135245,
@@ -838241,7 +838245,7 @@
     "name": "Pikmin 3 Deluxe",
     "imageId": "co8grk",
     "rating": 86.0909090909091,
-    "userRating": 78.00327332783078
+    "userRating": 78.01352598573305
   },
   {
     "id": 136499,
@@ -838975,7 +838979,7 @@
     "epicSlug": "hogwarts-legacy",
     "epicId": "1fe6c9f68a644626a4e400c56ad4ef6d",
     "rating": 84.88888888888889,
-    "userRating": 78.54021471758438
+    "userRating": 78.54149000852044
   },
   {
     "id": 136627,
@@ -846138,7 +846142,7 @@
     "epicSlug": "roboquest-9ad17a",
     "epicId": "57efac686e694e809af4210acf71fea4",
     "rating": 83.33333333333333,
-    "userRating": 77.05743532447086
+    "userRating": 77.04412426367729
   },
   {
     "id": 137895,
@@ -848432,7 +848436,7 @@
     "gogId": "1686135098",
     "epicSlug": "adios-b378b4",
     "epicId": "652b08ffb6af46889cb4d2f671e738a4",
-    "userRating": 71.16178124890438
+    "userRating": 71.16072453068242
   },
   {
     "id": 138271,
@@ -852575,7 +852579,7 @@
     "epicSlug": "marvels-spider-man-remastered",
     "epicId": "57c7a47d2d7a4dadab26d81a496cb566",
     "rating": 78.2,
-    "userRating": 85.20396472017
+    "userRating": 85.20346003760126
   },
   {
     "id": 138950,
@@ -853932,7 +853936,7 @@
     "name": "Pokémon Sword: The Crown Tundra",
     "imageId": "co2hel",
     "rating": 75,
-    "userRating": 62.61515221152369
+    "userRating": 62.66176431953282
   },
   {
     "id": 139187,
@@ -858526,7 +858530,7 @@
     "imageId": "co4kkc",
     "steamId": "1232460",
     "rating": 65.5,
-    "userRating": 68.02271209084837
+    "userRating": 70.02501461649524
   },
   {
     "id": 139922,
@@ -874663,7 +874667,7 @@
     "slug": "prince-of-persia-the-forgotten-sands--2",
     "name": "Prince of Persia: The Forgotten Sands",
     "imageId": "co2oq9",
-    "userRating": 69.5537681252495
+    "userRating": 69.55665542530159
   },
   {
     "id": 142711,
@@ -878841,7 +878845,7 @@
     "epicSlug": "frontier-hunter-erzas-wheel-of-fortune",
     "epicId": "31b745a32982436ca7685f0ccaa324ad",
     "rating": 75,
-    "userRating": 58.09628731959899
+    "userRating": 50.21324855931723
   },
   {
     "id": 143435,
@@ -879889,7 +879893,7 @@
     "imageId": "co2tgh",
     "steamId": "1533420",
     "rating": 88.83333333333333,
-    "userRating": 82.57834680013453
+    "userRating": 82.5779296292041
   },
   {
     "id": 143613,
@@ -879897,7 +879901,7 @@
     "name": "Splatoon 3",
     "imageId": "co59x3",
     "rating": 82,
-    "userRating": 82.09064357602357
+    "userRating": 82.10732831681227
   },
   {
     "id": 143614,
@@ -882694,7 +882698,7 @@
     "name": "Pokémon Legends: Arceus",
     "imageId": "co3d03",
     "rating": 85.33333333333333,
-    "userRating": 76.9955482925039
+    "userRating": 76.99778675580387
   },
   {
     "id": 144055,
@@ -886695,7 +886699,8 @@
     "id": 144771,
     "slug": "tomb-raider-definitive-survivor-trilogy",
     "name": "Tomb Raider: Definitive Survivor Trilogy",
-    "imageId": "co3h92"
+    "imageId": "co3h92",
+    "epicSlug": "tomb-raider-definitive-survivor-trilogy"
   },
   {
     "id": 144772,
@@ -888531,7 +888536,7 @@
     "epicSlug": "deaths-door",
     "epicId": "d3fcb76f36ca4b0db207f478792b4f7e",
     "rating": 87,
-    "userRating": 81.37791095755975
+    "userRating": 81.33913246015331
   },
   {
     "id": 145101,
@@ -892381,7 +892386,8 @@
     "name": "GetsuFumaDen: Undying Moon",
     "imageId": "co2xvj",
     "steamId": "1323470",
-    "rating": 70.5
+    "rating": 70.5,
+    "userRating": 75.82708626720216
   },
   {
     "id": 145786,
@@ -893577,7 +893583,7 @@
     "slug": "teenage-mutant-ninja-turtles--5",
     "name": "Teenage Mutant Ninja Turtles",
     "imageId": "co2y94",
-    "userRating": 69.36902705452063
+    "userRating": 71.65359287355253
   },
   {
     "id": 146005,
@@ -893980,7 +893986,7 @@
     "imageId": "co2ylx",
     "steamId": "1158850",
     "rating": 85.625,
-    "userRating": 87.38331199941776
+    "userRating": 87.39067013069901
   },
   {
     "id": 146076,
@@ -916483,7 +916489,7 @@
     "imageId": "co7yfm",
     "steamId": "1569580",
     "rating": 90.8,
-    "userRating": 87.43857365875387
+    "userRating": 87.45356289216751
   },
   {
     "id": 149658,
@@ -933014,7 +933020,7 @@
     "epicSlug": "severed-steel",
     "epicId": "8bb8c132358f498dbef0e4a2e96f9b67",
     "rating": 85,
-    "userRating": 69.00324495147564
+    "userRating": 69.01056862789888
   },
   {
     "id": 152175,
@@ -933509,7 +933515,7 @@
     "steamId": "1657630",
     "epicSlug": "slime-rancher-2",
     "epicId": "c186673d5a2d440998e9657017025d62",
-    "userRating": 68.0004734971597
+    "userRating": 67.98736742112298
   },
   {
     "id": 152244,
@@ -979539,7 +979545,7 @@
     "slug": "doodle-champion-island-games",
     "name": "Doodle Champion Island Games",
     "imageId": "co3gx6",
-    "userRating": 69.12007988434654
+    "userRating": 70.05525382269225
   },
   {
     "id": 159144,
@@ -1008348,7 +1008354,7 @@
     "epicSlug": "lumbearjack-b5bedf",
     "epicId": "67b80cb431834a1fa1ec3e69ef2f83f1",
     "rating": 70,
-    "userRating": 65.59067944585676
+    "userRating": 65.63439171845411
   },
   {
     "id": 163630,
@@ -1015775,7 +1015781,8 @@
     "id": 164753,
     "slug": "metro-saga-bundle",
     "name": "Metro Saga Bundle",
-    "imageId": "co3kbs"
+    "imageId": "co3kbs",
+    "epicSlug": "metro-saga-bundle"
   },
   {
     "id": 164754,
@@ -1019309,7 +1019316,7 @@
     "steamId": "1313140",
     "gogId": "2034949552",
     "rating": 88.83333333333333,
-    "userRating": 80.87098337407632
+    "userRating": 80.87088779997332
   },
   {
     "id": 165352,
@@ -1019557,7 +1019564,7 @@
     "epicSlug": "blasphemous-2",
     "epicId": "ca6f97aa5f0e46a08cc09c76afc4113c",
     "rating": 88.75,
-    "userRating": 84.66199066896107
+    "userRating": 84.66338716987582
   },
   {
     "id": 165391,
@@ -1039925,7 +1039932,7 @@
     "slug": "uncharted-4-a-thiefs-end-remastered",
     "name": "Uncharted 4: A Thief's End - Remastered",
     "imageId": "co4eiw",
-    "userRating": 88.26052762218018
+    "userRating": 88.26557924906405
   },
   {
     "id": 168669,
@@ -1039944,7 +1039951,7 @@
     "epicSlug": "uncharted-legacy-of-thieves-collection",
     "epicId": "e10bca4bad9344b89e3985da81dbc485",
     "rating": 91.27272727272727,
-    "userRating": 87.88823305921922
+    "userRating": 87.89331026085812
   },
   {
     "id": 168671,
@@ -1056047,7 +1056054,7 @@
     "epicSlug": "wuchang-fallen-feathers-b73462",
     "epicId": "61237a4bad9f482a9ad1a1ac74520bba",
     "rating": 73.8,
-    "userRating": 80.77529407811886
+    "userRating": 80.77012769565161
   },
   {
     "id": 171226,
@@ -1067235,7 +1067242,8 @@
     "slug": "paradise-marsh",
     "name": "Paradise Marsh",
     "imageId": "co5inm",
-    "steamId": "1709170"
+    "steamId": "1709170",
+    "userRating": 75.37142554821938
   },
   {
     "id": 173043,
@@ -1078030,7 +1078038,7 @@
     "gogId": "1364015626",
     "epicSlug": "doors-paradox-5896c7",
     "epicId": "27da8c9da5774ade943fb2d5490bfc99",
-    "userRating": 83.10161833973554
+    "userRating": 77.48881869291358
   },
   {
     "id": 174804,
@@ -1087233,7 +1087241,7 @@
     "name": "Animal Crossing: New Horizons - Happy Home Paradise",
     "imageId": "co40ai",
     "rating": 91,
-    "userRating": 91.33044330428108
+    "userRating": 91.0667663628354
   },
   {
     "id": 176553,
@@ -1132536,7 +1132544,7 @@
     "epicSlug": "slitterhead",
     "epicId": "0646502940a44738b12639c97b6d0015",
     "rating": 65,
-    "userRating": 64.92700586801247
+    "userRating": 52.53972726269743
   },
   {
     "id": 185249,
@@ -1134603,7 +1134611,7 @@
     "imageId": "co8o70",
     "steamId": "1827050",
     "rating": 60,
-    "userRating": 77.37854746243423
+    "userRating": 77.36167298395046
   },
   {
     "id": 185644,
@@ -1172603,7 +1172611,7 @@
     "name": "Pokémon Scarlet",
     "imageId": "co5sfi",
     "rating": 74,
-    "userRating": 71.95464419884703
+    "userRating": 71.9595870598287
   },
   {
     "id": 191933,
@@ -1174168,7 +1174176,7 @@
     "name": "Sonic Adventure 2",
     "imageId": "co5agh",
     "steamId": "213610",
-    "userRating": 73.64217251198193
+    "userRating": 73.64649564488425
   },
   {
     "id": 192193,
@@ -1215994,7 +1216002,7 @@
     "steamId": "1942280",
     "epicSlug": "brotato-ed4097",
     "epicId": "2c5525406ea34caebf391f1f4c8a44a5",
-    "userRating": 73.66093117528231
+    "userRating": 73.66345509848793
   },
   {
     "id": 199117,
@@ -1226670,7 +1226678,7 @@
     "slug": "ultimate-spider-man--1",
     "name": "Ultimate Spider-Man",
     "imageId": "co4t4b",
-    "userRating": 70.03539334791544
+    "userRating": 70.02337444356522
   },
   {
     "id": 200913,
@@ -1228098,7 +1228106,7 @@
     "epicSlug": "star-wars-jedi-survivor",
     "epicId": "1b9e3d534b7e4a44bb16ab5ea4b1de02",
     "rating": 85.14285714285714,
-    "userRating": 81.68423064420728
+    "userRating": 81.67905677059187
   },
   {
     "id": 201158,
@@ -1233910,7 +1233918,8 @@
     "id": 202117,
     "slug": "toy-story-3-the-video-game--1",
     "name": "Toy Story 3: The Video Game",
-    "imageId": "co4tr6"
+    "imageId": "co4tr6",
+    "userRating": 69.88860682760902
   },
   {
     "id": 202120,
@@ -1240619,7 +1240628,7 @@
     "epicSlug": "boltgun-b1cb36",
     "epicId": "a7d88b37aa074837bc574ee4d28a7b36",
     "rating": 83,
-    "userRating": 77.23153687793359
+    "userRating": 77.23560006452821
   },
   {
     "id": 203259,
@@ -1243377,7 +1243386,7 @@
     "steamId": "1868140",
     "epicSlug": "dave-the-diver-ed092a",
     "rating": 92.75,
-    "userRating": 81.36070549011806
+    "userRating": 81.36049741366705
   },
   {
     "id": 203723,
@@ -1246816,7 +1246825,7 @@
     "epicSlug": "deadlink-6bb676",
     "epicId": "751188f7ccaf4b48a432808f8e22a7af",
     "rating": 87.5,
-    "userRating": 79.74305498248273
+    "userRating": 79.67371316503095
   },
   {
     "id": 204240,
@@ -1247466,7 +1247475,7 @@
     "epicSlug": "the-last-of-us-part-1",
     "epicId": "eebb6e474030417abe16bba012780349",
     "rating": 77.33333333333333,
-    "userRating": 92.8386640885946
+    "userRating": 92.83784584912682
   },
   {
     "id": 204351,
@@ -1299328,7 +1299337,7 @@
     "imageId": "co9d8c",
     "steamId": "1486920",
     "rating": 85,
-    "userRating": 79.37327900549641
+    "userRating": 79.32422689419906
   },
   {
     "id": 213241,
@@ -1325678,7 +1325687,7 @@
     "name": "Kirby's Return to Dream Land Deluxe",
     "imageId": "co8dp2",
     "rating": 85.16666666666667,
-    "userRating": 74.46510839850697
+    "userRating": 74.52862332744888
   },
   {
     "id": 217566,
@@ -1328634,7 +1328643,8 @@
     "id": 218140,
     "slug": "spider-man-3--3",
     "name": "Spider-Man 3",
-    "imageId": "co5axf"
+    "imageId": "co5axf",
+    "userRating": 69.76825913699322
   },
   {
     "id": 218141,
@@ -1336067,7 +1336077,7 @@
     "epicSlug": "need-for-speed-unbound",
     "epicId": "20a0aa371eec46509e8d64559beccccb",
     "rating": 77.16666666666667,
-    "userRating": 71.49257082193812
+    "userRating": 71.4885041205556
   },
   {
     "id": 219443,
@@ -1347388,7 +1347398,7 @@
     "slug": "phoenix-wright-ace-attorney--3",
     "name": "Phoenix Wright: Ace Attorney",
     "imageId": "co5z6o",
-    "userRating": 86.34391690135656
+    "userRating": 86.34472404951929
   },
   {
     "id": 221286,
@@ -1389604,7 +1389614,7 @@
     "epicSlug": "hades-ii",
     "epicId": "ea0a24395cd641d7bbde3e5d78ad462c",
     "rating": 93,
-    "userRating": 88.59707375711444
+    "userRating": 88.5974932741587
   },
   {
     "id": 228527,
@@ -1423463,7 +1423473,7 @@
     "imageId": "co63fe",
     "steamId": "1113000",
     "rating": 90,
-    "userRating": 85.57051737434094
+    "userRating": 85.06163482805668
   },
   {
     "id": 234703,
@@ -1435721,7 +1435731,7 @@
     "slug": "splatoon-3-side-order",
     "name": "Splatoon 3: Side Order",
     "imageId": "co8jhe",
-    "userRating": 80
+    "userRating": 78.37218387810913
   },
   {
     "id": 236681,
@@ -1491348,7 +1491358,7 @@
     "epicSlug": "agatha-christie-hercule-poirot-london-cases-c81a32",
     "epicId": "14461f2683ff414ca16f91ffd8a7a665",
     "rating": 70,
-    "userRating": 58.88553903732196
+    "userRating": 58.89123730986452
   },
   {
     "id": 246263,
@@ -1495086,7 +1495096,7 @@
     "name": "God of Weapons",
     "imageId": "co73ro",
     "steamId": "2342950",
-    "userRating": 47
+    "userRating": 49.70588235294117
   },
   {
     "id": 246920,
@@ -1505188,7 +1505198,7 @@
     "imageId": "co6gct",
     "steamId": "1203620",
     "rating": 90,
-    "userRating": 77.3220621526169
+    "userRating": 74.54235341007725
   },
   {
     "id": 248644,
@@ -1516590,7 +1516600,7 @@
     "imageId": "co8x5c",
     "steamId": "2420660",
     "rating": 92.5,
-    "userRating": 83.19356487693616
+    "userRating": 83.10447820148977
   },
   {
     "id": 250622,
@@ -1523340,7 +1523350,7 @@
     "imageId": "co752b",
     "steamId": "2379780",
     "rating": 91.2,
-    "userRating": 85.81604189785877
+    "userRating": 85.82352248133077
   },
   {
     "id": 251834,
@@ -1525398,7 +1525408,7 @@
     "slug": "mir-tankov",
     "name": "Mir Tankov",
     "imageId": "co6q0c",
-    "userRating": 71.40772008443405
+    "userRating": 71.59158718003661
   },
   {
     "id": 252169,
@@ -1528225,7 +1528235,7 @@
     "imageId": "co6z12",
     "steamId": "2161700",
     "rating": 88.625,
-    "userRating": 88.27183272371786
+    "userRating": 88.28854270218159
   },
   {
     "id": 252649,
@@ -1529276,7 +1529286,7 @@
     "imageId": "co80ua",
     "steamId": "2510710",
     "rating": 85.4,
-    "userRating": 74.38393830256747
+    "userRating": 74.37264816791019
   },
   {
     "id": 252836,
@@ -1538197,14 +1538207,14 @@
     "slug": "pikmin-1",
     "name": "Pikmin 1",
     "imageId": "co6nm4",
-    "userRating": 73.13740841792763
+    "userRating": 73.16788549364676
   },
   {
     "id": 254335,
     "slug": "pikmin-2--1",
     "name": "Pikmin 2",
     "imageId": "co6nm5",
-    "userRating": 77.31557602931468
+    "userRating": 77.32120614492476
   },
   {
     "id": 254336,
@@ -1545903,7 +1545913,7 @@
     "name": "MiSide",
     "imageId": "co7e6i",
     "steamId": "2527500",
-    "userRating": 81.14173332567862
+    "userRating": 81.1413757543533
   },
   {
     "id": 255779,
@@ -1565011,7 +1565021,7 @@
     "imageId": "co6z3r",
     "steamId": "2313700",
     "rating": 82.5,
-    "userRating": 69.96775043800487
+    "userRating": 69.98760861820604
   },
   {
     "id": 258951,
@@ -1583889,7 +1583899,7 @@
     "epicSlug": "delta-force-acea48",
     "epicId": "5e13bf477ca8474e9bd01ae88d6710e7",
     "rating": 80,
-    "userRating": 72.84612074216695
+    "userRating": 72.83470890334725
   },
   {
     "id": 262187,
@@ -1611145,14 +1611155,14 @@
     "slug": "tomb-raider-ii--1",
     "name": "Tomb Raider II",
     "imageId": "co72zn",
-    "userRating": 79.97394315413653
+    "userRating": 79.9763782412901
   },
   {
     "id": 266699,
     "slug": "tomb-raider-iii",
     "name": "Tomb Raider III",
     "imageId": "co72zp",
-    "userRating": 79.8065967354382
+    "userRating": 79.89637825054429
   },
   {
     "id": 266700,
@@ -1632080,7 +1632090,8 @@
     "id": 270315,
     "slug": "mario-and-luigi-bowsers-inside-story",
     "name": "Mario & Luigi: Bowser's Inside Story",
-    "imageId": "co76tk"
+    "imageId": "co76tk",
+    "userRating": 73.35579733125161
   },
   {
     "id": 270316,
@@ -1662371,7 +1662382,7 @@
     "imageId": "co7fw1",
     "steamId": "2653790",
     "rating": 92.5,
-    "userRating": 70.62775304260478
+    "userRating": 70.62759810196341
   },
   {
     "id": 275405,
@@ -1709198,7 +1709209,7 @@
     "steamId": "2638370",
     "epicSlug": "five-nights-at-freddys-into-the-pit-99c563",
     "rating": 95,
-    "userRating": 73.04668321998808
+    "userRating": 72.94050514643732
   },
   {
     "id": 283682,
@@ -1736748,7 +1736759,7 @@
     "name": "Pokémon Legends: Z-A",
     "imageId": "co7t7a",
     "rating": 80,
-    "userRating": 69.34989422145341
+    "userRating": 69.35454041970299
   },
   {
     "id": 288331,
@@ -1765422,7 +1765433,8 @@
     "steamId": "2473480",
     "epicSlug": "tails-of-iron-ii-whiskers-of-winter-cf6611",
     "epicId": "ac08e5cd066143b9b218b3ffb8efddb7",
-    "rating": 90
+    "rating": 90,
+    "userRating": 71.06819928040237
   },
   {
     "id": 292878,
@@ -1802310,7 +1802322,7 @@
     "imageId": "co84b9",
     "steamId": "2073620",
     "epicSlug": "arena-breakout-infinite-cc318b",
-    "userRating": 80.38922375927211
+    "userRating": 80.38880297434191
   },
   {
     "id": 298916,
@@ -1847156,7 +1847168,8 @@
     "id": 307145,
     "slug": "ace-attorney-investigations-2-prosecutors-gambit",
     "name": "Ace Attorney Investigations 2: Prosecutor's Gambit",
-    "imageId": "co8s9f"
+    "imageId": "co8s9f",
+    "userRating": 94.9201385010611
   },
   {
     "id": 307146,
@@ -1889645,7 +1889658,7 @@
     "imageId": "co8ps1",
     "steamId": "3161310",
     "epicSlug": "hela-6d220a",
-    "rating": 85
+    "rating": 80.5
   },
   {
     "id": 314450,
@@ -1913476,7 +1913489,7 @@
     "imageId": "co8wdj",
     "steamId": "3021100",
     "epicSlug": "five-hearts-under-one-roof-27d5e2",
-    "userRating": 70.06571771888095
+    "userRating": 70.09278514520102
   },
   {
     "id": 318807,
@@ -1921107,7 +1921120,7 @@
     "epicSlug": "cronos-the-new-dawn-85b409",
     "epicId": "26df84fa88dd46f198adf7b9f9ef9cc8",
     "rating": 80.42857142857143,
-    "userRating": 75.28660043733657
+    "userRating": 75.2893115811163
   },
   {
     "id": 320138,
@@ -1946304,7 +1946317,7 @@
     "name": "And Roger",
     "imageId": "co94k9",
     "steamId": "3308870",
-    "userRating": 79.82508306624547
+    "userRating": 79.79691844911113
   },
   {
     "id": 324785,
@@ -1946641,7 +1946654,8 @@
   {
     "id": 324844,
     "slug": "crash-team-racing-nitro-fueled-post-grand-prix",
-    "name": "Crash Team Racing Nitro-Fueled: Post-Grand Prix"
+    "name": "Crash Team Racing Nitro-Fueled: Post-Grand Prix",
+    "imageId": "cody0i"
   },
   {
     "id": 324845,
@@ -1953058,7 +1953072,8 @@
     "slug": "bendy-lone-wolf",
     "name": "Bendy: Lone Wolf",
     "imageId": "co960x",
-    "steamId": "3232610"
+    "steamId": "3232610",
+    "epicSlug": "bendy-lone-wolf-24dec9"
   },
   {
     "id": 325969,
@@ -1983451,7 +1983466,8 @@
     "id": 331490,
     "slug": "thehunter-call-of-the-wild-ultimate-hunting-bundle",
     "name": "TheHunter: Call of the Wild - Ultimate Hunting Bundle",
-    "imageId": "co9ee0"
+    "imageId": "co9ee0",
+    "epicSlug": "thehunter-call-of-the-wild-ultimate-hunting-bundle"
   },
   {
     "id": 331491,
@@ -2047260,7 +2047276,7 @@
     "epicSlug": "madden-nfl-26",
     "epicId": "15e160f39c344dc685c650f84f0c29f6",
     "rating": 80.6,
-    "userRating": 68.48305719164101
+    "userRating": 69.01000482755293
   },
   {
     "id": 342383,
@@ -2063859,7 +2063875,7 @@
     "slug": "harry-potter-and-the-chamber-of-secrets--5",
     "name": "Harry Potter and the Chamber of Secrets",
     "imageId": "coa0pd",
-    "userRating": 63.05810645172968
+    "userRating": 65.67419680779433
   },
   {
     "id": 345279,
@@ -2081943,7 +2081959,7 @@
     "imageId": "co9xwp",
     "steamId": "3043580",
     "rating": 88.83333333333333,
-    "userRating": 79.53135697983542
+    "userRating": 79.50618713634476
   },
   {
     "id": 348219,
@@ -2086932,7 +2086948,7 @@
     "name": "Splatoon Raiders",
     "imageId": "co9ytg",
     "rating": 87,
-    "userRating": 81.3567390771425
+    "userRating": 82.41965992535285
   },
   {
     "id": 348978,
@@ -2149841,7 +2149857,7 @@
     "imageId": "coa8qh",
     "steamId": "3699590",
     "rating": 90,
-    "userRating": 79.69523594047884
+    "userRating": 79.69629535425574
   },
   {
     "id": 360076,
@@ -2187067,7 +2187083,7 @@
     "name": "Pokémon: Pokopia",
     "imageId": "coag5c",
     "rating": 90.25,
-    "userRating": 84.0974281228735
+    "userRating": 84.10419247271201
   },
   {
     "id": 366894,
@@ -2265424,7 +2265440,8 @@
     "id": 381684,
     "slug": "hollow-knight-silksong-sea-of-sorrow",
     "name": "Hollow Knight: Silksong - Sea of Sorrow",
-    "imageId": "cob1ng"
+    "imageId": "cob1ng",
+    "userRating": 89.03101203735041
   },
   {
     "id": 381685,
@@ -2278090,7 +2278107,7 @@
     "slug": "hololive-dreams",
     "name": "Hololive Dreams",
     "imageId": "cob7sa",
-    "userRating": 93.84
+    "userRating": 93.58620689655172
   },
   {
     "id": 384206,
@@ -2290674,7 +2290691,8 @@
     "id": 386561,
     "slug": "star-trek-voyager-across-the-unknown-deluxe-dlc",
     "name": "Star Trek: Voyager - Across the Unknown: Deluxe DLC",
-    "imageId": "cobkyv"
+    "imageId": "cobkyv",
+    "epicSlug": "star-trek-voyager-across-the-unknown-supporter-pack-b656c1"
   },
   {
     "id": 386562,
@@ -2313988,7 +2314006,8 @@
   {
     "id": 390951,
     "slug": "wwe-2k26-ringside-pass-premium-season-6",
-    "name": "WWE 2K26: Ringside Pass Premium Season 6"
+    "name": "WWE 2K26: Ringside Pass Premium Season 6",
+    "imageId": "cody4q"
   },
   {
     "id": 390952,
@@ -2339662,7 +2339681,8 @@
   {
     "id": 395863,
     "slug": "command-and-conquer-3-kanes-wrath",
-    "name": "Command & Conquer 3: Kane's Wrath"
+    "name": "Command & Conquer 3: Kane's Wrath",
+    "imageId": "codxyb"
   },
   {
     "id": 395864,
@@ -2352130,7 +2352150,7 @@
   },
   {
     "id": 398286,
-    "slug": "karaoke-at-dam-for-playstation-4",
+    "slug": "karaoke-at-dam",
     "name": "Karaoke@DAM for PlayStation 4",
     "imageId": "cobx9l"
   },
@@ -2357962,7 +2357982,7 @@
     "slug": "drunken-goddess-reflux",
     "name": "Drunken Goddess Reflux",
     "imageId": "cobz6d",
-    "userRating": 90
+    "userRating": 70.10778047658813
   },
   {
     "id": 399415,
@@ -2363068,6 +2363088,12 @@
     "slug": "tindark",
     "name": "Tindark",
     "imageId": "coc0n6"
+  },
+  {
+    "id": 400437,
+    "slug": "trouble-witches-final-last-end-episode-01-daughters-of-amalgam",
+    "name": "Trouble Witches Final! Last End Episode 01: Daughters of Amalgam",
+    "imageId": "coc122"
   },
   {
     "id": 400439,
@@ -2380998,7 +2381024,8 @@
   {
     "id": 403950,
     "slug": "command-and-conquer-teil-1-der-tiberiumkonflikt-limitierte-sonderedition",
-    "name": "Command & Conquer: Teil 1 - Der Tiberiumkonflikt - Limitierte Sonderedition"
+    "name": "Command & Conquer: Teil 1 - Der Tiberiumkonflikt - Limitierte Sonderedition",
+    "imageId": "codxy7"
   },
   {
     "id": 403951,
@@ -2384991,7 +2385018,7 @@
     "name": "The Wolf Among Us Remastered",
     "imageId": "coc6o4",
     "epicSlug": "the-wolf-among-us-remastered-73d444",
-    "rating": 85.5
+    "rating": 83.66666666666667
   },
   {
     "id": 404717,
@@ -2388756,7 +2388783,7 @@
     "slug": "the-legend-of-zelda-ocarina-of-time--1",
     "name": "The Legend of Zelda: Ocarina of Time",
     "imageId": "coc7pg",
-    "userRating": 99.3296206279253
+    "userRating": 99.26250844535053
   },
   {
     "id": 405461,
@@ -2422242,7 +2422269,8 @@
     "id": 412073,
     "slug": "star-trek-voyager-across-the-unknown-delta-chronicles",
     "name": "Star Trek: Voyager - Across the Unknown - Delta Chronicles",
-    "imageId": "coclya"
+    "imageId": "coclya",
+    "epicSlug": "star-trek-voyager-across-the-unknown-star-trek-voyager-across-the-unknown-delta-chronicles-dlc-04c99a"
   },
   {
     "id": 412074,
@@ -2441266,7 +2441294,8 @@
   {
     "id": 415834,
     "slug": "baldurs-gate-2-complete",
-    "name": "Baldur's Gate 2 Complete"
+    "name": "Baldur's Gate 2 Complete",
+    "imageId": "codxxa"
   },
   {
     "id": 415835,
@@ -2476664,7 +2476693,8 @@
   {
     "id": 422648,
     "slug": "squirreltower",
-    "name": "SquirrelTower"
+    "name": "SquirrelTower",
+    "imageId": "cody1t"
   },
   {
     "id": 422649,
@@ -2493634,7 +2493664,8 @@
     "id": 425869,
     "slug": "voxmons",
     "name": "Voxmons",
-    "imageId": "cod8sv"
+    "imageId": "cod8sv",
+    "epicSlug": "voxmons-a314a8"
   },
   {
     "id": 425870,
@@ -2500417,7 +2500448,8 @@
     "id": 427162,
     "slug": "tidy-bakery",
     "name": "Tidy Bakery",
-    "imageId": "cod9yk"
+    "imageId": "cod9yk",
+    "epicSlug": "tidy-bakery-a364d8"
   },
   {
     "id": 427163,
@@ -2514914,7 +2514946,8 @@
     "id": 429955,
     "slug": "become-blackhole",
     "name": "Become Blackhole",
-    "imageId": "codeff"
+    "imageId": "codeff",
+    "epicSlug": "become-blackhole-6d7a32"
   },
   {
     "id": 429958,
@@ -2516195,7 +2516228,8 @@
   {
     "id": 430224,
     "slug": "arch-angel",
-    "name": "Arch Angel"
+    "name": "Arch Angel",
+    "imageId": "cody1v"
   },
   {
     "id": 430225,
@@ -2520128,7 +2520162,8 @@
     "id": 431036,
     "slug": "project-bunkie-bye",
     "name": "Project Bunkie Bye",
-    "imageId": "codfin"
+    "imageId": "codfin",
+    "epicSlug": "project-bunkie-bye-0f71df"
   },
   {
     "id": 431037,
@@ -2522391,7 +2522426,8 @@
     "id": 431489,
     "slug": "star-wars-galactic-racer-deluxe-edition",
     "name": "Star Wars: Galactic Racer - Deluxe Edition",
-    "imageId": "codgg0"
+    "imageId": "codgg0",
+    "epicSlug": "star-wars-galactic-racer-star-wars-galactic-racer-deluxe-edition-88d011"
   },
   {
     "id": 431490,
@@ -2524438,6 +2524474,12 @@
     "slug": "siege-of-champions",
     "name": "Siege of Champions",
     "imageId": "codpf6"
+  },
+  {
+    "id": 431948,
+    "slug": "tenshi-dakara",
+    "name": "Tenshi Dakara.",
+    "imageId": "codpf9"
   },
   {
     "id": 431949,
@@ -2531697,7 +2531739,8 @@
   {
     "id": 433456,
     "slug": "plink-lab",
-    "name": "Plink Lab"
+    "name": "Plink Lab",
+    "imageId": "cody39"
   },
   {
     "id": 433457,
@@ -2532301,7 +2532344,8 @@
   {
     "id": 433580,
     "slug": "mega-man-x5-ns-edition",
-    "name": "Mega Man X5: N's Edition"
+    "name": "Mega Man X5: N's Edition",
+    "imageId": "cody2b"
   },
   {
     "id": 433581,
@@ -2533466,6 +2533510,12 @@
     "imageId": "codwew"
   },
   {
+    "id": 433811,
+    "slug": "pyrunner-revived",
+    "name": "PyRunner Revived",
+    "imageId": "codway"
+  },
+  {
     "id": 433812,
     "slug": "tiny-logic",
     "name": "Tiny Logic",
@@ -2533487,6 +2533537,12 @@
     "slug": "beadroom",
     "name": "Beadroom",
     "imageId": "codwb6"
+  },
+  {
+    "id": 433816,
+    "slug": "nifferia",
+    "name": "Nifferia",
+    "imageId": "codwb7"
   },
   {
     "id": 433817,
@@ -2535236,6 +2535292,12 @@
     "imageId": "codww2"
   },
   {
+    "id": 434172,
+    "slug": "dead-by-daylight-the-life-road",
+    "name": "Dead by Daylight: The Life Road",
+    "imageId": "codww4"
+  },
+  {
     "id": 434173,
     "slug": "project-zero--1",
     "name": "Project Zero",
@@ -2535760,6 +2535822,12 @@
     "name": "Blobby Volley 2"
   },
   {
+    "id": 434284,
+    "slug": "the-hidden-staircase",
+    "name": "The Hidden Staircase",
+    "imageId": "codx55"
+  },
+  {
     "id": 434285,
     "slug": "tiltsies",
     "name": "Tiltsies"
@@ -2535924,6 +2535992,13 @@
     "slug": "reign-wrestling-manager",
     "name": "Reign: Wrestling Manager",
     "imageId": "codx6i"
+  },
+  {
+    "id": 434317,
+    "slug": "bioshock-infinite-legacy-edition",
+    "name": "BioShock Infinite: Legacy Edition",
+    "imageId": "codxeb",
+    "epicSlug": "bioshock-infinite-legacy-edition"
   },
   {
     "id": 434318,
@@ -2536349,7 +2536424,8 @@
   {
     "id": 434392,
     "slug": "surface-breach",
-    "name": "Surface Breach"
+    "name": "Surface Breach",
+    "imageId": "codxyn"
   },
   {
     "id": 434394,
@@ -2536730,7 +2536806,8 @@
     "id": 434463,
     "slug": "the-blackiron-tithe",
     "name": "The Blackiron Tithe",
-    "imageId": "codxbo"
+    "imageId": "codxbo",
+    "epicSlug": "the-blackiron-tithe-f16db5"
   },
   {
     "id": 434464,
@@ -2537766,6 +2537843,12 @@
     "imageId": "codxmr"
   },
   {
+    "id": 434666,
+    "slug": "autonomy",
+    "name": "Autonomy",
+    "imageId": "codxyj"
+  },
+  {
     "id": 434667,
     "slug": "sunny-station-64",
     "name": "Sunny Station 64",
@@ -2538535,7 +2538618,8 @@
   {
     "id": 434814,
     "slug": "circuit-trace",
-    "name": "Circuit Trace"
+    "name": "Circuit Trace",
+    "imageId": "codxtt"
   },
   {
     "id": 434816,
@@ -2538576,7 +2538660,8 @@
   {
     "id": 434824,
     "slug": "idle-rift-rpg",
-    "name": "Idle Rift RPG"
+    "name": "Idle Rift RPG",
+    "imageId": "codxuc"
   },
   {
     "id": 434826,
@@ -2538607,6 +2538692,12 @@
     "slug": "the-dead-front",
     "name": "The Dead Front",
     "imageId": "codxul"
+  },
+  {
+    "id": 434834,
+    "slug": "hexroads",
+    "name": "Hexroads",
+    "imageId": "codxz5"
   },
   {
     "id": 434835,
@@ -2538811,5 +2538902,744 @@
     "slug": "relic-and-ruse",
     "name": "Relic & Ruse",
     "imageId": "codxx1"
+  },
+  {
+    "id": 434877,
+    "slug": "trialborn",
+    "name": "Trialborn",
+    "imageId": "codxx8"
+  },
+  {
+    "id": 434879,
+    "slug": "escapeteers",
+    "name": "Escapeteers",
+    "imageId": "codxx6"
+  },
+  {
+    "id": 434880,
+    "slug": "evolution-of-a-black-hole",
+    "name": "Evolution of a Black Hole"
+  },
+  {
+    "id": 434881,
+    "slug": "masada",
+    "name": "Masada",
+    "imageId": "codxxb"
+  },
+  {
+    "id": 434883,
+    "slug": "sanitarium-of-the-void",
+    "name": "Sanitarium of the Void",
+    "imageId": "codxxf"
+  },
+  {
+    "id": 434884,
+    "slug": "jantore",
+    "name": "Jantore",
+    "imageId": "codxxg"
+  },
+  {
+    "id": 434885,
+    "slug": "glass-heart-princess-for-nintendo-switch",
+    "name": "Glass Heart Princess for Nintendo Switch",
+    "imageId": "codxxk"
+  },
+  {
+    "id": 434886,
+    "slug": "let-it-snow",
+    "name": "Let It Snow",
+    "imageId": "codxxm"
+  },
+  {
+    "id": 434887,
+    "slug": "horsing-around",
+    "name": "Horsing Around",
+    "imageId": "codxxn"
+  },
+  {
+    "id": 434888,
+    "slug": "cluefolio",
+    "name": "Cluefolio",
+    "imageId": "codxxo"
+  },
+  {
+    "id": 434889,
+    "slug": "reverse-1999-rekindled-games-of-the-summer-gold-sea",
+    "name": "Reverse 1999: Rekindled! Games of the Summer-Gold Sea",
+    "imageId": "codxxp"
+  },
+  {
+    "id": 434890,
+    "slug": "reverse-1999-pa-gur-yv-y-porthaur",
+    "name": "Reverse 1999: Pa gur yv y porthaur?",
+    "imageId": "codxxu"
+  },
+  {
+    "id": 434892,
+    "slug": "ars-magna",
+    "name": "Ars:Magna!",
+    "imageId": "codxy2"
+  },
+  {
+    "id": 434893,
+    "slug": "boxbox-together",
+    "name": "BoxBox: Together!",
+    "imageId": "codxy3"
+  },
+  {
+    "id": 434894,
+    "slug": "just-dance-2025-edition-limited-edition",
+    "name": "Just Dance 2025 Edition: Limited Edition",
+    "imageId": "codxy4"
+  },
+  {
+    "id": 434895,
+    "slug": "goldline-online",
+    "name": "GoldLine Online",
+    "imageId": "codxy8"
+  },
+  {
+    "id": 434896,
+    "slug": "gridlock-groove",
+    "name": "Gridlock Groove",
+    "imageId": "codxyd"
+  },
+  {
+    "id": 434897,
+    "slug": "riftswarm",
+    "name": "Riftswarm",
+    "imageId": "codxyf"
+  },
+  {
+    "id": 434899,
+    "slug": "crown-of-jerusalem",
+    "name": "Crown of Jerusalem",
+    "imageId": "codxym"
+  },
+  {
+    "id": 434902,
+    "slug": "the-neeblarium",
+    "name": "The Neeblarium",
+    "imageId": "codxyl"
+  },
+  {
+    "id": 434903,
+    "slug": "gunswords",
+    "name": "GunSwords",
+    "imageId": "codxyq"
+  },
+  {
+    "id": 434904,
+    "slug": "illness--1",
+    "name": "Illness",
+    "imageId": "codxyp"
+  },
+  {
+    "id": 434906,
+    "slug": "tracey-and-the-magic-brush",
+    "name": "Tracey and the Magic Brush",
+    "imageId": "codxys"
+  },
+  {
+    "id": 434907,
+    "slug": "shining-block-21",
+    "name": "Shining: Block 21"
+  },
+  {
+    "id": 434909,
+    "slug": "tabulakas-ii-rogueclicker",
+    "name": "Tabulakas II: RogueClicker",
+    "imageId": "codxyx"
+  },
+  {
+    "id": 434910,
+    "slug": "red-glass",
+    "name": "Red Glass",
+    "imageId": "codxz6"
+  },
+  {
+    "id": 434911,
+    "slug": "crack-toss",
+    "name": "Crack Toss!",
+    "imageId": "codxz7"
+  },
+  {
+    "id": 434920,
+    "slug": "xc2-recomp",
+    "name": "XC2 Recomp",
+    "imageId": "codxz9"
+  },
+  {
+    "id": 434921,
+    "slug": "xc3-recomp",
+    "name": "XC3 Recomp",
+    "imageId": "codxza"
+  },
+  {
+    "id": 434922,
+    "slug": "xcx-recomp",
+    "name": "XCX Recomp",
+    "imageId": "codxzb"
+  },
+  {
+    "id": 434923,
+    "slug": "sled-surfers",
+    "name": "Sled Surfers",
+    "imageId": "codxzc"
+  },
+  {
+    "id": 434924,
+    "slug": "president--1",
+    "name": "Président",
+    "imageId": "codxze"
+  },
+  {
+    "id": 434926,
+    "slug": "dare-to-doku",
+    "name": "Dare to Doku",
+    "imageId": "codxzl"
+  },
+  {
+    "id": 434927,
+    "slug": "nawia",
+    "name": "Nawia",
+    "imageId": "codxzn"
+  },
+  {
+    "id": 434929,
+    "slug": "my-last-war",
+    "name": "My Last War",
+    "imageId": "codxzq"
+  },
+  {
+    "id": 434930,
+    "slug": "gluck-auf-schicht-im-schacht",
+    "name": "Glück auf: Schicht im Schacht",
+    "imageId": "codxzr"
+  },
+  {
+    "id": 434931,
+    "slug": "lazyfly",
+    "name": "LazyFly",
+    "imageId": "codxzt"
+  },
+  {
+    "id": 434932,
+    "slug": "red-glass-winter-holidays",
+    "name": "Red Glass: Winter Holidays",
+    "imageId": "codxzu"
+  },
+  {
+    "id": 434934,
+    "slug": "red-glass-operation-adam-ghost",
+    "name": "Red Glass: Operation Adam Ghost",
+    "imageId": "codxzx"
+  },
+  {
+    "id": 434935,
+    "slug": "tiny-tenants",
+    "name": "Tiny Tenants",
+    "imageId": "codxzy"
+  },
+  {
+    "id": 434936,
+    "slug": "jingle-balls--1",
+    "name": "Jingle Balls",
+    "imageId": "codxzz"
+  },
+  {
+    "id": 434937,
+    "slug": "beanman-gets-his-cool-back",
+    "name": "Beanman Gets His Cool Back",
+    "imageId": "cody00"
+  },
+  {
+    "id": 434938,
+    "slug": "yokai-mart",
+    "name": "Yokai Mart",
+    "imageId": "cody01"
+  },
+  {
+    "id": 434939,
+    "slug": "escape-simulator-museum-dlc",
+    "name": "Escape Simulator: Museum DLC"
+  },
+  {
+    "id": 434940,
+    "slug": "dead-east",
+    "name": "Dead East",
+    "imageId": "cody02"
+  },
+  {
+    "id": 434942,
+    "slug": "the-long-mine",
+    "name": "The Long Mine",
+    "imageId": "cody0j"
+  },
+  {
+    "id": 434943,
+    "slug": "star-trek-voyager-across-the-unknown-year-of-hell-dlc",
+    "name": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
+    "imageId": "cody0l",
+    "epicSlug": "star-trek-voyager-across-the-unknown-star-trek-voyager-across-the-unknown-year-of-hell-dlc-31afbe"
+  },
+  {
+    "id": 434944,
+    "slug": "angels-war",
+    "name": "Angels' War",
+    "imageId": "cody0n"
+  },
+  {
+    "id": 434946,
+    "slug": "teraler",
+    "name": "Teraler",
+    "imageId": "cody0r"
+  },
+  {
+    "id": 434947,
+    "slug": "corpse-eater",
+    "name": "Corpse Eater",
+    "imageId": "cody0u"
+  },
+  {
+    "id": 434948,
+    "slug": "my-friend-snowy",
+    "name": "My Friend Snowy",
+    "imageId": "cody0v"
+  },
+  {
+    "id": 434949,
+    "slug": "train-sim-world-7-ecml-diesel-railtour-pack",
+    "name": "Train Sim World 7: ECML Diesel Railtour Pack",
+    "imageId": "cody0w",
+    "epicSlug": "train-sim-world-7--ecml-diesel-railtour-pack"
+  },
+  {
+    "id": 434950,
+    "slug": "train-sim-world-7-spoorlijn-zwolle-groningen-route-add-on",
+    "name": "Train Sim World 7: Spoorlijn Zwolle - Groningen Route Add-On",
+    "imageId": "cody0x",
+    "epicSlug": "train-sim-world-7--spoorlijn-zwolle-groningen"
+  },
+  {
+    "id": 434951,
+    "slug": "book-of-death-the-king-must-die",
+    "name": "Book of Death: The King Must Die",
+    "imageId": "cody0y"
+  },
+  {
+    "id": 434952,
+    "slug": "train-sim-world-7-thomas-and-friends-visit-the-west-somerset-railway",
+    "name": "Train Sim World 7: Thomas & Friends Visit the West Somerset Railway",
+    "imageId": "cody11",
+    "epicSlug": "train-sim-world-7--thomas-friends-visit-the-west-somerset-railway"
+  },
+  {
+    "id": 434953,
+    "slug": "train-sim-world-7-cardiff-city-network-radur-and-coryton-penarth-and-bae-caerdydd-route-add-on",
+    "name": "Train Sim World 7: Cardiff City Network: Radur & Coryton – Penarth & Bae Caerdydd Route Add-On",
+    "imageId": "cody12",
+    "epicSlug": "train-sim-world-7--cardiff-city-network-radur-coryton-penarth-bae-caerdydd"
+  },
+  {
+    "id": 434955,
+    "slug": "fire-up-the-stadium",
+    "name": "Fire Up the Stadium",
+    "imageId": "cody14"
+  },
+  {
+    "id": 434956,
+    "slug": "kivo--1",
+    "name": "Kivo",
+    "imageId": "cody16"
+  },
+  {
+    "id": 434957,
+    "slug": "reddy-and-smokys-flappy-storm",
+    "name": "Reddy & Smoky's Flappy Storm"
+  },
+  {
+    "id": 434958,
+    "slug": "pillow-parkour",
+    "name": "Pillow Parkour"
+  },
+  {
+    "id": 434960,
+    "slug": "chill-room",
+    "name": "Chill Room"
+  },
+  {
+    "id": 434961,
+    "slug": "breach--8",
+    "name": "Breach",
+    "imageId": "cody1j"
+  },
+  {
+    "id": 434962,
+    "slug": "vicewars",
+    "name": "ViceWar's",
+    "imageId": "cody1k"
+  },
+  {
+    "id": 434964,
+    "slug": "ballistik--1",
+    "name": "Ballistik",
+    "imageId": "cody1n"
+  },
+  {
+    "id": 434965,
+    "slug": "fear-not-christmas-night",
+    "name": "Fear Not: Christmas Night",
+    "imageId": "cody1s"
+  },
+  {
+    "id": 434966,
+    "slug": "breaking-bread",
+    "name": "Breaking Bread",
+    "imageId": "cody1u"
+  },
+  {
+    "id": 434967,
+    "slug": "snowsync",
+    "name": "Snowsync",
+    "imageId": "cody1w"
+  },
+  {
+    "id": 434969,
+    "slug": "tagoror-the-build",
+    "name": "Tagoror: The Build",
+    "imageId": "cody1y"
+  },
+  {
+    "id": 434970,
+    "slug": "operation-forge",
+    "name": "Operation: Forge",
+    "imageId": "cody21"
+  },
+  {
+    "id": 434971,
+    "slug": "suprem-conquest",
+    "name": "Suprem Conquest",
+    "imageId": "cody23"
+  },
+  {
+    "id": 434972,
+    "slug": "valka",
+    "name": "Valka",
+    "imageId": "cody26"
+  },
+  {
+    "id": 434973,
+    "slug": "isekaimmoidle",
+    "name": "IsekaiMMOidle",
+    "imageId": "cody27"
+  },
+  {
+    "id": 434974,
+    "slug": "natural-causes",
+    "name": "Natural Causes",
+    "imageId": "cody28"
+  },
+  {
+    "id": 434975,
+    "slug": "arrow-escape",
+    "name": "Arrow Escape",
+    "imageId": "cody29"
+  },
+  {
+    "id": 434976,
+    "slug": "tiny-tidy-rooms",
+    "name": "Tiny Tidy Rooms",
+    "imageId": "cody2d"
+  },
+  {
+    "id": 434977,
+    "slug": "retro-fix",
+    "name": "Retro Fix",
+    "imageId": "cody2e"
+  },
+  {
+    "id": 434978,
+    "slug": "crunch--1",
+    "name": "Crunch",
+    "imageId": "cody2g"
+  },
+  {
+    "id": 434979,
+    "slug": "hold-on--2",
+    "name": "Hold On",
+    "imageId": "cody2h"
+  },
+  {
+    "id": 434980,
+    "slug": "my-gym-partners-a-monkey-hall-of-the-wild-2-the-big-field-trip",
+    "name": "My Gym Partner's a Monkey: Hall of the Wild 2 - The Big Field Trip",
+    "imageId": "cody2m"
+  },
+  {
+    "id": 434982,
+    "slug": "eternal-versus",
+    "name": "Eternal Versus",
+    "imageId": "cody2q"
+  },
+  {
+    "id": 434983,
+    "slug": "fred-fredburgers-game-of-yes",
+    "name": "Fred Fredburger's Game of Yes",
+    "imageId": "cody2s"
+  },
+  {
+    "id": 434984,
+    "slug": "minecraft-festive-battle-map",
+    "name": "Minecraft: Festive Battle Map"
+  },
+  {
+    "id": 434985,
+    "slug": "racedle",
+    "name": "Racedle",
+    "imageId": "cody2u"
+  },
+  {
+    "id": 434987,
+    "slug": "minecraft-wilderness-bound-haunts-and-harvest",
+    "name": "Minecraft: Wilderness Bound - Haunts and Harvest"
+  },
+  {
+    "id": 434989,
+    "slug": "expediente-vs",
+    "name": "Expediente VS",
+    "imageId": "cody32"
+  },
+  {
+    "id": 434990,
+    "slug": "fatal-draw",
+    "name": "Fatal Draw",
+    "imageId": "cody31"
+  },
+  {
+    "id": 434991,
+    "slug": "drake-and-josh-micro-game-madness",
+    "name": "Drake & Josh: Micro Game Madness",
+    "imageId": "cody3c"
+  },
+  {
+    "id": 434992,
+    "slug": "atv-proving-grounds",
+    "name": "ATV Proving Grounds",
+    "imageId": "cody3f"
+  },
+  {
+    "id": 434993,
+    "slug": "guess-the-password",
+    "name": "Guess the Password",
+    "imageId": "cody3g"
+  },
+  {
+    "id": 434995,
+    "slug": "shell-operations",
+    "name": "Shell Operations",
+    "imageId": "cody3i"
+  },
+  {
+    "id": 434996,
+    "slug": "caves-of-qud-diaspora",
+    "name": "Caves of Qud: Diaspora",
+    "imageId": "cody3k"
+  },
+  {
+    "id": 434998,
+    "slug": "4gg",
+    "name": "4GG"
+  },
+  {
+    "id": 435000,
+    "slug": "train-sim-world-7-london-overground-mildmay-line-stratford-richmond-route-add-on",
+    "name": "Train Sim World 7: London Overground Mildmay line: Stratford - Richmond Route Add-On",
+    "imageId": "cody3t",
+    "epicSlug": "train-sim-world-7--london-overground-mildmay-line-stratford-willesden-junction"
+  },
+  {
+    "id": 435001,
+    "slug": "mysteriet-pa-greveholm",
+    "name": "Mysteriet på Greveholm"
+  },
+  {
+    "id": 435002,
+    "slug": "train-sim-world-7-metrolink-f59phr-loco-add-on",
+    "name": "Train Sim World 7: Metrolink F59PHR Loco Add-On",
+    "imageId": "cody3z",
+    "epicSlug": "train-sim-world-7--metrolink-f59phr-loco-add-on"
+  },
+  {
+    "id": 435003,
+    "slug": "aquora--1",
+    "name": "Aquora",
+    "imageId": "cody3u"
+  },
+  {
+    "id": 435004,
+    "slug": "train-sim-world-7-mittenwaldbahn-innsbruck-garmisch-partenkirchen-route-add-on",
+    "name": "Train Sim World 7: Mittenwaldbahn: Innsbruck - Garmisch-Partenkirchen Route Add-On",
+    "epicSlug": "train-sim-world-7--mittenwaldbahn-nnsbruck-garmisch-partenkirchen"
+  },
+  {
+    "id": 435005,
+    "slug": "train-sim-world-7-pfalzische-ludwigsbahn-mannheim-kaiserslautern-route-add-on",
+    "name": "Train Sim World 7: Pfälzische Ludwigsbahn: Mannheim - Kaiserslautern Route Add-On",
+    "epicSlug": "train-sim-world-7--pfalzische-ludwigsbahn-mannheim-kaiserslautern"
+  },
+  {
+    "id": 435006,
+    "slug": "train-sim-world-7-hka-bogie-hopper-wagon-pack",
+    "name": "Train Sim World 7: HKA Bogie Hopper Wagon Pack",
+    "imageId": "cody41",
+    "epicSlug": "train-sim-world-7--hka-bogie-hopper-wagon-pack"
+  },
+  {
+    "id": 435007,
+    "slug": "train-sim-world-7-metrolink-holiday-train-pack",
+    "name": "Train Sim World 7: Metrolink Holiday Train Pack",
+    "imageId": "cody40",
+    "epicSlug": "train-sim-world-7--metrolink-holiday-train-pack"
+  },
+  {
+    "id": 435008,
+    "slug": "train-sim-world-7-db-br-111-and-n-wagen-pack",
+    "name": "Train Sim World 7: DB BR 111 & n-Wagen Pack",
+    "imageId": "cody42",
+    "epicSlug": "train-sim-world-7--db-br-111-n-wagen-pack"
+  },
+  {
+    "id": 435009,
+    "slug": "train-sim-world-7-west-coast-main-line-preston-carlisle-route-add-on",
+    "name": "Train Sim World 7: West Coast Main Line: Preston - Carlisle Route Add-On",
+    "epicSlug": "train-sim-world-7--west-coast-main-line-preston-carlisle"
+  },
+  {
+    "id": 435010,
+    "slug": "santa-run-around-the-world",
+    "name": "Santa Run: Around the World",
+    "imageId": "cody43"
+  },
+  {
+    "id": 435011,
+    "slug": "blip-parade",
+    "name": "Blip Parade",
+    "imageId": "cody44"
+  },
+  {
+    "id": 435012,
+    "slug": "coupon-rush",
+    "name": "Coupon Rush",
+    "imageId": "cody45"
+  },
+  {
+    "id": 435013,
+    "slug": "city-of-dragon-epic-battle",
+    "name": "City of Dragon: Epic Battle"
+  },
+  {
+    "id": 435014,
+    "slug": "rust-circuit",
+    "name": "Rust Circuit",
+    "imageId": "cody46"
+  },
+  {
+    "id": 435015,
+    "slug": "quiet-floors",
+    "name": "Quiet Floors",
+    "imageId": "cody47"
+  },
+  {
+    "id": 435016,
+    "slug": "sinnar",
+    "name": "Sinnar",
+    "imageId": "cody48"
+  },
+  {
+    "id": 435017,
+    "slug": "dakota-keys-and-the-secret-of-the-ancients",
+    "name": "Dakota Keys and the Secret of the Ancients",
+    "imageId": "cody49"
+  },
+  {
+    "id": 435018,
+    "slug": "desert-wheel-last-stop",
+    "name": "Desert Wheel: Last Stop",
+    "imageId": "cody4a"
+  },
+  {
+    "id": 435019,
+    "slug": "keep-the-sheep",
+    "name": "Keep the Sheep",
+    "imageId": "cody4b"
+  },
+  {
+    "id": 435020,
+    "slug": "hearthfelt",
+    "name": "Hearthfelt",
+    "imageId": "cody4c"
+  },
+  {
+    "id": 435021,
+    "slug": "engines-of-hate",
+    "name": "Engines of Hate",
+    "imageId": "cody4d"
+  },
+  {
+    "id": 435022,
+    "slug": "welcome-to-garys-warehouse",
+    "name": "Welcome to Gary's Warehouse",
+    "imageId": "cody4e"
+  },
+  {
+    "id": 435023,
+    "slug": "revery-effect",
+    "name": "Revery Effect",
+    "imageId": "cody4f"
+  },
+  {
+    "id": 435027,
+    "slug": "fade-out--2",
+    "name": "Fade Out"
+  },
+  {
+    "id": 435028,
+    "slug": "geoconquer",
+    "name": "GeoConquer",
+    "imageId": "cody4m"
+  },
+  {
+    "id": 435030,
+    "slug": "disneys-the-jungle-book-key-stage-1",
+    "name": "Disney's The Jungle Book: Key Stage 1",
+    "imageId": "cody4r"
+  },
+  {
+    "id": 435031,
+    "slug": "9r-override-humanity",
+    "name": "9R: Override Humanity",
+    "imageId": "cody4p"
+  },
+  {
+    "id": 435032,
+    "slug": "disneys-the-jungle-book-key-stage-2",
+    "name": "Disney's The Jungle Book: Key Stage 2",
+    "imageId": "cody4s"
+  },
+  {
+    "id": 435034,
+    "slug": "cs-rpg",
+    "name": "CS RPG"
+  },
+  {
+    "id": 435035,
+    "slug": "cs-rpg-2",
+    "name": "CS RPG 2"
+  },
+  {
+    "id": 435037,
+    "slug": "hard-worker",
+    "name": "Hard Worker"
   }
 ]
