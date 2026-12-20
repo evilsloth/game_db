@@ -150,7 +150,7 @@
     "epicSlug": "fallout-new-vegas",
     "epicId": "ed80f363e6074857afbd5171d4c5a50e",
     "rating": 81.9,
-    "userRating": 87.13353916512432
+    "userRating": 87.13325448789666
   },
   {
     "id": 17,
@@ -1130,7 +1130,7 @@
     "name": "Assassin's Creed",
     "imageId": "co1rrw",
     "rating": 80.75,
-    "userRating": 73.13172875117213
+    "userRating": 73.13195670157671
   },
   {
     "id": 129,
@@ -1648,7 +1648,7 @@
     "steamId": "529890",
     "gogId": "1832758895",
     "rating": 90,
-    "userRating": 84.25970842517211
+    "userRating": 84.25896303217884
   },
   {
     "id": 193,
@@ -1959,7 +1959,7 @@
     "imageId": "co7q89",
     "steamId": "70",
     "rating": 80,
-    "userRating": 88.43498723007053
+    "userRating": 88.43509903443825
   },
   {
     "id": 232,
@@ -3111,7 +3111,7 @@
     "slug": "metal-gear",
     "name": "Metal Gear",
     "imageId": "co3ogc",
-    "userRating": 73.31791569486703
+    "userRating": 73.31748830792436
   },
   {
     "id": 375,
@@ -3446,7 +3446,7 @@
     "slug": "final-fantasy-v",
     "name": "Final Fantasy V",
     "imageId": "co54wr",
-    "userRating": 79.9960314161179
+    "userRating": 79.99603403638923
   },
   {
     "id": 420,
@@ -3572,7 +3572,7 @@
     "imageId": "co2lcv",
     "epicSlug": "red-dead-redemption",
     "rating": 91.8,
-    "userRating": 89.06165377547683
+    "userRating": 89.06144932911191
   },
   {
     "id": 435,
@@ -6764,7 +6764,7 @@
     "epicSlug": "prince-of-persia-warrior-within",
     "epicId": "0d6356b2e6534ce2b2f844ada487fa71",
     "rating": 79.6,
-    "userRating": 81.9740162374785
+    "userRating": 81.97362573454696
   },
   {
     "id": 838,
@@ -6848,7 +6848,7 @@
     "imageId": "co2vzi",
     "steamId": "21690",
     "rating": 78.4,
-    "userRating": 73.54626712836578
+    "userRating": 73.54647911540961
   },
   {
     "id": 848,
@@ -8276,7 +8276,7 @@
     "epicSlug": "grand-theft-auto-v",
     "epicId": "68d2cc08f9a94b8fb51af4f5cfa6d41b",
     "rating": 88.13793103448276,
-    "userRating": 89.54238177508688
+    "userRating": 89.54197511159069
   },
   {
     "id": 1021,
@@ -8315,7 +8315,7 @@
     "slug": "zelda-ii-the-adventure-of-link",
     "name": "Zelda II: The Adventure of Link",
     "imageId": "co1uje",
-    "userRating": 65.35529205393773
+    "userRating": 65.35144322434506
   },
   {
     "id": 1026,
@@ -9019,7 +9019,7 @@
     "slug": "castlevania-ii-simon-s-quest",
     "name": "Castlevania II: Simon's Quest",
     "imageId": "co6b0s",
-    "userRating": 61.87680987149505
+    "userRating": 61.86447195161733
   },
   {
     "id": 1117,
@@ -10272,7 +10272,7 @@
     "name": "Plants vs. Zombies",
     "imageId": "co69id",
     "rating": 70.91666666666667,
-    "userRating": 78.78677843689617
+    "userRating": 78.78711166888833
   },
   {
     "id": 1278,
@@ -10866,7 +10866,7 @@
     "name": "The Darkness",
     "imageId": "co4eii",
     "rating": 81.75,
-    "userRating": 79.99227499298476
+    "userRating": 79.99053965724198
   },
   {
     "id": 1348,
@@ -12862,7 +12862,7 @@
     "imageId": "co6c1k",
     "gogId": "1207667043",
     "rating": 83.33333333333333,
-    "userRating": 69.1580927540381
+    "userRating": 69.15802378950832
   },
   {
     "id": 1619,
@@ -14246,7 +14246,7 @@
     "name": "Dragon Quest II: Luminaries of the Legendary Line",
     "imageId": "co1xai",
     "rating": 0,
-    "userRating": 79.11642690029291
+    "userRating": 79.1423813266855
   },
   {
     "id": 1814,
@@ -15243,7 +15243,7 @@
     "gogId": "1207664663",
     "epicSlug": "home",
     "rating": 91.73076923076923,
-    "userRating": 93.76768829201893
+    "userRating": 93.76789130020727
   },
   {
     "id": 1943,
@@ -15990,7 +15990,7 @@
     "name": "Angry Birds",
     "imageId": "co4adm",
     "rating": 75,
-    "userRating": 74.43385250605232
+    "userRating": 74.43404255087958
   },
   {
     "id": 2036,
@@ -16704,7 +16704,7 @@
     "imageId": "co1p78",
     "steamId": "236390",
     "rating": 64.66666666666667,
-    "userRating": 74.16263882352581
+    "userRating": 74.16145830196265
   },
   {
     "id": 2166,
@@ -17637,7 +17637,7 @@
     "name": "Pokémon Conquest",
     "imageId": "co2jxm",
     "rating": 74,
-    "userRating": 78.16166493884337
+    "userRating": 78.15485333883069
   },
   {
     "id": 2289,
@@ -18219,7 +18219,7 @@
     "imageId": "co2eoo",
     "steamId": "236430",
     "rating": 90.25,
-    "userRating": 79.39777696156
+    "userRating": 79.39735532178108
   },
   {
     "id": 2369,
@@ -18495,7 +18495,7 @@
     "slug": "the-ancient-land-of-ys",
     "name": "The Ancient Land of Ys",
     "imageId": "co4spt",
-    "userRating": 79.86779436479438
+    "userRating": 79.79914202487863
   },
   {
     "id": 2412,
@@ -19943,7 +19943,7 @@
     "imageId": "co2ify",
     "steamId": "238460",
     "rating": 89.28571428571429,
-    "userRating": 76.83698573662993
+    "userRating": 76.83828677788436
   },
   {
     "id": 2606,
@@ -22161,7 +22161,7 @@
     "imageId": "co2xny",
     "steamId": "763970",
     "gogId": "1207662033",
-    "userRating": 74.63523977535154
+    "userRating": 74.6167836582378
   },
   {
     "id": 2907,
@@ -22239,7 +22239,7 @@
     "steamId": "231910",
     "gogId": "1207659243",
     "rating": 48,
-    "userRating": 60.70956894608221
+    "userRating": 60.70072478996657
   },
   {
     "id": 2916,
@@ -23347,7 +23347,7 @@
     "slug": "rampage",
     "name": "Rampage",
     "imageId": "co5ys2",
-    "userRating": 75.3679487440388
+    "userRating": 75.35559281207726
   },
   {
     "id": 3056,
@@ -23807,7 +23807,7 @@
     "steamId": "223470",
     "gogId": "1207658755",
     "rating": 59.25,
-    "userRating": 72.0023501072618
+    "userRating": 72.00175670417093
   },
   {
     "id": 3110,
@@ -25031,7 +25031,7 @@
     "name": "Grand Theft Auto Advance",
     "imageId": "co2lbf",
     "rating": 60,
-    "userRating": 56.65629590149766
+    "userRating": 56.65875907153625
   },
   {
     "id": 3267,
@@ -27606,7 +27606,7 @@
     "slug": "kid-icarus",
     "name": "Kid Icarus",
     "imageId": "co20fh",
-    "userRating": 70.27545589402821
+    "userRating": 70.26802244069957
   },
   {
     "id": 3664,
@@ -32729,7 +32729,7 @@
     "name": "Nobunaga's Ambition",
     "imageId": "co5xmy",
     "steamId": "521660",
-    "userRating": 69.16788321167884
+    "userRating": 59.85798816568048
   },
   {
     "id": 4370,
@@ -35001,7 +35001,7 @@
     "slug": "double-dribble",
     "name": "Double Dribble",
     "imageId": "co6nvg",
-    "userRating": 76.33989402524313
+    "userRating": 76.28794290998317
   },
   {
     "id": 4700,
@@ -38506,7 +38506,7 @@
     "name": "Spider-Man: Web of Shadows",
     "imageId": "co5ujz",
     "rating": 69.66666666666667,
-    "userRating": 74.59846005784792
+    "userRating": 74.59792739801884
   },
   {
     "id": 5182,
@@ -39753,7 +39753,7 @@
     "slug": "after-burner-ii",
     "name": "After Burner II",
     "imageId": "co22y6",
-    "userRating": 60.17440927680303
+    "userRating": 60.14471125126263
   },
   {
     "id": 5353,
@@ -41408,7 +41408,7 @@
     "epicSlug": "world-of-warships",
     "epicId": "4eb4296fe40e4130a61adbf2d6b34586",
     "rating": 82.4,
-    "userRating": 69.82758013861891
+    "userRating": 69.78164032804243
   },
   {
     "id": 5588,
@@ -44736,7 +44736,7 @@
     "name": "Ghostbusters",
     "imageId": "co3sxe",
     "rating": 80,
-    "userRating": 71.75585304734172
+    "userRating": 71.74346780513648
   },
   {
     "id": 6055,
@@ -44910,7 +44910,7 @@
     "slug": "1943-the-battle-of-midway",
     "name": "1943: The Battle of Midway",
     "imageId": "co2oz6",
-    "userRating": 79.24274775325517
+    "userRating": 79.21198876393493
   },
   {
     "id": 6077,
@@ -45355,7 +45355,7 @@
     "slug": "super-hang-on",
     "name": "Super Hang-On",
     "imageId": "co4yk4",
-    "userRating": 72.4857799723143
+    "userRating": 72.4644503973809
   },
   {
     "id": 6146,
@@ -46237,7 +46237,7 @@
     "imageId": "co55yx",
     "steamId": "243020",
     "rating": 68,
-    "userRating": 70.39115149242969
+    "userRating": 70.38542966125961
   },
   {
     "id": 6269,
@@ -47056,7 +47056,7 @@
     "name": "Double Dragon Advance",
     "imageId": "co3zw1",
     "steamId": "2086360",
-    "userRating": 62.98499735174262
+    "userRating": 62.92713723446391
   },
   {
     "id": 6385,
@@ -49126,7 +49126,7 @@
     "slug": "fantasy-zone-ii",
     "name": "Fantasy Zone II",
     "imageId": "co4son",
-    "userRating": 70.17112844538889
+    "userRating": 70.07933603082624
   },
   {
     "id": 6688,
@@ -49466,7 +49466,7 @@
     "imageId": "co20n4",
     "steamId": "362890",
     "rating": 87.66666666666667,
-    "userRating": 87.71295958652033
+    "userRating": 87.71210859977569
   },
   {
     "id": 6740,
@@ -49825,7 +49825,7 @@
     "name": "Double Dragon",
     "imageId": "co7kt9",
     "rating": 39,
-    "userRating": 74.72379916338055
+    "userRating": 74.72218884216483
   },
   {
     "id": 6788,
@@ -50192,7 +50192,7 @@
     "slug": "r-type",
     "name": "R-Type",
     "imageId": "co20ee",
-    "userRating": 74.97898422856015
+    "userRating": 74.98835883887388
   },
   {
     "id": 6841,
@@ -50443,7 +50443,7 @@
     "slug": "rastan",
     "name": "Rastan",
     "imageId": "co4pz0",
-    "userRating": 68.72620360107727
+    "userRating": 68.70419485367631
   },
   {
     "id": 6876,
@@ -50854,7 +50854,7 @@
     "slug": "street-fighter",
     "name": "Street Fighter",
     "imageId": "co1w1w",
-    "userRating": 57.06444288598665
+    "userRating": 57.07650394340725
   },
   {
     "id": 6931,
@@ -55260,7 +55260,7 @@
     "imageId": "co20x5",
     "steamId": "242760",
     "rating": 86,
-    "userRating": 70.28772874893593
+    "userRating": 70.28736091572921
   },
   {
     "id": 7505,
@@ -57370,7 +57370,7 @@
     "slug": "blades-of-steel",
     "name": "Blades of Steel",
     "imageId": "co7jfu",
-    "userRating": 81.73956679616097
+    "userRating": 79.00300623964229
   },
   {
     "id": 7789,
@@ -59677,7 +59677,7 @@
     "slug": "mickey-mousecapade",
     "name": "Mickey Mousecapade",
     "imageId": "co52in",
-    "userRating": 59.10094747588592
+    "userRating": 59.09487637436514
   },
   {
     "id": 8127,
@@ -60097,7 +60097,7 @@
     "imageId": "co3rkf",
     "steamId": "2022910",
     "gogId": "1182651552",
-    "userRating": 76.41855201206336
+    "userRating": 75.693278011375
   },
   {
     "id": 8190,
@@ -64642,7 +64642,7 @@
     "slug": "air-fortress",
     "name": "Air Fortress",
     "imageId": "co2pel",
-    "userRating": 60.03082728390265
+    "userRating": 59.98577766059437
   },
   {
     "id": 8792,
@@ -68047,7 +68047,7 @@
     "slug": "pirates-gold",
     "name": "Pirates! Gold",
     "imageId": "co4wp9",
-    "userRating": 89.64705649613876
+    "userRating": 89.29245872601501
   },
   {
     "id": 9233,
@@ -71211,7 +71211,7 @@
     "steamId": "653530",
     "gogId": "1108393852",
     "rating": 94.57142857142857,
-    "userRating": 89.55538053785824
+    "userRating": 89.81658984563332
   },
   {
     "id": 9645,
@@ -73404,7 +73404,7 @@
     "name": "Persona 5",
     "imageId": "co1r76",
     "rating": 93.57142857142857,
-    "userRating": 92.44638445518747
+    "userRating": 92.44518307261758
   },
   {
     "id": 9928,
@@ -76195,7 +76195,7 @@
     "epicSlug": "fallout-new-vegas--dead-money",
     "epicId": "ed80f363e6074857afbd5171d4c5a50e",
     "rating": 67,
-    "userRating": 71.29522503338579
+    "userRating": 71.29189517518572
   },
   {
     "id": 10305,
@@ -76206,7 +76206,7 @@
     "epicSlug": "fallout-new-vegas--honest-hearts",
     "epicId": "ed80f363e6074857afbd5171d4c5a50e",
     "rating": 68,
-    "userRating": 71.7165462732769
+    "userRating": 71.71222456078779
   },
   {
     "id": 10306,
@@ -82019,7 +82019,7 @@
     "epicSlug": "dishonored-2",
     "epicId": "cd3d6c2050604128a068b52d2151fe84",
     "rating": 85.85,
-    "userRating": 84.81194393452897
+    "userRating": 84.80999409682767
   },
   {
     "id": 11119,
@@ -82289,7 +82289,7 @@
     "name": "Horizon Zero Dawn",
     "imageId": "co2una",
     "rating": 88.84615384615384,
-    "userRating": 87.2659641482164
+    "userRating": 87.26658555909924
   },
   {
     "id": 11157,
@@ -82770,7 +82770,7 @@
     "imageId": "co24k0",
     "steamId": "552700",
     "rating": 75.66666666666667,
-    "userRating": 70.0721510027246
+    "userRating": 70.07876391909983
   },
   {
     "id": 11215,
@@ -83780,7 +83780,7 @@
     "imageId": "co1qlm",
     "steamId": "286460",
     "gogId": "1207665043",
-    "userRating": 75.09287600445101
+    "userRating": 75.0902363423411
   },
   {
     "id": 11352,
@@ -88763,7 +88763,7 @@
     "slug": "dragon-spirit",
     "name": "Dragon Spirit",
     "imageId": "co2g1j",
-    "userRating": 68.94103566714602
+    "userRating": 68.91083665171217
   },
   {
     "id": 12056,
@@ -89100,7 +89100,7 @@
     "slug": "sky-shark--1",
     "name": "Sky Shark",
     "imageId": "co6ovw",
-    "userRating": 51.0720966967105
+    "userRating": 51.00995706288931
   },
   {
     "id": 12107,
@@ -90573,7 +90573,7 @@
     "slug": "pole-position-ii",
     "name": "Pole Position II",
     "imageId": "co2xey",
-    "userRating": 73.84561203845381
+    "userRating": 60.27920298511943
   },
   {
     "id": 12338,
@@ -93884,7 +93884,7 @@
     "slug": "rolling-thunder",
     "name": "Rolling Thunder",
     "imageId": "co3o6u",
-    "userRating": 60.51901309830816
+    "userRating": 60.48519633192959
   },
   {
     "id": 12847,
@@ -94006,7 +94006,7 @@
     "name": "Time Soldiers",
     "imageId": "co2zpj",
     "rating": 58,
-    "userRating": 62.16216228776217
+    "userRating": 62.15105827146225
   },
   {
     "id": 12867,
@@ -95979,7 +95979,7 @@
     "steamId": "378648",
     "gogId": "1441620909",
     "rating": 92,
-    "userRating": 96.40430777573587
+    "userRating": 96.40330669625405
   },
   {
     "id": 13167,
@@ -96537,7 +96537,7 @@
     "slug": "karnov",
     "name": "Karnov",
     "imageId": "co3kcw",
-    "userRating": 62.17589878015217
+    "userRating": 62.29892031263014
   },
   {
     "id": 13235,
@@ -105082,7 +105082,7 @@
     "steamId": "367520",
     "gogId": "1308320804",
     "rating": 91.25,
-    "userRating": 91.79443513630585
+    "userRating": 91.79435044345225
   },
   {
     "id": 14594,
@@ -112464,7 +112464,7 @@
     "imageId": "co1j86",
     "steamId": "394360",
     "rating": 83.83333333333333,
-    "userRating": 80.52020337645254
+    "userRating": 80.51511941124613
   },
   {
     "id": 15895,
@@ -112690,7 +112690,7 @@
     "imageId": "co3gak",
     "steamId": "384690",
     "rating": 95,
-    "userRating": 71.6384075725472
+    "userRating": 71.40072201420887
   },
   {
     "id": 15930,
@@ -125322,7 +125322,7 @@
     "imageId": "co2i45",
     "steamId": "386940",
     "rating": 79.4,
-    "userRating": 77.18564664781246
+    "userRating": 77.18688037024488
   },
   {
     "id": 18159,
@@ -130475,7 +130475,7 @@
     "slug": "the-goonies-ii",
     "name": "The Goonies II",
     "imageId": "co7jur",
-    "userRating": 66.59170521036711
+    "userRating": 66.5344103298224
   },
   {
     "id": 18918,
@@ -134987,7 +134987,7 @@
     "epicSlug": "god-of-war",
     "epicId": "1e442fe9ba2f41e3b4a60204d692829f",
     "rating": 96.23076923076923,
-    "userRating": 91.86948419685098
+    "userRating": 91.86957175084419
   },
   {
     "id": 19561,
@@ -136503,7 +136503,7 @@
     "slug": "mr-nutz",
     "name": "Mr. Nutz",
     "imageId": "co39sy",
-    "userRating": 59.97512717361772
+    "userRating": 59.97020248742021
   },
   {
     "id": 19783,
@@ -142463,7 +142463,7 @@
     "name": "Final Fantasy V Advance",
     "imageId": "co2yc1",
     "rating": 80,
-    "userRating": 83.8888641621543
+    "userRating": 80.16561886847613
   },
   {
     "id": 20598,
@@ -142880,7 +142880,7 @@
     "name": "Final Fantasy VI Advance",
     "imageId": "co2yh2",
     "rating": 88.33333333333333,
-    "userRating": 82.70702220029163
+    "userRating": 82.83623402275539
   },
   {
     "id": 20656,
@@ -145559,7 +145559,7 @@
     "steamId": "223810",
     "gogId": "1422357672",
     "rating": 60,
-    "userRating": 70.98731889754418
+    "userRating": 70.89021252463115
   },
   {
     "id": 21033,
@@ -147042,7 +147042,7 @@
     "name": "R-Type Dimensions",
     "imageId": "co2h38",
     "rating": 76,
-    "userRating": 62.09149149000537
+    "userRating": 62.0504146635301
   },
   {
     "id": 21251,
@@ -149770,7 +149770,7 @@
     "name": "Rivals of Aether",
     "imageId": "co24oo",
     "steamId": "383980",
-    "userRating": 70.35791489902478
+    "userRating": 70.35735573403451
   },
   {
     "id": 21647,
@@ -165868,7 +165868,8 @@
     "slug": "r-type-final",
     "name": "R-Type Final",
     "imageId": "co7e27",
-    "rating": 80
+    "rating": 80,
+    "userRating": 74.8138984654446
   },
   {
     "id": 24110,
@@ -171047,7 +171048,7 @@
     "imageId": "co1wla",
     "steamId": "393080",
     "rating": 86.88888888888889,
-    "userRating": 78.32629396503111
+    "userRating": 78.32599161116318
   },
   {
     "id": 24921,
@@ -175998,7 +175999,7 @@
     "slug": "circus-charlie",
     "name": "Circus Charlie",
     "imageId": "co6o3d",
-    "userRating": 69.86355620868463
+    "userRating": 69.85072490349854
   },
   {
     "id": 25693,
@@ -181342,7 +181343,7 @@
     "slug": "empire-city-1931",
     "name": "Empire City: 1931",
     "imageId": "co6nwa",
-    "userRating": 53.8867728664514
+    "userRating": 50.36189524931486
   },
   {
     "id": 26544,
@@ -183463,7 +183464,7 @@
     "name": "Fire Emblem: Three Houses",
     "imageId": "co1n8t",
     "rating": 92.77777777777777,
-    "userRating": 85.53146903920893
+    "userRating": 85.53268781671292
   },
   {
     "id": 26846,
@@ -191660,7 +191661,7 @@
     "imageId": "co27xw",
     "steamId": "545270",
     "rating": 67,
-    "userRating": 75.57713184774836
+    "userRating": 75.65949259029877
   },
   {
     "id": 28082,
@@ -193724,7 +193725,7 @@
     "slug": "super-sprint",
     "name": "Super Sprint",
     "imageId": "co37az",
-    "userRating": 69.89023890518592
+    "userRating": 69.89074649394516
   },
   {
     "id": 28386,
@@ -196519,7 +196520,7 @@
     "slug": "rygar--1",
     "name": "Rygar",
     "imageId": "co3wof",
-    "userRating": 74.7548780318838
+    "userRating": 74.73488095443943
   },
   {
     "id": 28842,
@@ -216240,7 +216241,7 @@
     "epicSlug": "final-fantasy-xvi",
     "epicId": "91fdf8a25bef498984af2e46d106c664",
     "rating": 91.88888888888889,
-    "userRating": 82.63203893227168
+    "userRating": 82.63090433546404
   },
   {
     "id": 31553,
@@ -253194,7 +253195,7 @@
     "steamId": "1235140",
     "gogId": "1229228729",
     "rating": 86.0625,
-    "userRating": 84.35759818214022
+    "userRating": 84.35784259484211
   },
   {
     "id": 36551,
@@ -268982,7 +268983,7 @@
     "slug": "wonder-boy-monster-land",
     "name": "Wonder Boy: Monster Land",
     "imageId": "co52d4",
-    "userRating": 79.74400663648414
+    "userRating": 79.6799935650389
   },
   {
     "id": 39336,
@@ -271122,7 +271123,7 @@
     "slug": "legendary-wings",
     "name": "Legendary Wings",
     "imageId": "co4qvi",
-    "userRating": 50.70036830285416
+    "userRating": 50.60417784046116
   },
   {
     "id": 39706,
@@ -272790,7 +272791,7 @@
     "slug": "trojan",
     "name": "Trojan",
     "imageId": "co3xyq",
-    "userRating": 60.15228391254496
+    "userRating": 60.00582967756195
   },
   {
     "id": 39994,
@@ -279030,7 +279031,7 @@
     "slug": "psycho-soldier",
     "name": "Psycho Soldier",
     "imageId": "co7k30",
-    "userRating": 62.72309188520452
+    "userRating": 60.78430100891066
   },
   {
     "id": 41087,
@@ -283383,7 +283384,7 @@
     "slug": "uncharted-3-drakes-deception-remastered",
     "name": "Uncharted 3: Drake's Deception Remastered",
     "imageId": "co1tpr",
-    "userRating": 82.9484677351206
+    "userRating": 82.95273390487941
   },
   {
     "id": 41877,
@@ -310800,7 +310801,7 @@
     "slug": "heavy-barrel--1",
     "name": "Heavy Barrel",
     "imageId": "co2fd1",
-    "userRating": 69.21014494250227
+    "userRating": 69.27887803985831
   },
   {
     "id": 46777,
@@ -322709,7 +322710,7 @@
     "slug": "ninja-gaiden-shadow",
     "name": "Ninja Gaiden Shadow",
     "imageId": "co404u",
-    "userRating": 60.08060978168813
+    "userRating": 60.07961478789714
   },
   {
     "id": 48931,
@@ -324553,7 +324554,8 @@
   {
     "id": 49242,
     "slug": "backyard-sports-basketball-2007",
-    "name": "Backyard Sports: Basketball 2007"
+    "name": "Backyard Sports: Basketball 2007",
+    "imageId": "codzv2"
   },
   {
     "id": 49243,
@@ -325516,7 +325518,8 @@
   {
     "id": 49412,
     "slug": "flame-of-recca",
-    "name": "Flame of Recca"
+    "name": "Flame of Recca",
+    "imageId": "codzzf"
   },
   {
     "id": 49413,
@@ -325868,17 +325871,20 @@
   {
     "id": 49485,
     "slug": "bb-ball",
-    "name": "BB Ball"
+    "name": "BB Ball",
+    "imageId": "codzv8"
   },
   {
     "id": 49486,
     "slug": "battle-x-battle-kyoudai-uo-densetsu",
-    "name": "Battle x Battle: Kyoudai Uo Densetsu"
+    "name": "Battle x Battle: Kyoudai Uo Densetsu",
+    "imageId": "codzv4"
   },
   {
     "id": 49487,
     "slug": "bass-tsuri-shiyouze-tournament-wa-senryaku-da",
-    "name": "Bass Tsuri Shiyouze!: Tournament wa Senryaku da!"
+    "name": "Bass Tsuri Shiyouze!: Tournament wa Senryaku da!",
+    "imageId": "codzv3"
   },
   {
     "id": 49488,
@@ -325947,12 +325953,14 @@
   {
     "id": 49499,
     "slug": "gachasute-dino-device-red",
-    "name": "Gachasute! Dino Device - Red"
+    "name": "Gachasute! Dino Device - Red",
+    "imageId": "codzzg"
   },
   {
     "id": 49500,
     "slug": "gachasute-dino-device-blue",
-    "name": "Gachasute! Dino Device - Blue"
+    "name": "Gachasute! Dino Device - Blue",
+    "imageId": "codzzl"
   },
   {
     "id": 49501,
@@ -326081,7 +326089,8 @@
   {
     "id": 49523,
     "slug": "boukyaku-no-senritsu",
-    "name": "Boukyaku no Senritsu"
+    "name": "Boukyaku no Senritsu",
+    "imageId": "codzz3"
   },
   {
     "id": 49524,
@@ -326092,17 +326101,20 @@
   {
     "id": 49525,
     "slug": "bouken-yuuki-pluster-world-pluston-gp",
-    "name": "Bouken Yuuki Pluster World: Pluston GP"
+    "name": "Bouken Yuuki Pluster World: Pluston GP",
+    "imageId": "codzz0"
   },
   {
     "id": 49526,
     "slug": "bouken-yuuki-pluster-world-densetsu-no-pluster-gate-ex",
-    "name": "Bouken Yuuki Pluster World: Densetsu no Pluster Gate EX"
+    "name": "Bouken Yuuki Pluster World: Densetsu no Pluster Gate EX",
+    "imageId": "codzve"
   },
   {
     "id": 49527,
     "slug": "bouken-yuuki-pluster-world-densetsu-no-plust-gate",
-    "name": "Bouken Yuuki Pluster World: Densetsu no Plust Gate"
+    "name": "Bouken Yuuki Pluster World: Densetsu no Plust Gate",
+    "imageId": "codzva"
   },
   {
     "id": 49528,
@@ -326149,7 +326161,8 @@
   {
     "id": 49535,
     "slug": "beast-shooter-mezase-beast-king",
-    "name": "Beast Shooter: Mezase Beast King"
+    "name": "Beast Shooter: Mezase Beast King",
+    "imageId": "codzv9"
   },
   {
     "id": 49536,
@@ -326165,7 +326178,8 @@
   {
     "id": 49538,
     "slug": "diadroids-world-evil-teikoku-no-yabou",
-    "name": "DiaDroids World: Evil Teikoku no Yabou"
+    "name": "DiaDroids World: Evil Teikoku no Yabou",
+    "imageId": "codzz8"
   },
   {
     "id": 49539,
@@ -326205,17 +326219,20 @@
   {
     "id": 49545,
     "slug": "daisenryaku-for-game-boy-advance",
-    "name": "Daisenryaku for Game Boy Advance"
+    "name": "Daisenryaku for Game Boy Advance",
+    "imageId": "codzz7"
   },
   {
     "id": 49546,
     "slug": "dai-mahjong",
-    "name": "Dai-Mahjong"
+    "name": "Dai-Mahjong",
+    "imageId": "codzz6"
   },
   {
     "id": 49547,
     "slug": "cyber-drive-zoids-hatakedamono-no-senshi-hugh",
-    "name": "Cyber Drive Zoids: Hatakedamono no Senshi Hugh"
+    "name": "Cyber Drive Zoids: Hatakedamono no Senshi Hugh",
+    "imageId": "codzz5"
   },
   {
     "id": 49548,
@@ -326262,7 +326279,8 @@
   {
     "id": 49555,
     "slug": "combat-choro-q-advance-daisakusen",
-    "name": "Combat Choro Q: Advance Daisakusen"
+    "name": "Combat Choro Q: Advance Daisakusen",
+    "imageId": "codzz4"
   },
   {
     "id": 49556,
@@ -326297,7 +326315,8 @@
   {
     "id": 49562,
     "slug": "galaxy-angel-game-boy-advance-moridakusan-tenshi-no-full-course-okawari-jiyuu",
-    "name": "Galaxy Angel Game Boy Advance: Moridakusan Tenshi no Full Course Okawari Jiyuu"
+    "name": "Galaxy Angel Game Boy Advance: Moridakusan Tenshi no Full Course Okawari Jiyuu",
+    "imageId": "codzzn"
   },
   {
     "id": 49563,
@@ -326326,7 +326345,8 @@
   {
     "id": 49567,
     "slug": "gachinko-pro-yakyuu",
-    "name": "Gachinko Pro Yakyuu"
+    "name": "Gachinko Pro Yakyuu",
+    "imageId": "codzzm"
   },
   {
     "id": 49568,
@@ -326385,7 +326405,8 @@
   {
     "id": 49579,
     "slug": "fancy-pocket",
-    "name": "Fancy Pocket"
+    "name": "Fancy Pocket",
+    "imageId": "codzzd"
   },
   {
     "id": 49580,
@@ -326407,8 +326428,9 @@
   },
   {
     "id": 49583,
-    "slug": "duel-masters-2-kirifuda-shoubu-ver",
-    "name": "Duel Masters 2 - Kirifuda Shoubu Ver."
+    "slug": "duel-masters-2-kirifuda-shoubu-version",
+    "name": "Duel Masters 2 - Kirifuda Shoubu Ver.",
+    "imageId": "codzzb"
   },
   {
     "id": 49584,
@@ -326419,7 +326441,8 @@
   {
     "id": 49585,
     "slug": "donchan-puzzle-hanabi-de-dohn-advance",
-    "name": "Donchan Puzzle Hanabi de Dohn Advance"
+    "name": "Donchan Puzzle Hanabi de Dohn Advance",
+    "imageId": "codzz9"
   },
   {
     "id": 49586,
@@ -326552,7 +326575,8 @@
   {
     "id": 49608,
     "slug": "dream-management",
-    "name": "Dream Management"
+    "name": "Dream Management",
+    "imageId": "codzza"
   },
   {
     "id": 49609,
@@ -326563,12 +326587,14 @@
   {
     "id": 49610,
     "slug": "ganbare-dodge-fighters",
-    "name": "Ganbare! Dodge Fighters"
+    "name": "Ganbare! Dodge Fighters",
+    "imageId": "codzzt"
   },
   {
     "id": 49611,
     "slug": "gambler-densetsu-tetsuya-yomigaeru-densetsu",
-    "name": "Gambler Densetsu Tetsuya: Yomigaeru Densetsu"
+    "name": "Gambler Densetsu Tetsuya: Yomigaeru Densetsu",
+    "imageId": "codzzr"
   },
   {
     "id": 49612,
@@ -341456,7 +341482,7 @@
     "name": "Grand Theft Auto VI",
     "imageId": "co7gdk",
     "rating": 96.66666666666667,
-    "userRating": 95.18471336575715
+    "userRating": 95.1956520056662
   },
   {
     "id": 52190,
@@ -375514,7 +375540,7 @@
     "gogId": "1243209140",
     "epicSlug": "agent-a-a-puzzle-in-disguise-42fe5f",
     "rating": 75,
-    "userRating": 77.68252507643813
+    "userRating": 77.65537717339078
   },
   {
     "id": 58043,
@@ -449832,7 +449858,8 @@
   {
     "id": 71235,
     "slug": "super-silverbrothers",
-    "name": "Super Silverbrothers"
+    "name": "Super Silverbrothers",
+    "imageId": "codzvb"
   },
   {
     "id": 71236,
@@ -473500,7 +473527,7 @@
     "name": "Ghost of Tsushima",
     "imageId": "co2crj",
     "rating": 91.91666666666667,
-    "userRating": 88.24499198079826
+    "userRating": 88.24539504465909
   },
   {
     "id": 75236,
@@ -506604,7 +506631,7 @@
     "imageId": "co2uro",
     "steamId": "570940",
     "rating": 87,
-    "userRating": 86.94245795870835
+    "userRating": 86.94140446373564
   },
   {
     "id": 81086,
@@ -673805,7 +673832,7 @@
     "steamId": "1332010",
     "epicSlug": "stray-42d658",
     "rating": 85,
-    "userRating": 81.37733024414126
+    "userRating": 81.37609227607558
   },
   {
     "id": 110249,
@@ -681814,7 +681841,7 @@
     "epicSlug": "among-us",
     "epicId": "5fa322f021de4d338d61f6e1dae8b6e9",
     "rating": 81.75,
-    "userRating": 72.67127838853678
+    "userRating": 72.67094486015802
   },
   {
     "id": 111470,
@@ -685990,7 +686017,7 @@
     "imageId": "co7fij",
     "steamId": "928390",
     "rating": 81,
-    "userRating": 75.23588683277403
+    "userRating": 75.18837503975493
   },
   {
     "id": 112107,
@@ -690720,7 +690747,7 @@
     "name": "Horizon Forbidden West",
     "imageId": "co2gvu",
     "rating": 91.8,
-    "userRating": 85.40210480759558
+    "userRating": 85.4156171340488
   },
   {
     "id": 112875,
@@ -690731,7 +690758,7 @@
     "epicSlug": "god-of-war-ragnarok-3ca641",
     "epicId": "edaff839f0734d16bc89d2ddb1dc9339",
     "rating": 94.61538461538461,
-    "userRating": 90.77069497048169
+    "userRating": 90.76925465352898
   },
   {
     "id": 112876,
@@ -706458,7 +706485,7 @@
     "steamId": "1030300",
     "gogId": "1558393671",
     "rating": 89.5,
-    "userRating": 92.46827082951287
+    "userRating": 92.46648591216568
   },
   {
     "id": 115290,
@@ -731347,7 +731374,7 @@
     "imageId": "co4jni",
     "steamId": "1245620",
     "rating": 96.9,
-    "userRating": 93.43929833670651
+    "userRating": 93.4378299024482
   },
   {
     "id": 119134,
@@ -731587,7 +731614,7 @@
     "steamId": "1086940",
     "gogId": "1456460669",
     "rating": 94.5,
-    "userRating": 95.44139537016434
+    "userRating": 95.44162264324459
   },
   {
     "id": 119172,
@@ -765759,7 +765786,8 @@
     "id": 124501,
     "slug": "ys-i-complete",
     "name": "Ys I Complete",
-    "imageId": "co7k3j"
+    "imageId": "co7k3j",
+    "userRating": 76.71315949060036
   },
   {
     "id": 124502,
@@ -774956,7 +774984,7 @@
     "slug": "standoff-2",
     "name": "Standoff 2",
     "imageId": "co2reh",
-    "userRating": 73.72624095250332
+    "userRating": 74.6168105196084
   },
   {
     "id": 126056,
@@ -781564,7 +781592,7 @@
     "epicSlug": "marvels-spider-man-2",
     "epicId": "88a16a3422424c0db5a2166ea692b291",
     "rating": 82.33333333333333,
-    "userRating": 84.47448662076877
+    "userRating": 84.48508891044156
   },
   {
     "id": 127045,
@@ -801252,7 +801280,7 @@
     "name": "We Went Back",
     "imageId": "co2ozw",
     "steamId": "1218250",
-    "userRating": 59.24989610492963
+    "userRating": 59.25037181669633
   },
   {
     "id": 130186,
@@ -822482,7 +822510,7 @@
     "imageId": "co8h06",
     "steamId": "1818450",
     "epicSlug": "stalcraft-x-057c4a",
-    "userRating": 81.94248696174105
+    "userRating": 81.97621216138242
   },
   {
     "id": 133749,
@@ -823477,7 +823505,7 @@
     "slug": "metal-gear--1",
     "name": "Metal Gear",
     "imageId": "co3p0n",
-    "userRating": 67.53340333390062
+    "userRating": 68.88670650543474
   },
   {
     "id": 133918,
@@ -831001,7 +831029,7 @@
     "epicSlug": "it-takes-two",
     "epicId": "d787291f8e5241fcb5f1657360800d73",
     "rating": 90.26666666666667,
-    "userRating": 88.3113740153384
+    "userRating": 88.2472128228807
   },
   {
     "id": 135245,
@@ -840384,7 +840412,7 @@
     "epicSlug": "black-myth-wukong-87a72b",
     "epicId": "ca9ef1bcf2f54043baac351366aec677",
     "rating": 88,
-    "userRating": 88.53503626419379
+    "userRating": 88.53266201330217
   },
   {
     "id": 136880,
@@ -858842,7 +858870,7 @@
     "slug": "marvels-spider-man-miles-morales-launch-edition",
     "name": "Marvel's Spider-Man: Miles Morales - Launch Edition",
     "imageId": "co3ujf",
-    "userRating": 88.56744741000107
+    "userRating": 89.07940041855647
   },
   {
     "id": 139969,
@@ -867863,7 +867891,7 @@
     "epicSlug": "the-callisto-protocol",
     "epicId": "cc1afd157b8f408bb1a0591c67127808",
     "rating": 64.71428571428571,
-    "userRating": 69.26913969004373
+    "userRating": 69.30309425916546
   },
   {
     "id": 141539,
@@ -882535,7 +882563,7 @@
     "epicSlug": "final-fantasy-vii-remake-intergrade",
     "epicId": "acb92e2eb68e471fa91d9a3ee9788191",
     "rating": 91.6923076923077,
-    "userRating": 85.98417228265824
+    "userRating": 85.98312510224935
   },
   {
     "id": 144025,
@@ -943167,7 +943195,7 @@
     "epicSlug": "ghost-of-tsushima",
     "epicId": "0fe8c5bce08f4249915ba6e22a7a6d58",
     "rating": 91.0909090909091,
-    "userRating": 86.93353126591003
+    "userRating": 86.96156074451784
   },
   {
     "id": 153701,
@@ -970380,7 +970408,7 @@
     "epicSlug": "melatonin-f16dcb",
     "epicId": "07109b840b8446d089419a84742c9239",
     "rating": 80,
-    "userRating": 88.45642628896435
+    "userRating": 88.41084598359174
   },
   {
     "id": 157757,
@@ -1074618,6 +1074646,7 @@
     "id": 174169,
     "slug": "taimumari-sweet-legend",
     "name": "Taimumari: Sweet Legend",
+    "imageId": "codzzs",
     "steamId": "431340"
   },
   {
@@ -1137513,14 +1137542,14 @@
     "slug": "contra--1",
     "name": "Contra",
     "imageId": "co6ys0",
-    "userRating": 78.65546024840332
+    "userRating": 78.82650853803904
   },
   {
     "id": 186208,
     "slug": "contra--2",
     "name": "Contra",
     "imageId": "co4bek",
-    "userRating": 76.14989900078106
+    "userRating": 77.52600606428138
   },
   {
     "id": 186209,
@@ -1188431,7 +1188460,7 @@
     "slug": "bubble-bobble--3",
     "name": "Bubble Bobble",
     "imageId": "co4khx",
-    "userRating": 77.12040610332905
+    "userRating": 76.72205037090863
   },
   {
     "id": 194445,
@@ -1212264,7 +1212293,7 @@
     "slug": "leisure-suit-larry-1-in-the-land-of-the-lounge-lizards",
     "name": "Leisure Suit Larry 1: In the Land of the Lounge Lizards",
     "imageId": "co5xpx",
-    "userRating": 66.60303175662716
+    "userRating": 66.58877483792817
   },
   {
     "id": 198431,
@@ -1228131,7 +1228160,7 @@
     "epicSlug": "star-wars-jedi-survivor",
     "epicId": "1b9e3d534b7e4a44bb16ab5ea4b1de02",
     "rating": 85.14285714285714,
-    "userRating": 81.67905677059187
+    "userRating": 81.70355063523415
   },
   {
     "id": 201158,
@@ -1229034,7 +1229063,7 @@
     "slug": "double-dragon--6",
     "name": "Double Dragon",
     "imageId": "co4wxt",
-    "userRating": 65.72446961802217
+    "userRating": 65.56381887161484
   },
   {
     "id": 201320,
@@ -1255059,7 +1255088,7 @@
     "slug": "dragon-warrior-ii",
     "name": "Dragon Warrior II",
     "imageId": "co8003",
-    "userRating": 70.15931892102076
+    "userRating": 70.15019191768887
   },
   {
     "id": 205593,
@@ -1257798,7 +1257827,7 @@
     "slug": "ys-the-vanished-omens",
     "name": "Ys: The Vanished Omens",
     "imageId": "co7k3y",
-    "userRating": 76.41369755489765
+    "userRating": 76.3708723334086
   },
   {
     "id": 206130,
@@ -1278088,7 +1278117,8 @@
     "slug": "asleep-act-1",
     "name": "Asleep: Ato 1",
     "imageId": "co869o",
-    "steamId": "1583850"
+    "steamId": "1583850",
+    "userRating": 67.61904761904762
   },
   {
     "id": 209703,
@@ -1351803,7 +1351833,7 @@
     "slug": "super-mario-bros-3--2",
     "name": "Super Mario Bros. 3",
     "imageId": "co7qpe",
-    "userRating": 75.26727863831829
+    "userRating": 76.90797104804251
   },
   {
     "id": 222100,
@@ -1372360,7 +1372390,7 @@
     "imageId": "co5vd2",
     "epicSlug": "control-resonant-3568d3",
     "rating": 88.2,
-    "userRating": 85.16425412921802
+    "userRating": 85.16651602356164
   },
   {
     "id": 225584,
@@ -1449765,7 +1449795,7 @@
     "name": "Grand Theft Auto V",
     "imageId": "co9751",
     "epicSlug": "grand-theft-auto-v",
-    "userRating": 87.46763720030808
+    "userRating": 87.46581088283777
   },
   {
     "id": 239066,
@@ -1450406,7 +1450436,7 @@
     "slug": "dragon-quest-ii-akuryo-no-kamigami",
     "name": "Dragon Quest II",
     "imageId": "co7vcq",
-    "userRating": 70.14337575695696
+    "userRating": 70.20003917698332
   },
   {
     "id": 239187,
@@ -1512563,7 +1512593,7 @@
   },
   {
     "id": 249895,
-    "slug": "cavemen-the-rise-of-tribe",
+    "slug": "tribes-of-the-ridge--1",
     "name": "Cavemen: The Rise of Tribe",
     "imageId": "co6hwo",
     "steamId": "2413370"
@@ -1533923,7 +1533953,7 @@
   },
   {
     "id": 253603,
-    "slug": "staircase55",
+    "slug": "staircase55-a-scp-087-story",
     "name": "Staircase55",
     "imageId": "co6mpc",
     "steamId": "2430980"
@@ -1615986,7 +1616016,8 @@
     "id": 267540,
     "slug": "super-sprint--2",
     "name": "Super Sprint",
-    "imageId": "co73w0"
+    "imageId": "co73w0",
+    "userRating": 58.50695950570363
   },
   {
     "id": 267542,
@@ -1617896,7 +1617927,7 @@
   },
   {
     "id": 267850,
-    "slug": "heroes-of-the-ashenwatch",
+    "slug": "netherwyn--1",
     "name": "Heroes of the Ashenwatch",
     "imageId": "co7488",
     "steamId": "2558300"
@@ -1648389,7 +1648420,7 @@
     "slug": "arkanoid--1",
     "name": "Arkanoid",
     "imageId": "co7o2j",
-    "userRating": 88.07868567145636
+    "userRating": 87.87399961388522
   },
   {
     "id": 273037,
@@ -1648609,7 +1648640,8 @@
     "id": 273076,
     "slug": "athena--1",
     "name": "Athena",
-    "imageId": "co7adg"
+    "imageId": "co7adg",
+    "userRating": 48.38790931989925
   },
   {
     "id": 273077,
@@ -1676506,7 +1676538,7 @@
     "epicSlug": "cyberpunk-2077",
     "epicId": "0741a5496ea5492e8bba61e9087b32f7",
     "rating": 90,
-    "userRating": 94.32144079512534
+    "userRating": 94.32344532191513
   },
   {
     "id": 277808,
@@ -1678958,7 +1678990,8 @@
     "id": 278225,
     "slug": "valis--1",
     "name": "Valis",
-    "imageId": "co7f21"
+    "imageId": "co7f21",
+    "userRating": 69.85384908421365
   },
   {
     "id": 278226,
@@ -1714984,7 +1715017,7 @@
     "epicSlug": "until-dawn",
     "epicId": "8c51e0f4425b4d23ae08c0f14fb03f41",
     "rating": 78,
-    "userRating": 80.82331628120696
+    "userRating": 80.82300886488191
   },
   {
     "id": 284722,
@@ -1732381,7 +1732414,7 @@
     "slug": "trojan--3",
     "name": "Trojan",
     "imageId": "co7s8n",
-    "userRating": 59.907608715702
+    "userRating": 59.85820550281407
   },
   {
     "id": 287584,
@@ -1740130,7 +1740163,7 @@
     "slug": "legendary-wings--1",
     "name": "Legendary Wings",
     "imageId": "co7tqz",
-    "userRating": 60.45733407696598
+    "userRating": 54.15324548560274
   },
   {
     "id": 288844,
@@ -1747612,7 +1747645,8 @@
     "id": 290056,
     "slug": "ghostbusters--2",
     "name": "Ghostbusters",
-    "imageId": "co7uye"
+    "imageId": "co7uye",
+    "userRating": 32.23771983020012
   },
   {
     "id": 290057,
@@ -1800178,7 +1800212,7 @@
     "epicSlug": "kingdom-come-deliverance-2-664783",
     "epicId": "a7641d724f1242db95f8f72fc0fd8d81",
     "rating": 93,
-    "userRating": 93.3284860032176
+    "userRating": 93.32667644494563
   },
   {
     "id": 298527,
@@ -1814017,7 +1814051,7 @@
   },
   {
     "id": 301527,
-    "slug": "endeavor--3",
+    "slug": "endeavor-rite-of-passage",
     "name": "Endeavor",
     "imageId": "co99j3",
     "steamId": "1737110"
@@ -1828065,7 +1828099,7 @@
     "name": "Astro Bot",
     "imageId": "co8hl0",
     "rating": 94.14285714285714,
-    "userRating": 90.50637452187438
+    "userRating": 90.50634232848171
   },
   {
     "id": 303812,
@@ -1836179,7 +1836213,7 @@
     "epicSlug": "expedition-33-b3240d",
     "epicId": "330dace5ffc74156987f91d454ac544b",
     "rating": 87,
-    "userRating": 91.7985284620999
+    "userRating": 92.03744189574948
   },
   {
     "id": 305153,
@@ -1873131,7 +1873165,7 @@
   },
   {
     "id": 311606,
-    "slug": "archery-pro",
+    "slug": "archery-pro-with-james-jean-trickshots--1",
     "name": "Archery Pro",
     "imageId": "co8qve",
     "steamId": "2876030"
@@ -1906884,7 +1906918,7 @@
     "name": "Ghost of Yotei",
     "imageId": "co9coo",
     "rating": 90.33333333333333,
-    "userRating": 89.56793547936245
+    "userRating": 89.51785084848296
   },
   {
     "id": 317628,
@@ -1908837,7 +1908871,7 @@
     "gogId": "1525025499",
     "epicSlug": "bloodshed-849737",
     "epicId": "aff513871fb04679816a18a5252e835a",
-    "userRating": 63.55236720717662
+    "userRating": 60.24938892382272
   },
   {
     "id": 317983,
@@ -1937364,7 +1937398,7 @@
   },
   {
     "id": 323144,
-    "slug": "prda",
+    "slug": "darkest-darkness",
     "name": "P.R.D.A.",
     "imageId": "co92up",
     "steamId": "3099830"
@@ -1961265,7 +1961299,7 @@
     "imageId": "co98po",
     "steamId": "3405340",
     "rating": 88,
-    "userRating": 80.78893363094568
+    "userRating": 80.78112274167397
   },
   {
     "id": 327406,
@@ -1999597,7 +1999631,7 @@
     "imageId": "co9hz1",
     "epicSlug": "grand-theft-auto-v",
     "epicId": "25e088b16a154dfbbe74d2510bdef015",
-    "userRating": 85.12612878763574
+    "userRating": 85.47923200834569
   },
   {
     "id": 334255,
@@ -2202122,7 +2202156,7 @@
   },
   {
     "id": 369613,
-    "slug": "rite-of-the-dealer",
+    "slug": "paccarat--1",
     "name": "Rite of the Dealer",
     "imageId": "coajcy"
   },
@@ -2326809,7 +2326843,8 @@
     "slug": "stage-tour",
     "name": "Stage Tour",
     "imageId": "coboft",
-    "epicSlug": "stagetour-ac5b2f"
+    "epicSlug": "stagetour-ac5b2f",
+    "rating": 70
   },
   {
     "id": 393270,
@@ -2388884,7 +2388919,7 @@
     "slug": "the-legend-of-zelda-ocarina-of-time--1",
     "name": "The Legend of Zelda: Ocarina of Time",
     "imageId": "coc7pg",
-    "userRating": 99.25061911967708
+    "userRating": 98.0496648090412
   },
   {
     "id": 405461,
@@ -2473240,6 +2473275,12 @@
     "name": "Multiverse All Star Fighters!"
   },
   {
+    "id": 421948,
+    "slug": "tiny-world--2",
+    "name": "Tiny World",
+    "imageId": "cod2hw"
+  },
+  {
     "id": 421950,
     "slug": "sandweh",
     "name": "Sandweh",
@@ -2529116,7 +2529157,8 @@
   {
     "id": 432855,
     "slug": "mma-guess",
-    "name": "MMA Guess"
+    "name": "MMA Guess",
+    "imageId": "coe008"
   },
   {
     "id": 432856,
@@ -2539039,6 +2539081,12 @@
     "imageId": "codxug"
   },
   {
+    "id": 434828,
+    "slug": "recraie",
+    "name": "ReCraie",
+    "imageId": "codxuh"
+  },
+  {
     "id": 434829,
     "slug": "welldiver",
     "name": "WellDiver",
@@ -2539542,7 +2539590,8 @@
   {
     "id": 434939,
     "slug": "escape-simulator-museum-dlc",
-    "name": "Escape Simulator: Museum DLC"
+    "name": "Escape Simulator: Museum DLC",
+    "imageId": "codzyf"
   },
   {
     "id": 434940,
@@ -2545411,7 +2545460,8 @@
   {
     "id": 436067,
     "slug": "moonland-online",
-    "name": "Moonland Online"
+    "name": "Moonland Online",
+    "imageId": "codzvy"
   },
   {
     "id": 436068,
@@ -2545424,6 +2545474,12 @@
     "slug": "arcade-archives-2-radical-radial",
     "name": "Arcade Archives 2: Radical Radial",
     "imageId": "codz4q"
+  },
+  {
+    "id": 436070,
+    "slug": "bags-and-signs",
+    "name": "Bags and Signs",
+    "imageId": "codz4r"
   },
   {
     "id": 436072,
@@ -2545597,6 +2545653,18 @@
     "imageId": "codz6m"
   },
   {
+    "id": 436104,
+    "slug": "deadweek",
+    "name": "DeadWeek",
+    "imageId": "codz6n"
+  },
+  {
+    "id": 436105,
+    "slug": "public-skate",
+    "name": "Public Skate",
+    "imageId": "codz6o"
+  },
+  {
     "id": 436106,
     "slug": "handler",
     "name": "Handler",
@@ -2545624,6 +2545692,12 @@
     "id": 436110,
     "slug": "way-of-kunai",
     "name": "Way of Kunai"
+  },
+  {
+    "id": 436111,
+    "slug": "short-kings",
+    "name": "Short Kings",
+    "imageId": "codz6t"
   },
   {
     "id": 436112,
@@ -2546567,6 +2546641,11 @@
     "imageId": "codzhc"
   },
   {
+    "id": 436306,
+    "slug": "alterpoint",
+    "name": "Alterpoint"
+  },
+  {
     "id": 436307,
     "slug": "unlit-night",
     "name": "Unlit Night",
@@ -2546804,6 +2546883,12 @@
     "imageId": "codzj5"
   },
   {
+    "id": 436354,
+    "slug": "12-days-of-madvent",
+    "name": "12 Days of Madvent",
+    "imageId": "coe00e"
+  },
+  {
     "id": 436355,
     "slug": "rallyrun",
     "name": "RallyRun",
@@ -2546960,7 +2547045,8 @@
   {
     "id": 436390,
     "slug": "blackout-city",
-    "name": "Blackout City"
+    "name": "Blackout City",
+    "imageId": "codzuw"
   },
   {
     "id": 436391,
@@ -2547462,7 +2547548,8 @@
   {
     "id": 436496,
     "slug": "final-protective-line",
-    "name": "Final Protective Line"
+    "name": "Final Protective Line",
+    "imageId": "codzzy"
   },
   {
     "id": 436497,
@@ -2547532,7 +2547619,8 @@
   {
     "id": 436508,
     "slug": "tiny-farmie",
-    "name": "Tiny Farmie"
+    "name": "Tiny Farmie",
+    "imageId": "codzvs"
   },
   {
     "id": 436510,
@@ -2547810,7 +2547898,8 @@
   {
     "id": 436562,
     "slug": "halls-of-state",
-    "name": "Halls of State"
+    "name": "Halls of State",
+    "imageId": "coe001"
   },
   {
     "id": 436563,
@@ -2548084,5 +2548173,1814 @@
     "slug": "burnt-island",
     "name": "Burnt Island",
     "imageId": "codzuq"
+  },
+  {
+    "id": 436623,
+    "slug": "evi-alba",
+    "name": "Evi Alba",
+    "imageId": "codzuy"
+  },
+  {
+    "id": 436624,
+    "slug": "on-the-spot-hotpot",
+    "name": "On the Spot! Hotpot"
+  },
+  {
+    "id": 436625,
+    "slug": "world-outside",
+    "name": "World Outside"
+  },
+  {
+    "id": 436626,
+    "slug": "skye--4",
+    "name": "Skye"
+  },
+  {
+    "id": 436627,
+    "slug": "of-angels-and-demons",
+    "name": "Of Angels and Demons"
+  },
+  {
+    "id": 436628,
+    "slug": "boutalles",
+    "name": "Boutalles"
+  },
+  {
+    "id": 436629,
+    "slug": "cast-aside",
+    "name": "Cast Aside"
+  },
+  {
+    "id": 436630,
+    "slug": "taco-fortuna",
+    "name": "Taco Fortuna"
+  },
+  {
+    "id": 436631,
+    "slug": "public-backrooms",
+    "name": "Public Backrooms",
+    "imageId": "codzvc"
+  },
+  {
+    "id": 436632,
+    "slug": "lancers-cup",
+    "name": "Lancers Cup",
+    "imageId": "codzv7"
+  },
+  {
+    "id": 436633,
+    "slug": "have-you-seen-this-man",
+    "name": "Have You Seen This Man?",
+    "imageId": "codzvf"
+  },
+  {
+    "id": 436634,
+    "slug": "restoria-cozy-artifact-restoration",
+    "name": "Restoria: Cozy Artifact Restoration",
+    "imageId": "codzvm"
+  },
+  {
+    "id": 436636,
+    "slug": "dead-letters-in-december",
+    "name": "Dead Letters in December",
+    "imageId": "codzvz"
+  },
+  {
+    "id": 436638,
+    "slug": "battle-chess--5",
+    "name": "Battle Chess",
+    "imageId": "codzw2"
+  },
+  {
+    "id": 436640,
+    "slug": "battle-chess--6",
+    "name": "Battle Chess",
+    "imageId": "codzw3"
+  },
+  {
+    "id": 436641,
+    "slug": "traffic-check",
+    "name": "Traffic Check",
+    "imageId": "codzw5"
+  },
+  {
+    "id": 436642,
+    "slug": "wickshore",
+    "name": "Wickshore",
+    "imageId": "codzw4"
+  },
+  {
+    "id": 436643,
+    "slug": "the-throwing-pinecones-into-a-campfire-game",
+    "name": "The Throwing Pinecones Into a Campfire Game",
+    "imageId": "codzw6"
+  },
+  {
+    "id": 436644,
+    "slug": "almost-a-planet",
+    "name": "Almost a Planet",
+    "imageId": "codzw7"
+  },
+  {
+    "id": 436645,
+    "slug": "midnight-ritual",
+    "name": "Midnight Ritual"
+  },
+  {
+    "id": 436646,
+    "slug": "hitstrike",
+    "name": "HitStrike",
+    "imageId": "codzwf"
+  },
+  {
+    "id": 436647,
+    "slug": "fractured-psyche",
+    "name": "Fractured Psyche"
+  },
+  {
+    "id": 436648,
+    "slug": "kinstead",
+    "name": "Kinstead"
+  },
+  {
+    "id": 436649,
+    "slug": "maxithlon",
+    "name": "Maxithlon"
+  },
+  {
+    "id": 436650,
+    "slug": "the-lost-city-of-gold",
+    "name": "The Lost City of Gold",
+    "imageId": "codzwg"
+  },
+  {
+    "id": 436651,
+    "slug": "ho-ho-oh-no",
+    "name": "Ho Ho Oh No!",
+    "imageId": "codzwh"
+  },
+  {
+    "id": 436652,
+    "slug": "block-ace",
+    "name": "Block Ace"
+  },
+  {
+    "id": 436653,
+    "slug": "poo-tycoon-total-chaos",
+    "name": "Poo Tycoon: Total Chaos",
+    "imageId": "codzwl"
+  },
+  {
+    "id": 436654,
+    "slug": "unphased",
+    "name": "Unphased"
+  },
+  {
+    "id": 436655,
+    "slug": "the-backrooms-threshold",
+    "name": "The Backrooms: Threshold",
+    "imageId": "codzwo"
+  },
+  {
+    "id": 436656,
+    "slug": "neon-domes",
+    "name": "Neon Domes"
+  },
+  {
+    "id": 436657,
+    "slug": "tier-gamma-yuri-ship",
+    "name": "Tier Gamma Yuri Ship"
+  },
+  {
+    "id": 436659,
+    "slug": "prisma-road",
+    "name": "Prisma Road"
+  },
+  {
+    "id": 436660,
+    "slug": "dream-holiday",
+    "name": "Dream Holiday"
+  },
+  {
+    "id": 436661,
+    "slug": "chroma-escape",
+    "name": "Chroma Escape"
+  },
+  {
+    "id": 436662,
+    "slug": "before-dawn--1",
+    "name": "Before Dawn"
+  },
+  {
+    "id": 436663,
+    "slug": "potato-assassin",
+    "name": "Potato Assassin"
+  },
+  {
+    "id": 436664,
+    "slug": "bonerunner",
+    "name": "Bonerunner"
+  },
+  {
+    "id": 436665,
+    "slug": "seraphim-automata",
+    "name": "Seraphim Automata"
+  },
+  {
+    "id": 436666,
+    "slug": "stars-within",
+    "name": "Stars Within"
+  },
+  {
+    "id": 436667,
+    "slug": "please-come-inside",
+    "name": "Please, Come Inside",
+    "imageId": "codzwy"
+  },
+  {
+    "id": 436668,
+    "slug": "the-civilization-beneath",
+    "name": "The Civilization Beneath"
+  },
+  {
+    "id": 436669,
+    "slug": "isekai-guardians",
+    "name": "Isekai Guardians",
+    "imageId": "codzwz"
+  },
+  {
+    "id": 436670,
+    "slug": "hearthvale",
+    "name": "Hearthvale"
+  },
+  {
+    "id": 436671,
+    "slug": "rusty-pick",
+    "name": "Rusty Pick"
+  },
+  {
+    "id": 436672,
+    "slug": "finger-parkour",
+    "name": "Finger Parkour"
+  },
+  {
+    "id": 436673,
+    "slug": "knight-slide",
+    "name": "Knight Slide"
+  },
+  {
+    "id": 436674,
+    "slug": "live-again",
+    "name": "Live Again"
+  },
+  {
+    "id": 436675,
+    "slug": "park-it-all",
+    "name": "Park It All",
+    "imageId": "codzxd"
+  },
+  {
+    "id": 436676,
+    "slug": "scary-land-the-potion-goes-wrong",
+    "name": "Scary Land: The Potion Goes Wrong",
+    "imageId": "codzx5"
+  },
+  {
+    "id": 436677,
+    "slug": "chess-mayhem",
+    "name": "Chess Mayhem!",
+    "imageId": "codzx6"
+  },
+  {
+    "id": 436678,
+    "slug": "i-shall-seek-immortality",
+    "name": "I Shall Seek Immortality",
+    "imageId": "codzx8"
+  },
+  {
+    "id": 436679,
+    "slug": "megaslop",
+    "name": "Megaslop",
+    "imageId": "codzxc"
+  },
+  {
+    "id": 436681,
+    "slug": "1-billion-cows",
+    "name": "1 Billion Cows",
+    "imageId": "codzxe"
+  },
+  {
+    "id": 436682,
+    "slug": "jingle-belts",
+    "name": "Jingle Belts",
+    "imageId": "codzxf"
+  },
+  {
+    "id": 436683,
+    "slug": "counterpull",
+    "name": "Counterpull",
+    "imageId": "codzxg"
+  },
+  {
+    "id": 436684,
+    "slug": "sharks-and-turtles",
+    "name": "Sharks and Turtles",
+    "imageId": "codzxh"
+  },
+  {
+    "id": 436685,
+    "slug": "ring-of-bricks",
+    "name": "Ring of Bricks"
+  },
+  {
+    "id": 436686,
+    "slug": "newton-glitch",
+    "name": "Newton Glitch"
+  },
+  {
+    "id": 436687,
+    "slug": "beyond-the-star",
+    "name": "Beyond the Star"
+  },
+  {
+    "id": 436688,
+    "slug": "mom-stolen-in-space",
+    "name": "Mom Stolen in Space",
+    "imageId": "codzxi"
+  },
+  {
+    "id": 436689,
+    "slug": "hellbound-2-ghost-of-el-diablo",
+    "name": "Hellbound 2: Ghost of El Diablo"
+  },
+  {
+    "id": 436691,
+    "slug": "lighthusk",
+    "name": "Lighthusk"
+  },
+  {
+    "id": 436694,
+    "slug": "true-bad-happy-end",
+    "name": "True Bad Happy End",
+    "imageId": "codzxs"
+  },
+  {
+    "id": 436695,
+    "slug": "delvewright",
+    "name": "DelveWright"
+  },
+  {
+    "id": 436696,
+    "slug": "with-flowers-fringe-of-fondness",
+    "name": "With Flowers, Fringe of Fondness",
+    "imageId": "codzxt"
+  },
+  {
+    "id": 436697,
+    "slug": "supers",
+    "name": "Supers",
+    "imageId": "codzxu"
+  },
+  {
+    "id": 436698,
+    "slug": "duskcrown",
+    "name": "Duskcrown"
+  },
+  {
+    "id": 436699,
+    "slug": "give-me-back-my-goat",
+    "name": "Give Me Back My Goat!"
+  },
+  {
+    "id": 436700,
+    "slug": "bloomless",
+    "name": "Bloomless"
+  },
+  {
+    "id": 436701,
+    "slug": "monkey-island-2-lechucks-revenge-part-v-the-awakening",
+    "name": "Monkey Island 2: LeChuck's Revenge - Part V: The Awakening",
+    "imageId": "codzxv"
+  },
+  {
+    "id": 436702,
+    "slug": "cospeco-greedy-bullets",
+    "name": "COSPECO: Greedy Bullets",
+    "imageId": "codzxx"
+  },
+  {
+    "id": 436703,
+    "slug": "ducks-vs-geese-td",
+    "name": "Ducks vs Geese TD"
+  },
+  {
+    "id": 436704,
+    "slug": "pazuzus-dungeon",
+    "name": "Pazuzu's Dungeon"
+  },
+  {
+    "id": 436705,
+    "slug": "towers-of-the-bane",
+    "name": "Towers of the Bane"
+  },
+  {
+    "id": 436706,
+    "slug": "dive-up",
+    "name": "Dive Up"
+  },
+  {
+    "id": 436707,
+    "slug": "orcbreak-ridge",
+    "name": "Orcbreak Ridge"
+  },
+  {
+    "id": 436708,
+    "slug": "aura-ii-lust-of-the-gods",
+    "name": "Aura II: Lust of the Gods",
+    "imageId": "codzxz"
+  },
+  {
+    "id": 436709,
+    "slug": "slime-story-the-eternal-tower",
+    "name": "Slime Story: The Eternal Tower"
+  },
+  {
+    "id": 436710,
+    "slug": "rollnspot",
+    "name": "Roll'n'Spot",
+    "imageId": "codzy5"
+  },
+  {
+    "id": 436711,
+    "slug": "ashtory",
+    "name": "Ashtory"
+  },
+  {
+    "id": 436712,
+    "slug": "metera-gear",
+    "name": "Metera Gear",
+    "imageId": "codzy0"
+  },
+  {
+    "id": 436713,
+    "slug": "the-last-days-of-baltaseth",
+    "name": "The Last Days of Baltaseth"
+  },
+  {
+    "id": 436714,
+    "slug": "duskhold",
+    "name": "Duskhold"
+  },
+  {
+    "id": 436715,
+    "slug": "siegefolk",
+    "name": "Siegefolk"
+  },
+  {
+    "id": 436716,
+    "slug": "bar-the-door-a-yule-horror",
+    "name": "Bar the Door: A Yule Horror",
+    "imageId": "codzy7"
+  },
+  {
+    "id": 436717,
+    "slug": "jalsa-trivia",
+    "name": "Jalsa Trivia",
+    "imageId": "codzy2"
+  },
+  {
+    "id": 436718,
+    "slug": "loopy-larry-dx",
+    "name": "Loopy Larry DX"
+  },
+  {
+    "id": 436719,
+    "slug": "the-amazing-digital-circus-tribute-game",
+    "name": "The Amazing Digital Circus: Tribute Game",
+    "imageId": "codzy3"
+  },
+  {
+    "id": 436720,
+    "slug": "survivors-again",
+    "name": "Survivors Again?!",
+    "imageId": "codzy4"
+  },
+  {
+    "id": 436721,
+    "slug": "decimate-drive-2",
+    "name": "Decimate Drive 2",
+    "imageId": "codzy6"
+  },
+  {
+    "id": 436722,
+    "slug": "erosion-simulator",
+    "name": "Erosion Simulator"
+  },
+  {
+    "id": 436723,
+    "slug": "smash-slime",
+    "name": "Smash Slime",
+    "imageId": "codzyb"
+  },
+  {
+    "id": 436724,
+    "slug": "booster-buster",
+    "name": "Booster Buster",
+    "imageId": "codzyd"
+  },
+  {
+    "id": 436725,
+    "slug": "game-of-games-and-games",
+    "name": "Game of Games and Games",
+    "imageId": "codzye"
+  },
+  {
+    "id": 436726,
+    "slug": "operation-gang-bank",
+    "name": "Operation Gang Bank",
+    "imageId": "codzyk"
+  },
+  {
+    "id": 436727,
+    "slug": "chrono-trigger-lavos-awakening",
+    "name": "Chrono Trigger: Lavos' Awakening",
+    "imageId": "codzyl"
+  },
+  {
+    "id": 436728,
+    "slug": "pokemon-rhythm",
+    "name": "Pokémon Rhythm"
+  },
+  {
+    "id": 436730,
+    "slug": "cold-start",
+    "name": "Cold Start",
+    "imageId": "codzyr"
+  },
+  {
+    "id": 436731,
+    "slug": "rise-of-the-seraphyn",
+    "name": "Rise of the Seraphyn",
+    "imageId": "codzys"
+  },
+  {
+    "id": 436732,
+    "slug": "pokemon-aether-white-2",
+    "name": "Pokémon Aether White 2",
+    "imageId": "codzyt"
+  },
+  {
+    "id": 436733,
+    "slug": "one-million-pounds-of-snow",
+    "name": "One Million Pounds of Snow",
+    "imageId": "codzyu"
+  },
+  {
+    "id": 436734,
+    "slug": "surf-n-destroy",
+    "name": "Surf N Destroy",
+    "imageId": "codzyw"
+  },
+  {
+    "id": 436736,
+    "slug": "inconceivable-cubes",
+    "name": "Inconceivable Cubes",
+    "imageId": "codzyz"
+  },
+  {
+    "id": 436737,
+    "slug": "lan-rally",
+    "name": "LAN Rally",
+    "imageId": "codzz1"
+  },
+  {
+    "id": 436738,
+    "slug": "pelicook",
+    "name": "Pelicook"
+  },
+  {
+    "id": 436739,
+    "slug": "store-crew-simulator",
+    "name": "Store Crew Simulator",
+    "imageId": "codzzk"
+  },
+  {
+    "id": 436740,
+    "slug": "rainy-hours",
+    "name": "Rainy Hours",
+    "imageId": "codzze"
+  },
+  {
+    "id": 436741,
+    "slug": "isekaria",
+    "name": "Isekaria",
+    "imageId": "codzzh"
+  },
+  {
+    "id": 436742,
+    "slug": "idle-shopping-mall-tycoon",
+    "name": "Idle Shopping Mall: Tycoon"
+  },
+  {
+    "id": 436743,
+    "slug": "eldritch-mob",
+    "name": "Eldritch Mob",
+    "imageId": "codzzo"
+  },
+  {
+    "id": 436745,
+    "slug": "idle-super-mall",
+    "name": "Idle Super Mall"
+  },
+  {
+    "id": 436747,
+    "slug": "rubber-stamp-legend",
+    "name": "Rubber Stamp Legend",
+    "imageId": "codzzu"
+  },
+  {
+    "id": 436748,
+    "slug": "gnomeageddon",
+    "name": "Gnomeageddon",
+    "imageId": "codzzw"
+  },
+  {
+    "id": 436749,
+    "slug": "wiki-pick--1",
+    "name": "Wiki-Pick",
+    "imageId": "coe00i"
+  },
+  {
+    "id": 436750,
+    "slug": "opolution",
+    "name": "Opolution",
+    "imageId": "coe002"
+  },
+  {
+    "id": 436752,
+    "slug": "wicked-worlds-wicked-wyoming",
+    "name": "Wicked Worlds: Wicked Wyoming",
+    "imageId": "coe005"
+  },
+  {
+    "id": 436753,
+    "slug": "deposit-billionaire",
+    "name": "Deposit Billionaire",
+    "imageId": "coe006"
+  },
+  {
+    "id": 436754,
+    "slug": "farside--1",
+    "name": "Farside",
+    "imageId": "coe007"
+  },
+  {
+    "id": 436755,
+    "slug": "the-waking-ashes",
+    "name": "The Waking Ashes",
+    "imageId": "coe009"
+  },
+  {
+    "id": 436756,
+    "slug": "coaster-clash",
+    "name": "Coaster Clash"
+  },
+  {
+    "id": 436757,
+    "slug": "ghost-race",
+    "name": "Ghost Race"
+  },
+  {
+    "id": 436758,
+    "slug": "happy-live-show-up-encore",
+    "name": "Happy Live, Show Up: Encore!!",
+    "imageId": "coe00b"
+  },
+  {
+    "id": 436759,
+    "slug": "the-secret-of-turtle-island",
+    "name": "The Secret of Turtle Island",
+    "imageId": "coe00f"
+  },
+  {
+    "id": 436761,
+    "slug": "anemoia",
+    "name": "Anemoia",
+    "imageId": "coe00j"
+  },
+  {
+    "id": 436762,
+    "slug": "chosen--1",
+    "name": "Chosen",
+    "imageId": "coe00k"
+  },
+  {
+    "id": 436763,
+    "slug": "the-zdoom-community-map-project",
+    "name": "The ZDoom Community Map Project",
+    "imageId": "coe00l"
+  },
+  {
+    "id": 436766,
+    "slug": "burn-and-land",
+    "name": "Burn & Land",
+    "imageId": "coe00s"
+  },
+  {
+    "id": 436767,
+    "slug": "thousandfold",
+    "name": "Thousandfold",
+    "imageId": "coe00u"
+  },
+  {
+    "id": 436768,
+    "slug": "under-the-mountains-of-madness",
+    "name": "Under the Mountains of Madness",
+    "imageId": "coe00v"
+  },
+  {
+    "id": 436770,
+    "slug": "santa-claws--1",
+    "name": "Santa Claws",
+    "imageId": "coe00y"
+  },
+  {
+    "id": 436772,
+    "slug": "jayraid",
+    "name": "Jayraid",
+    "imageId": "coe00z"
+  },
+  {
+    "id": 436773,
+    "slug": "world-on-a-plate",
+    "name": "World on a Plate",
+    "imageId": "coe011"
+  },
+  {
+    "id": 436774,
+    "slug": "heroes-of-legend",
+    "name": "Heroes of Legend",
+    "imageId": "coe017"
+  },
+  {
+    "id": 436775,
+    "slug": "trakatra-asalto-al-boyberry",
+    "name": "Trakatrá: Asalto al Boyberry",
+    "imageId": "coe01z"
+  },
+  {
+    "id": 436776,
+    "slug": "legend-of-the-spirits-wachter",
+    "name": "Legend of the Spirits: Wächter",
+    "imageId": "coe01c"
+  },
+  {
+    "id": 436777,
+    "slug": "winky-feed-the-world",
+    "name": "Winky!: Feed the World",
+    "imageId": "coe01d"
+  },
+  {
+    "id": 436778,
+    "slug": "rogue-curling",
+    "name": "Rogue Curling",
+    "imageId": "coe01b"
+  },
+  {
+    "id": 436781,
+    "slug": "kontexto",
+    "name": "Kontexto",
+    "imageId": "coe01f"
+  },
+  {
+    "id": 436782,
+    "slug": "the-price-of-taking-risks",
+    "name": "The Price of Taking Risks",
+    "imageId": "coe01p"
+  },
+  {
+    "id": 436783,
+    "slug": "new-hope--1",
+    "name": "New Hope",
+    "imageId": "coe01q"
+  },
+  {
+    "id": 436784,
+    "slug": "pirate-jazz-kitties",
+    "name": "Pirate Jazz Kitties",
+    "imageId": "coe029"
+  },
+  {
+    "id": 436785,
+    "slug": "starbun-island",
+    "name": "Starbun Island",
+    "imageId": "coe02e"
+  },
+  {
+    "id": 436786,
+    "slug": "flightless--4",
+    "name": "Flightless",
+    "imageId": "coe02f"
+  },
+  {
+    "id": 436787,
+    "slug": "recoil-duel",
+    "name": "Recoil Duel",
+    "imageId": "coe02g"
+  },
+  {
+    "id": 436788,
+    "slug": "unconsumed",
+    "name": "Unconsumed",
+    "imageId": "coe02h"
+  },
+  {
+    "id": 436789,
+    "slug": "coastcoil",
+    "name": "Coastcoil",
+    "imageId": "coe02i"
+  },
+  {
+    "id": 436790,
+    "slug": "coglumi",
+    "name": "Coglumi",
+    "imageId": "coe02j"
+  },
+  {
+    "id": 436791,
+    "slug": "blue-angel-down",
+    "name": "Blue Angel Down",
+    "imageId": "coe02k"
+  },
+  {
+    "id": 436792,
+    "slug": "spotwhim",
+    "name": "Spotwhim",
+    "imageId": "coe02l"
+  },
+  {
+    "id": 436793,
+    "slug": "silkspoke",
+    "name": "Silkspoke",
+    "imageId": "coe02m"
+  },
+  {
+    "id": 436794,
+    "slug": "murklight",
+    "name": "Murklight",
+    "imageId": "coe02n"
+  },
+  {
+    "id": 436795,
+    "slug": "submain-coinpusher",
+    "name": "SubMain CoinPusher",
+    "imageId": "coe02o"
+  },
+  {
+    "id": 436796,
+    "slug": "lights-out--7",
+    "name": "Lights Out"
+  },
+  {
+    "id": 436797,
+    "slug": "pokemon-ceruleum",
+    "name": "Pokémon Ceruleum",
+    "imageId": "coe02u"
+  },
+  {
+    "id": 436798,
+    "slug": "pandemic--1",
+    "name": "Pandemic"
+  },
+  {
+    "id": 436800,
+    "slug": "siegekrillion",
+    "name": "SiegeKrillion"
+  },
+  {
+    "id": 436801,
+    "slug": "auto-killer-mecha",
+    "name": "Auto Killer Mecha",
+    "imageId": "coe02w"
+  },
+  {
+    "id": 436802,
+    "slug": "cribbage--3",
+    "name": "Cribbage",
+    "imageId": "coe02x"
+  },
+  {
+    "id": 436803,
+    "slug": "second-koi",
+    "name": "Second Koi",
+    "imageId": "coe02y"
+  },
+  {
+    "id": 436805,
+    "slug": "map-the-dungeon",
+    "name": "Map the Dungeon",
+    "imageId": "coe031"
+  },
+  {
+    "id": 436807,
+    "slug": "happy-ending-simulator",
+    "name": "Happy Ending Simulator",
+    "imageId": "coe037"
+  },
+  {
+    "id": 436808,
+    "slug": "train-sim-world-7-great-western-express-remastered-route-add-on",
+    "name": "Train Sim World 7: Great Western Express Remastered Route Add-On",
+    "imageId": "coe038",
+    "epicSlug": "train-sim-world-7--great-western-express-remastered"
+  },
+  {
+    "id": 436809,
+    "slug": "wickwise",
+    "name": "Wickwise",
+    "imageId": "coe039"
+  },
+  {
+    "id": 436810,
+    "slug": "train-sim-world-7-rapid-transit-route-add-on",
+    "name": "Train Sim World 7: Rapid Transit Route Add-On",
+    "imageId": "coe03a",
+    "epicSlug": "train-sim-world-7--rapid-transit"
+  },
+  {
+    "id": 436811,
+    "slug": "yacht--2",
+    "name": "Yacht",
+    "imageId": "coe03b"
+  },
+  {
+    "id": 436812,
+    "slug": "tollwick",
+    "name": "Tollwick",
+    "imageId": "coe03c"
+  },
+  {
+    "id": 436813,
+    "slug": "four-in-a-row--2",
+    "name": "Four in a Row",
+    "imageId": "coe03d"
+  },
+  {
+    "id": 436814,
+    "slug": "reversi--9",
+    "name": "Reversi",
+    "imageId": "coe03e"
+  },
+  {
+    "id": 436815,
+    "slug": "cairnreach",
+    "name": "Cairnreach",
+    "imageId": "coe03f"
+  },
+  {
+    "id": 436816,
+    "slug": "quillery",
+    "name": "Quillery",
+    "imageId": "coe03g"
+  },
+  {
+    "id": 436817,
+    "slug": "backgammon--16",
+    "name": "Backgammon",
+    "imageId": "coe03h"
+  },
+  {
+    "id": 436818,
+    "slug": "hearts--2",
+    "name": "Hearts",
+    "imageId": "coe03i"
+  },
+  {
+    "id": 436819,
+    "slug": "ludo--4",
+    "name": "Ludo",
+    "imageId": "coe03j"
+  },
+  {
+    "id": 436820,
+    "slug": "burrowmere",
+    "name": "Burrowmere",
+    "imageId": "coe03k"
+  },
+  {
+    "id": 436821,
+    "slug": "crazy-eights--1",
+    "name": "Crazy Eights",
+    "imageId": "coe03l"
+  },
+  {
+    "id": 436822,
+    "slug": "euchre--3",
+    "name": "Euchre",
+    "imageId": "coe03m"
+  },
+  {
+    "id": 436823,
+    "slug": "spades--6",
+    "name": "Spades",
+    "imageId": "coe03n"
+  },
+  {
+    "id": 436824,
+    "slug": "spireford",
+    "name": "Spireford",
+    "imageId": "coe03o"
+  },
+  {
+    "id": 436826,
+    "slug": "leafmarch",
+    "name": "Leafmarch",
+    "imageId": "coe03q"
+  },
+  {
+    "id": 436827,
+    "slug": "kilnworth",
+    "name": "Kilnworth",
+    "imageId": "coe03r"
+  },
+  {
+    "id": 436828,
+    "slug": "satchelford",
+    "name": "Satchelford",
+    "imageId": "coe03s"
+  },
+  {
+    "id": 436830,
+    "slug": "train-sim-world-7-west-somerset-railway-route-add-on",
+    "name": "Train Sim World 7: West Somerset Railway Route Add-On",
+    "imageId": "coe03u",
+    "epicSlug": "train-sim-world-7--west-somerset-railway"
+  },
+  {
+    "id": 436831,
+    "slug": "moonsway",
+    "name": "Moonsway",
+    "imageId": "coe03v"
+  },
+  {
+    "id": 436834,
+    "slug": "quaymoor",
+    "name": "Quaymoor",
+    "imageId": "coe03y"
+  },
+  {
+    "id": 436836,
+    "slug": "milehollow",
+    "name": "Milehollow",
+    "imageId": "coe040"
+  },
+  {
+    "id": 436838,
+    "slug": "brimwick",
+    "name": "Brimwick",
+    "imageId": "coe042"
+  },
+  {
+    "id": 436840,
+    "slug": "fabulary",
+    "name": "Fabulary",
+    "imageId": "coe044"
+  },
+  {
+    "id": 436841,
+    "slug": "mexican-train-dominoes",
+    "name": "Mexican Train Dominoes",
+    "imageId": "coe045"
+  },
+  {
+    "id": 436842,
+    "slug": "storm-the-camp",
+    "name": "Storm the Camp",
+    "imageId": "coe046"
+  },
+  {
+    "id": 436843,
+    "slug": "train-sim-world-7-ruhr-sieg-nord-hagen-finnentrop-route-add-on",
+    "name": "Train Sim World 7: Ruhr-Sieg Nord: Hagen - Finnentrop Route Add-On",
+    "imageId": "coe047",
+    "epicSlug": "train-sim-world-7--ruhr-sieg-nord-hagen-finnentrop"
+  },
+  {
+    "id": 436844,
+    "slug": "candlecrown",
+    "name": "Candlecrown",
+    "imageId": "coe048"
+  },
+  {
+    "id": 436845,
+    "slug": "emberwick",
+    "name": "Emberwick",
+    "imageId": "coe049"
+  },
+  {
+    "id": 436846,
+    "slug": "supersexual",
+    "name": "Supersexual",
+    "imageId": "coe04a"
+  },
+  {
+    "id": 436847,
+    "slug": "heathmere",
+    "name": "Heathmere",
+    "imageId": "coe04b"
+  },
+  {
+    "id": 436849,
+    "slug": "after-the-ash",
+    "name": "After the Ash",
+    "imageId": "coe04d"
+  },
+  {
+    "id": 436850,
+    "slug": "questhall",
+    "name": "Questhall",
+    "imageId": "coe04e"
+  },
+  {
+    "id": 436851,
+    "slug": "fernglass",
+    "name": "Fernglass",
+    "imageId": "coe04f"
+  },
+  {
+    "id": 436852,
+    "slug": "vale-wardens",
+    "name": "Vale Wardens",
+    "imageId": "coe04g"
+  },
+  {
+    "id": 436853,
+    "slug": "throneholm",
+    "name": "Throneholm",
+    "imageId": "coe04h"
+  },
+  {
+    "id": 436855,
+    "slug": "wyrmcellar",
+    "name": "Wyrmcellar",
+    "imageId": "coe04j"
+  },
+  {
+    "id": 436856,
+    "slug": "ambercroft",
+    "name": "Ambercroft",
+    "imageId": "coe04k"
+  },
+  {
+    "id": 436857,
+    "slug": "train-sim-world-7-long-island-rail-road-new-york-hicksville-route-add-on",
+    "name": "Train Sim World 7: Long Island Rail Road: New York - Hicksville Route Add-On",
+    "imageId": "coe04l",
+    "epicSlug": "train-sim-world-7--long-island-rail-road-new-york-hicksville"
+  },
+  {
+    "id": 436858,
+    "slug": "train-sim-world-7-northern-trans-pennine-manchester-leeds-route-add-on",
+    "name": "Train Sim World 7: Northern Trans-Pennine: Manchester - Leeds Route Add-On",
+    "imageId": "coe04r",
+    "epicSlug": "train-sim-world-7--northern-trans-pennine-manchester-leeds"
+  },
+  {
+    "id": 436859,
+    "slug": "remain-seated",
+    "name": "Remain Seated",
+    "imageId": "coe04m"
+  },
+  {
+    "id": 436860,
+    "slug": "train-sim-world-7-br-class-33-loco-add-on",
+    "name": "Train Sim World 7: BR Class 33 Loco Add-On",
+    "epicSlug": "train-sim-world-7--br-class-33"
+  },
+  {
+    "id": 436861,
+    "slug": "train-sim-world-7-main-spessart-bahn-aschaffenburg-gemunden-route-add-on",
+    "name": "Train Sim World 7: Main Spessart Bahn: Aschaffenburg - Gemünden Route Add-On",
+    "epicSlug": "train-sim-world-7--main-spessart-bahn-aschaffenburg-gemunden"
+  },
+  {
+    "id": 436863,
+    "slug": "train-sim-world-7-db-br-182-loco-add-on",
+    "name": "Train Sim World 7: DB BR 182 Loco Add-On",
+    "imageId": "coe04s",
+    "epicSlug": "train-sim-world-7--db-br-182"
+  },
+  {
+    "id": 436864,
+    "slug": "train-sim-world-7-db-br-155-loco-add-on",
+    "name": "Train Sim World 7: DB BR 155 Loco Add-On",
+    "imageId": "coe04q",
+    "epicSlug": "train-sim-world-7--db-br-155"
+  },
+  {
+    "id": 436865,
+    "slug": "train-sim-world-7-br-class-52-western-loco-add-on",
+    "name": "Train Sim World 7: BR Class 52 'Western' Loco Add-On",
+    "imageId": "coe04w",
+    "epicSlug": "train-sim-world-7--br-class-52-western"
+  },
+  {
+    "id": 436866,
+    "slug": "eternya-tactics",
+    "name": "Eternya Tactics"
+  },
+  {
+    "id": 436867,
+    "slug": "train-sim-world-7-br-heavy-freight-pack-loco-add-on",
+    "name": "Train Sim World 7: BR Heavy Freight Pack Loco Add-On",
+    "imageId": "coe04v",
+    "epicSlug": "train-sim-world-7--br-heavy-freight-pack"
+  },
+  {
+    "id": 436868,
+    "slug": "ruby-in-the-mire",
+    "name": "Ruby in the Mire"
+  },
+  {
+    "id": 436870,
+    "slug": "train-sim-world-7-tees-valley-line-darlington-saltburn-by-the-sea-route-add-on",
+    "name": "Train Sim World 7: Tees Valley Line: Darlington – Saltburn-by-the-Sea Route Add-On",
+    "epicSlug": "train-sim-world-7--tees-valley-line-darlington-saltburn-by-the-sea-route-add-on"
+  },
+  {
+    "id": 436871,
+    "slug": "train-sim-world-7-peninsula-corridor-san-francisco-san-jose-route-add-on",
+    "name": "Train Sim World 7: Peninsula Corridor: San Francisco - San Jose Route Add-On",
+    "imageId": "coe04y",
+    "epicSlug": "train-sim-world-7--peninsula-corridor-san-francisco-san-jose"
+  },
+  {
+    "id": 436872,
+    "slug": "tomb-of-the-devourer",
+    "name": "Tomb of the Devourer"
+  },
+  {
+    "id": 436873,
+    "slug": "train-sim-world-7-rhein-ruhr-osten-wuppertal-hagen-route-add-on",
+    "name": "Train Sim World 7: Rhein-Ruhr Osten: Wuppertal - Hagen Route Add-On",
+    "epicSlug": "train-sim-world-7--rhein-ruhr-osten-wuppertal-hagen"
+  },
+  {
+    "id": 436874,
+    "slug": "train-sim-world-7-br-class-31-loco-add-on",
+    "name": "Train Sim World 7: BR Class 31 Loco Add-On",
+    "imageId": "coe04x",
+    "epicSlug": "train-sim-world-7--br-class-31"
+  },
+  {
+    "id": 436875,
+    "slug": "dreadreel",
+    "name": "Dreadreel"
+  },
+  {
+    "id": 436876,
+    "slug": "psychosis-recon-b",
+    "name": "Psychosis Recon β",
+    "imageId": "coe04t"
+  },
+  {
+    "id": 436877,
+    "slug": "train-sim-world-7-east-coastway-remastered-brighton-eastbourne-and-seaford-route-add-on",
+    "name": "Train Sim World 7: East Coastway Remastered: Brighton - Eastbourne & Seaford Route Add-On",
+    "epicSlug": "train-sim-world-7--east-coastway-remastered-brighton-eastbourne-seaford"
+  },
+  {
+    "id": 436878,
+    "slug": "train-sim-world-7-peninsula-corridor-mp36ph-3c-express-loco-add-on",
+    "name": "Train Sim World 7: Peninsula Corridor: MP36PH-3C Express Loco Add-On",
+    "imageId": "coe04z",
+    "epicSlug": "train-sim-world-7--peninsula-corridor-mp36ph-3c-express-loco-add-on"
+  },
+  {
+    "id": 436879,
+    "slug": "train-sim-world-7-canadian-national-oakville-subdivision-hamilton-oakville-route-add-on",
+    "name": "Train Sim World 7: Canadian National Oakville Subdivision: Hamilton - Oakville Route Add-On",
+    "epicSlug": "train-sim-world-7--canadian-national-oakville-subdivision-hamilton-oakville"
+  },
+  {
+    "id": 436880,
+    "slug": "market-empire",
+    "name": "Market Empire"
+  },
+  {
+    "id": 436881,
+    "slug": "train-sim-world-7-peninsula-corridor-mp15dc-switcher-loco-add-on",
+    "name": "Train Sim World 7: Peninsula Corridor: MP15DC Switcher Loco Add-On",
+    "imageId": "coe056",
+    "epicSlug": "train-sim-world-7--peninsula-corridor-mp15dc-switcher-loco"
+  },
+  {
+    "id": 436882,
+    "slug": "train-sim-world-7-hauptstrecke-rhein-ruhr-duisburg-bochum-route-add-on",
+    "name": "Train Sim World 7: Hauptstrecke Rhein-Ruhr: Duisburg - Bochum Route Add-On",
+    "imageId": "coe052",
+    "epicSlug": "train-sim-world-7--hauptstrecke-rhein-ruhr-duisburg-bochum"
+  },
+  {
+    "id": 436883,
+    "slug": "train-sim-world-7-db-br-204-loco-add-on",
+    "name": "Train Sim World 7: DB BR 204 Loco Add-On",
+    "imageId": "coe055",
+    "epicSlug": "train-sim-world-7--db-br-204"
+  },
+  {
+    "id": 436884,
+    "slug": "carpet-cleaning",
+    "name": "Carpet Cleaning"
+  },
+  {
+    "id": 436885,
+    "slug": "train-sim-world-7-lirr-m3-emu-add-on",
+    "name": "Train Sim World 7: LIRR M3 EMU Add-On",
+    "imageId": "coe051",
+    "epicSlug": "train-sim-world-7--lirr-m3-emu"
+  },
+  {
+    "id": 436886,
+    "slug": "train-sim-world-7-br-class-20-chopper-loco-add-on",
+    "name": "Train Sim World 7: BR Class 20 'Chopper' Loco Add-On",
+    "epicSlug": "train-sim-world-7--class-20-chopper"
+  },
+  {
+    "id": 436887,
+    "slug": "train-sim-world-7-isle-of-wight-ryde-shanklin-route-add-on",
+    "name": "Train Sim World 7: Isle of Wight: Ryde - Shanklin Route Add-On",
+    "epicSlug": "train-sim-world-7--isle-of-wight-ryde-shanklin"
+  },
+  {
+    "id": 436888,
+    "slug": "train-sim-world-7-hauptstrecke-munchen-augsburg-route-add-on",
+    "name": "Train Sim World 7: Hauptstrecke Munchen - Augsburg Route Add-On"
+  },
+  {
+    "id": 436889,
+    "slug": "galseed-2",
+    "name": "Galseed 2"
+  },
+  {
+    "id": 436890,
+    "slug": "train-sim-world-7-db-br-363-loco-add-on",
+    "name": "Train Sim World 7: DB BR 363 Loco Add-On",
+    "imageId": "coe054",
+    "epicSlug": "train-sim-world-7--db-br-363"
+  },
+  {
+    "id": 436891,
+    "slug": "train-sim-world-7-southern-br-class-313-emu-add-on",
+    "name": "Train Sim World 7: Southern BR Class 313 EMU Add-On",
+    "imageId": "coe053",
+    "epicSlug": "train-sim-world-7--southern-br-class-313-emu"
+  },
+  {
+    "id": 436892,
+    "slug": "train-sim-world-7-csx-c40-8w-loco-add-on",
+    "name": "Train Sim World 7: CSX C40-8W Loco Add-On",
+    "imageId": "coe05e",
+    "epicSlug": "train-sim-world-7--csx-c40-8w"
+  },
+  {
+    "id": 436893,
+    "slug": "train-sim-world-7-lgv-mediterranee-marseille-avignon-route-add-on",
+    "name": "Train Sim World 7: LGV Mediterranee: Marseille - Avignon Route Add-On",
+    "imageId": "coe05b",
+    "epicSlug": "train-sim-world-7--lgv-mediterranee-marseille-avignon"
+  },
+  {
+    "id": 436894,
+    "slug": "train-sim-world-7-arosalinie-chur-arosa-route-add-on",
+    "name": "Train Sim World 7: Arosalinie: Chur - Arosa Route Add-On",
+    "epicSlug": "train-sim-world-7--arosalinie-chur-arosa"
+  },
+  {
+    "id": 436895,
+    "slug": "train-sim-world-7-cane-creek-thompson-potash-route-add-on",
+    "name": "Train Sim World 7: Cane Creek: Thompson - Potash Route Add-On",
+    "epicSlug": "train-sim-world-7--cane-creek-thompson-potash"
+  },
+  {
+    "id": 436896,
+    "slug": "train-sim-world-7-db-br-187-loco-add-on",
+    "name": "Train Sim World 7: DB BR 187 Loco Add-On",
+    "imageId": "coe059",
+    "epicSlug": "train-sim-world-7--db-br-187"
+  },
+  {
+    "id": 436897,
+    "slug": "train-sim-world-7-diesel-legends-of-the-great-western-add-on",
+    "name": "Train Sim World 7: Diesel Legends of the Great Western Add-On",
+    "imageId": "coe05d",
+    "epicSlug": "train-sim-world-7--diesel-legends-of-the-great-western"
+  },
+  {
+    "id": 436898,
+    "slug": "train-sim-world-7-clinchfield-railroad-elkhorn-dante-route-add-on",
+    "name": "Train Sim World 7: Clinchfield Railroad: Elkhorn - Dante Route Add-On",
+    "imageId": "coe05c",
+    "epicSlug": "train-sim-world-7--clinchfield-railroad-elkhorn-dante"
+  },
+  {
+    "id": 436899,
+    "slug": "train-sim-world-7-db-br-101-loco-add-on",
+    "name": "Train Sim World 7: DB BR 101 Loco Add-On",
+    "imageId": "coe058",
+    "epicSlug": "train-sim-world-7--db-br-101-loco-add-on"
+  },
+  {
+    "id": 436900,
+    "slug": "contact-wound",
+    "name": "Contact Wound",
+    "imageId": "coe057"
+  },
+  {
+    "id": 436901,
+    "slug": "train-sim-world-7-hauptstrecke-hamburg-lubeck-route-add-on",
+    "name": "Train Sim World 7: Hauptstrecke Hamburg - Lübeck Route Add-On",
+    "epicSlug": "train-sim-world-7--hauptstrecke-hamburg-lubeck"
+  },
+  {
+    "id": 436902,
+    "slug": "train-sim-world-7-cathcart-circle-line-glasgow-neilston-and-newton-add-on",
+    "name": "Train Sim World 7: Cathcart Circle Line: Glasgow - Neilston & Newton Add-On",
+    "imageId": "coe05a",
+    "epicSlug": "train-sim-world-7--cathcart-circle-line-glasgow-neilston-newton-add-on"
+  },
+  {
+    "id": 436903,
+    "slug": "train-sim-world-7-london-underground-1938-stock-emu-add-on",
+    "name": "Train Sim World 7: London Underground 1938 Stock EMU Add-On",
+    "imageId": "coe05i",
+    "epicSlug": "train-sim-world-7--london-underground-1938-stock"
+  },
+  {
+    "id": 436904,
+    "slug": "train-sim-world-7-brighton-main-line-london-victoria-brighton-route-add-on",
+    "name": "Train Sim World 7: Brighton Main Line: London Victoria - Brighton Route Add-On",
+    "epicSlug": "train-sim-world-7--brighton-main-line-london-victoria-brighton"
+  },
+  {
+    "id": 436905,
+    "slug": "train-sim-world-7-horseshoe-curve-altoona-johnstown-and-south-fork-route-add-on",
+    "name": "Train Sim World 7: Horseshoe Curve: Altoona - Johnstown & South Fork Route Add-On",
+    "epicSlug": "train-sim-world-7--horseshoe-curve-altoona-johnstown-south-fork"
+  },
+  {
+    "id": 436906,
+    "slug": "train-sim-world-7-west-cornwall-local-penzance-st-austell-and-st-ives-route-add-on",
+    "name": "Train Sim World 7: West Cornwall Local: Penzance - St Austell & St Ives Route Add-On",
+    "epicSlug": "train-sim-world-7--west-cornwall-local-penzance-st-austell-st-ives-04"
+  },
+  {
+    "id": 436907,
+    "slug": "train-sim-world-7-sherman-hill-cheyenne-laramie-route-add-on",
+    "name": "Train Sim World 7: Sherman Hill: Cheyenne - Laramie Route Add-On",
+    "epicSlug": "train-sim-world-7--sherman-hill-cheyenne-laramie"
+  },
+  {
+    "id": 436908,
+    "slug": "train-sim-world-7-db-g6-diesel-shunter-add-on",
+    "name": "Train Sim World 7: DB G6 Diesel Shunter Add-On",
+    "epicSlug": "train-sim-world-7--db-g6-diesel-shunter"
+  },
+  {
+    "id": 436909,
+    "slug": "train-sim-world-7-rhb-anniversary-collection-add-on",
+    "name": "Train Sim World 7: RhB Anniversary Collection Add-On",
+    "imageId": "coe05g",
+    "epicSlug": "train-sim-world-7--rhb-anniversary-collection"
+  },
+  {
+    "id": 436910,
+    "slug": "train-sim-world-7-tharandter-rampe-dresden-chemnitz-route-add-on",
+    "name": "Train Sim World 7: Tharandter Rampe: Dresden - Chemnitz Route Add-On",
+    "imageId": "coe05j",
+    "epicSlug": "train-sim-world-7--tharandter-rampe-dresden-chemnitz"
+  },
+  {
+    "id": 436911,
+    "slug": "train-sim-world-7-s-bahn-zentralschweiz-luzern-sursee-route-add-on",
+    "name": "Train Sim World 7: S-Bahn Zentralschweiz: Luzern - Sursee Route Add-On",
+    "imageId": "coe05h",
+    "epicSlug": "train-sim-world-7--s-bahn-zentralschweiz-luzern-sursee"
+  },
+  {
+    "id": 436912,
+    "slug": "train-sim-world-7-harlem-line-grand-central-terminal-north-white-plains-route-add-on",
+    "name": "Train Sim World 7: Harlem Line: Grand Central Terminal - North White Plains Route Add-On",
+    "epicSlug": "train-sim-world-7--grand-central-terminal-north-white-plains"
+  },
+  {
+    "id": 436913,
+    "slug": "train-sim-world-7-schnellfahrstrecke-kassel-wurzburg-route-add-on",
+    "name": "Train Sim World 7: Schnellfahrstrecke Kassel - Würzburg Route Add-On",
+    "epicSlug": "train-sim-world-7--schnellfahrstrecke-kassel-wurzburg"
+  },
+  {
+    "id": 436914,
+    "slug": "train-sim-world-7-cajon-pass-barstow-san-bernardino-route-add-on",
+    "name": "Train Sim World 7: Cajon Pass: Barstow - San Bernardino Route Add-On",
+    "epicSlug": "train-sim-world-7--cajon-pass-barstow-san-bernardino"
+  },
+  {
+    "id": 436916,
+    "slug": "train-sim-world-7-spirit-of-steam-liverpool-lime-street-crewe-route-add-on",
+    "name": "Train Sim World 7: Spirit of Steam: Liverpool Lime Street - Crewe Route Add-On",
+    "imageId": "coe05l",
+    "epicSlug": "train-sim-world-7--spirit-of-steam-liverpool-lime-street-crewe"
+  },
+  {
+    "id": 436917,
+    "slug": "train-sim-world-7-niddertalbahn-bad-vilbel-stockheim-route-add-on",
+    "name": "Train Sim World 7: Niddertalbahn: Bad Vilbel - Stockheim Route Add-On",
+    "epicSlug": "train-sim-world-7--niddertalbahn-bad-vilbel-stockheim-route-add-on"
+  },
+  {
+    "id": 436918,
+    "slug": "train-sim-world-7-schnellfahrstrecke-koln-aachen-remastered-route-add-on",
+    "name": "Train Sim World 7: Schnellfahrstrecke Köln - Aachen Remastered Route Add-On",
+    "epicSlug": "train-sim-world-7--schnellfahrstrecke-koln-aachen-remastered"
+  },
+  {
+    "id": 436919,
+    "slug": "train-sim-world-7-bakerloo-line-route-add-on",
+    "name": "Train Sim World 7: Bakerloo Line Route Add-On",
+    "epicSlug": "train-sim-world-7--bakerloo-line"
+  },
+  {
+    "id": 436920,
+    "slug": "train-sim-world-7-sand-patch-grade-route-add-on",
+    "name": "Train Sim World 7: Sand Patch Grade Route Add-On",
+    "imageId": "coe05o",
+    "epicSlug": "train-sim-world-7--sand-patch-grade"
+  },
+  {
+    "id": 436921,
+    "slug": "train-sim-world-7-union-pacific-heritage-livery-collection",
+    "name": "Train Sim World 7: Union Pacific Heritage Livery Collection",
+    "imageId": "coe05p",
+    "epicSlug": "train-sim-world-7--union-pacific-heritage-livery-collection"
+  },
+  {
+    "id": 436922,
+    "slug": "train-sim-world-7-island-line-2022-br-class-484-emu-add-on",
+    "name": "Train Sim World 7: Island Line 2022: BR Class 484 EMU Add-On",
+    "epicSlug": "train-sim-world-7--island-line-2022-br-class-484-emu"
+  },
+  {
+    "id": 436923,
+    "slug": "train-sim-world-7-rail-head-treatment-train-add-on",
+    "name": "Train Sim World 7: Rail Head Treatment Train Add-On",
+    "imageId": "coe05n",
+    "epicSlug": "train-sim-world-7--rail-head-treatment-train"
+  },
+  {
+    "id": 436924,
+    "slug": "train-sim-world-7-santa-fe-f7-loco-add-on",
+    "name": "Train Sim World 7: Santa Fe F7 Loco Add-On",
+    "imageId": "coe05q",
+    "epicSlug": "train-sim-world-7--santa-fe-f7"
+  },
+  {
+    "id": 436926,
+    "slug": "train-sim-world-7-dispolok-br-182-add-on",
+    "name": "Train Sim World 7: Dispolok BR 182 Add-On",
+    "imageId": "coe05r",
+    "epicSlug": "train-sim-world-7--dispolok-br-182"
+  },
+  {
+    "id": 436927,
+    "slug": "train-sim-world-7-birmingham-cross-city-line-lichfield-bromsgrove-and-redditch-route-add-on",
+    "name": "Train Sim World 7: Birmingham Cross-City Line: Lichfield - Bromsgrove & Redditch Route Add-On"
+  },
+  {
+    "id": 436928,
+    "slug": "train-sim-world-7-bahnstrecke-bremen-oldenburg-route-add-on",
+    "name": "Train Sim World 7: Bahnstrecke Bremen - Oldenburg Route Add-On",
+    "imageId": "coe05t",
+    "epicSlug": "train-sim-world-7--bahnstrecke-bremen-oldenburg"
+  },
+  {
+    "id": 436929,
+    "slug": "train-sim-world-7-new-journeys-silver-1972-stock-add-on",
+    "name": "Train Sim World 7: New Journeys - Silver 1972 Stock Add-On",
+    "imageId": "coe05u",
+    "epicSlug": "train-sim-world-7--new-journeys-silver-1972-stock"
+  },
+  {
+    "id": 436930,
+    "slug": "train-sim-world-7-new-journeys-csx-sd40-add-on",
+    "name": "Train Sim World 7: New Journeys - CSX SD40 Add-On",
+    "imageId": "coe05v",
+    "epicSlug": "train-sim-world-7--new-journeys-csx-sd40"
+  },
+  {
+    "id": 436931,
+    "slug": "train-sim-world-7-new-journeys-s-bahn-koln-br-423-add-on",
+    "name": "Train Sim World 7: New Journeys - S-Bahn Köln BR 423 Add-On",
+    "imageId": "coe05s",
+    "epicSlug": "train-sim-world-7--new-journeys-s-bahn-koln-br-423"
+  },
+  {
+    "id": 436932,
+    "slug": "train-sim-world-7-scotrail-express-edinburgh-glasgow-route-add-on",
+    "name": "Train Sim World 7: ScotRail Express: Edinburgh - Glasgow Route Add-On",
+    "epicSlug": "train-sim-world-7--scotrail-express-edinburgh-glasgow"
+  },
+  {
+    "id": 436933,
+    "slug": "train-sim-world-7-west-cornwall-steam-railtour-add-on",
+    "name": "Train Sim World 7: West Cornwall Steam Railtour Add-On",
+    "epicSlug": "train-sim-world-7--west-cornwall-steam-railtour"
+  },
+  {
+    "id": 436934,
+    "slug": "train-sim-world-7-amtraks-acela",
+    "name": "Train Sim World 7: Amtrak's Acela",
+    "epicSlug": "train-sim-world-7--amtraks-acela"
+  },
+  {
+    "id": 436935,
+    "slug": "train-sim-world-7-thameslink-br-class-700-slash-0-emu-add-on",
+    "name": "Train Sim World 7: Thameslink BR Class 700/0 EMU Add-On",
+    "epicSlug": "train-sim-world-7--thameslink-br-class-7000-emu"
+  },
+  {
+    "id": 436936,
+    "slug": "train-sim-world-7-northeast-corridor-new-york-trenton",
+    "name": "Train Sim World 7: Northeast Corridor: New York - Trenton",
+    "imageId": "coe061"
+  },
+  {
+    "id": 436937,
+    "slug": "train-sim-world-7-peak-forest-railway-ambergate-chinley-and-buxton-route-add-on",
+    "name": "Train Sim World 7: Peak Forest Railway: Ambergate - Chinley & Buxton Route Add-On",
+    "epicSlug": "train-sim-world-7--peak-forest-railway-ambergate-chinley-buxton"
+  },
+  {
+    "id": 436938,
+    "slug": "train-sim-world-7-blackpool-branches-preston-blackpool-and-ormskirk-route-add-on",
+    "name": "Train Sim World 7: Blackpool Branches: Preston - Blackpool & Ormskirk Route Add-On",
+    "epicSlug": "train-sim-world-7--blackpool-branches-preston-blackpool-ormskirk-route"
+  },
+  {
+    "id": 436939,
+    "slug": "train-sim-world-7-linke-rheinstrecke-mainz-koblenz-route-add-on",
+    "name": "Train Sim World 7: Linke Rheinstrecke: Mainz - Koblenz Route Add-On",
+    "epicSlug": "train-sim-world-7--linke-rheinstrecke-mainz-koblenz"
+  },
+  {
+    "id": 436940,
+    "slug": "train-sim-world-7-midland-main-line-leicester-derby-and-nottingham-route-add-on",
+    "name": "Train Sim World 7: Midland Main Line: Leicester - Derby & Nottingham Route Add-On",
+    "epicSlug": "train-sim-world-7--midland-main-line-leicester-derby-nottingham"
+  },
+  {
+    "id": 436941,
+    "slug": "train-sim-world-7-bnsf-sd70ace-add-on",
+    "name": "Train Sim World 7: BNSF SD70ACe Add-On",
+    "imageId": "coe062",
+    "epicSlug": "train-sim-world-7--bnsf-sd70ace"
+  },
+  {
+    "id": 436942,
+    "slug": "train-sim-world-7-rail-operations-group-br-class-37-slash-7-add-on",
+    "name": "Train Sim World 7: Rail Operations Group BR Class 37/7 Add-On",
+    "imageId": "coe05z",
+    "epicSlug": "train-sim-world-7--rail-operations-group-br-class-377"
+  },
+  {
+    "id": 436943,
+    "slug": "train-sim-world-7-db-br-403-ice-3-railbow-add-on",
+    "name": "Train Sim World 7: DB BR 403 ICE 3 Railbow Add-On",
+    "imageId": "coe060",
+    "epicSlug": "train-sim-world-7--db-br-403-ice-3-railbow"
+  },
+  {
+    "id": 436944,
+    "slug": "train-sim-world-7-railpool-br-193-vectron-loco-add-on",
+    "name": "Train Sim World 7: Railpool BR 193 Vectron Loco Add-On",
+    "epicSlug": "train-sim-world-7--railpool-br-193-vectron"
+  },
+  {
+    "id": 436945,
+    "slug": "train-sim-world-7-glossop-line-manchester-hadfield-and-glossop-route-add-on",
+    "name": "Train Sim World 7: Glossop Line: Manchester - Hadfield & Glossop Route Add-On",
+    "epicSlug": "train-sim-world-7--glossop-line-manchester-hadfield-glossop"
+  },
+  {
+    "id": 436946,
+    "slug": "dragons-treasure-tidy-up",
+    "name": "Dragon's Treasure Tidy Up"
+  },
+  {
+    "id": 436947,
+    "slug": "train-sim-world-7-lner-class-a3-60103-flying-scotsman-steam-loco-add-on",
+    "name": "Train Sim World 7: LNER Class A3 60103 Flying Scotsman Steam Loco Add-On",
+    "epicSlug": "train-sim-world-7--lner-class-a3-60103-flying-scotsman-steam-loco"
+  },
+  {
+    "id": 436948,
+    "slug": "train-sim-world-7-antelope-valley-line-los-angeles-lancaster-route-add-on",
+    "name": "Train Sim World 7: Antelope Valley Line: Los Angeles - Lancaster Route Add-On",
+    "imageId": "coe063",
+    "epicSlug": "train-sim-world-7--metrolink-antelope-valley-line-los-angeles-lancaster"
+  },
+  {
+    "id": 436949,
+    "slug": "train-sim-world-7-east-coast-main-line-peterborough-doncaster-route-add-on",
+    "name": "Train Sim World 7: East Coast Main Line: Peterborough - Doncaster Route Add-On",
+    "epicSlug": "train-sim-world-7--east-coast-main-line-peterborough-doncaster"
+  },
+  {
+    "id": 436950,
+    "slug": "train-sim-world-7-s-bahn-vorarlberg-lindau-bludenz-route-add-on",
+    "name": "Train Sim World 7: S-Bahn Vorarlberg: Lindau - Bludenz Route Add-On",
+    "epicSlug": "train-sim-world-7--s-bahn-vorarlberg-lindau-bludenz"
+  },
+  {
+    "id": 436951,
+    "slug": "train-sim-world-7-norfolk-southern-heritage-livery-collection-add-on",
+    "name": "Train Sim World 7: Norfolk Southern Heritage Livery Collection Add-On",
+    "imageId": "coe064",
+    "epicSlug": "train-sim-world-7--norfolk-southern-heritage-livery-collection"
+  },
+  {
+    "id": 436952,
+    "slug": "feral-pit",
+    "name": "Feral Pit",
+    "imageId": "coe05x"
+  },
+  {
+    "id": 436953,
+    "slug": "train-sim-world-7-maintalbahn-aschaffenburg-miltenberg-route-add-on",
+    "name": "Train Sim World 7: Maintalbahn: Aschaffenburg - Miltenberg Route Add-On",
+    "epicSlug": "train-sim-world-7--maintalbahn-aschaffenburg-miltenberg-route-add-on"
+  },
+  {
+    "id": 436954,
+    "slug": "mcwalk",
+    "name": "McWalk"
+  },
+  {
+    "id": 436955,
+    "slug": "train-sim-world-7-rhb-arosa-aggregates-pack",
+    "name": "Train Sim World 7: RhB Arosa Aggregates Pack",
+    "imageId": "coe066",
+    "epicSlug": "train-sim-world-7--rhb-arosa-aggregates-pack"
+  },
+  {
+    "id": 436956,
+    "slug": "train-sim-world-7-cargo-line-vol-1-petroleum",
+    "name": "Train Sim World 7: Cargo Line Vol. 1 - Petroleum",
+    "imageId": "coe065",
+    "epicSlug": "train-sim-world-7--cargo-line-vol-1-petroleum"
+  },
+  {
+    "id": 436957,
+    "slug": "train-sim-world-7-centro-regional-railways-br-class-323-add-on",
+    "name": "Train Sim World 7: Centro Regional Railways BR Class 323 Add-On",
+    "imageId": "coe067",
+    "epicSlug": "train-sim-world-7--centro-regional-railways-br-class-323-add-on"
+  },
+  {
+    "id": 436958,
+    "slug": "train-sim-world-7-edinburgh-glasgow-engineering-express-pack",
+    "name": "Train Sim World 7: Edinburgh - Glasgow: Engineering Express Pack",
+    "imageId": "coe06g",
+    "epicSlug": "train-sim-world-7--edinburgh-glasgow-engineering-express-pack"
+  },
+  {
+    "id": 436959,
+    "slug": "train-sim-world-7-berninalinie-tirano-ospizio-bernina-route-add-on",
+    "name": "Train Sim World 7: Berninalinie: Tirano - Ospizio Bernina Route Add-On",
+    "epicSlug": "train-sim-world-7--berninalinie-tirano-ospizio-bernina-route-add-on"
+  },
+  {
+    "id": 436960,
+    "slug": "train-sim-world-7-lirr-commuter-new-york-long-beach-hempstead-and-hicksville-route-add-on",
+    "name": "Train Sim World 7: LIRR Commuter: New York - Long Beach, Hempstead & Hicksville Route Add-On",
+    "epicSlug": "train-sim-world-7--lirr-commuter-new-york-long-beach-hempstead-hicksville"
+  },
+  {
+    "id": 436961,
+    "slug": "train-sim-world-7-bahnstrecke-salzburg-rosenheim-route-add-on",
+    "name": "Train Sim World 7: Bahnstrecke Salzburg - Rosenheim Route Add-On",
+    "epicSlug": "train-sim-world-7--bahnstrecke-salzburg-rosenheim"
+  },
+  {
+    "id": 436962,
+    "slug": "watch-out--3",
+    "name": "Watch Out!",
+    "imageId": "coe069"
+  },
+  {
+    "id": 436964,
+    "slug": "dwarf-forge",
+    "name": "Dwarf Forge",
+    "imageId": "coe06a"
   }
 ]
